@@ -1,45 +1,15 @@
 {
- "generated_at": "2026-11-28T02:56:55.830017+00:00",
+ "generated_at": "2026-11-29T01:11:23.289032+00:00",
  "pautas": [
   {
-   "key": "planejamento",
-   "label": "Planejamento",
+   "key": "augusto-lima",
+   "label": "Augusto Lima",
    "links": [
-    "https://www.estadao.com.br/economia/lula-decide-manter-bruno-moretti-no-planejamento-apos-anunciar-trabuco-na-fazenda/",
-    "https://oglobo.globo.com/politica/noticia/2026/11/27/lula-escolhe-camilo-santana-para-comandar-a-casa-civil-dizem-aliados.ghtml",
-    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/autonomia-e-apoio-a-expectativa-de-economistas-para-trabuco-na-fazenda/"
-   ]
-  },
-  {
-   "key": "brb",
-   "label": "Brb",
-   "links": [
-    "https://www.cnnbrasil.com.br/politica/fachin-libera-r-316-milhoes-da-liquidacao-do-master-para-socorrer-brb/",
-    "https://c-level.folha.uol.com.br/financas/2026/11/fachin-ordena-devolucao-de-r-316-mi-ao-brb-por-carteiras-de-credito-compradas-do-master.shtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/fachin-autoriza-liberacao-de-r-3164-mi-da-liquidacao-do-master-ao-brb.ghtm"
-   ]
-  },
-  {
-   "key": "trabuco",
-   "label": "Trabuco",
-   "links": [
-    "https://g1.globo.com/jornal-nacional/noticia/2026/11/27/com-indicacao-de-luiz-carlos-trabuco-para-o-ministerio-da-fazenda-dolar-tem-a-maior-queda-semanal-desde-2008.ghtml",
-    "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
-   ]
-  },
-  {
-   "key": "flávio-bolsonaro",
-   "label": "Flávio Bolsonaro",
-   "links": [
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/dino-manda-senado-suspender-emendas-parlamentares-de-flavio.ghtm",
-    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/dino-bloqueia-emendas-individuais-de-flavio-bolsonaro/"
-   ]
-  },
-  {
-   "key": "lula-juros-e-economia",
-   "label": "Lula / juros e economia",
-   "links": [
-    "https://g1.globo.com/politica/noticia/2026/11/27/lula-defende-ajuste-fiscal-e-diz-que-para-pais-crescer-nao-se-pode-gastar-dinheiro-a-toa.ghtml"
+    "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/",
+    "https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml",
+    "https://oglobo.globo.com/politica/noticia/2026/11/28/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-master.ghtml",
+    "https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml",
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/policia-federal-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/"
    ]
   }
  ]

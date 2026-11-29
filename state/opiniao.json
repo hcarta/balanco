@@ -1,13 +1,13 @@
 {
  "v": 5,
- "window": "2026-11-28T00",
+ "window": "2026-11-29T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
-   "author": "Conrado Hübner Mendes",
-   "title": "Reformar STF não é para hipocondríacos",
-   "link": "https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/11/reformar-stf-nao-e-para-hipocondriacos.shtml",
-   "published": "2026-11-25T23:21:00+00:00",
+   "author": "Celso Rocha de Barros",
+   "title": "Por que Lula escolheu Trabuco?",
+   "link": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/11/por-que-lula-escolheu-trabuco.shtml",
+   "published": "2026-11-28T16:19:00+00:00",
    "bias": -0.3,
    "bucket": "CL",
    "side": "L",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Brasil deve agir com cautela ante nova investida tarifária americana",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/11/brasil-deve-agir-com-cautela-ante-nova-investida-tarifaria-americana.ghtml",
-   "published": "2026-11-27T03:09:00.453000+00:00",
+   "title": "Escolha de Trabuco para Fazenda foi acerto incontestável",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/11/escolha-de-trabuco-para-fazenda-foi-acerto-incontestavel.ghtml",
+   "published": "2026-11-28T03:10:00.819000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,12 +31,12 @@
    "preferred": false
   },
   {
-   "source": "UOL Notícias",
-   "author": "Sergio Zimerman",
-   "title": "A proteção do consumidor termina na fronteira?",
-   "link": "https://www1.folha.uol.com.br/colunas/sergio-zimerman/2026/11/a-protecao-do-consumidor-termina-na-fronteira.shtml",
-   "published": "2026-11-27T20:13:14.162278+00:00",
-   "bias": -0.2,
+   "source": "Band",
+   "author": "Nathália Pase",
+   "title": "Presidente do PL deve se reunir com Lula para discutir anistia e indulto",
+   "link": "https://www.band.com.br/colunistas/bastidores-de-brasilia/presidente-do-pl-deve-se-reunir-com-lula-para-discutir-anistia-e-indulto",
+   "published": "2026-11-28T21:17:31+00:00",
+   "bias": 0.0,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
@@ -45,25 +45,11 @@
    "preferred": false
   },
   {
-   "source": "Valor Econômico",
-   "author": "Valor Econômico",
-   "title": "Mercado respira aliviado com Trabuco, mas Trump, Huang e China revelam riscos de priorizar investidores",
-   "link": "https://valor.globo.com/empresas/coluna/mercado-respira-aliviado-com-trabuco-mas-trump-huang-e-china-revelam-riscos-de-priorizar-investidores.ghtml",
-   "published": "2026-11-27T17:59:26.043000+00:00",
-   "bias": 0.3,
-   "bucket": "CR",
-   "side": "R",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Despreparado para a IA",
-   "link": "https://www.estadao.com.br/opiniao/despreparado-para-a-ia/",
-   "published": "2026-11-27T06:01:00+00:00",
+   "title": "Dê-se ao respeito, Lula",
+   "link": "https://www.estadao.com.br/opiniao/de-se-ao-respeito-lula/",
+   "published": "2026-11-28T20:06:52+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -73,12 +59,26 @@
    "preferred": false
   },
   {
-   "source": "CartaCapital",
-   "author": "Augusto Diniz",
-   "title": "Documentário resgata a incrível história do músico João Tomé",
-   "link": "https://www.cartacapital.com.br/blogs/augusto-diniz/documentario-resgata-a-incrivel-historia-do-musico-joao-tome/",
-   "published": "2026-11-27T23:07:16+00:00",
-   "bias": -1.2,
+   "source": "Valor Econômico",
+   "author": "Valor Econômico",
+   "title": "Sra. Takaichi vs Sra. Watanabe: um embate financeiro iminente no Japão",
+   "link": "https://valor.globo.com/opiniao/coluna/sra-takaichi-vs-sra-watanabe-um-embate-financeiro-iminente-no-japao.ghtml",
+   "published": "2026-11-28T11:00:01.100000+00:00",
+   "bias": 0.3,
+   "bucket": "CR",
+   "side": "R",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Brasil 247",
+   "author": "João Lister",
+   "title": "Perdão sem arrependimento? O debate sobre o indulto ao 8 de Janeiro chega ao Planalto",
+   "link": "https://www.brasil247.com/blog/perdao-sem-arrependimento-o-debate-sobre-o-indulto-ao-8-de-janeiro-chega-ao-planalto/",
+   "published": "2026-11-29T00:33:36+00:00",
+   "bias": -1.9,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-11-28T02:56:55.830509+00:00"
+ "generated_at": "2026-11-29T01:11:23.289686+00:00"
 }
