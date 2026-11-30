@@ -1,15 +1,52 @@
 {
- "generated_at": "2026-11-29T01:11:23.289032+00:00",
+ "generated_at": "2026-11-30T00:42:08.733198+00:00",
  "pautas": [
   {
-   "key": "augusto-lima",
-   "label": "Augusto Lima",
+   "key": "spain",
+   "label": "Spain",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/",
-    "https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml",
-    "https://oglobo.globo.com/politica/noticia/2026/11/28/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-master.ghtml",
-    "https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml",
-    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/policia-federal-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/"
+    "https://www.cnnbrasil.com.br/internacional/eleicoes-na-espanha-sanchez-liga-para-feijoo-e-reconhece-vitoria-do-pp/",
+    "https://g1.globo.com/mundo/noticia/2026/11/29/quem-e-alberto-nunez-feijoo.ghtml",
+    "https://oglobo.globo.com/mundo/noticia/2026/11/29/analise-por-que-pedro-sanchez-perdeu-a-espanha.ghtml",
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/29/espanha-eleicoes-gerais-votacao-pleito.ghtm"
+   ]
+  },
+  {
+   "key": "spain-2",
+   "label": "Spain",
+   "links": [
+    "https://www1.folha.uol.com.br/mundo/2026/11/boca-de-urna-na-espanha-indica-vitoria-da-direita-que-pode-governar-com-a-ultradireita.shtml",
+    "https://www.estadao.com.br/internacional/direita-lidera-na-espanha-e-teria-maioria-absoluta-com-extrema-direita-do-vox/",
+    "https://www.cnnbrasil.com.br/internacional/eleicoes-na-espanha-pp-lidera-apuracao-a-frente-do-psoe-de-sanchez-veja/"
+   ]
+  },
+  {
+   "key": "valdemar",
+   "label": "Valdemar",
+   "links": [
+    "https://oglobo.globo.com/politica/noticia/2026/11/29/valdemar-diz-ter-cancelado-reuniao-com-lula-e-afirma-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/29/presidente-do-pl-cancela-reuniao-com-lula-para-tratar-de-anistia.ghtm"
+   ]
+  },
+  {
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/trump-celebra-resultados-na-espanha-e-critica-sanchez-pessimo-trabalho/"
+   ]
+  },
+  {
+   "key": "lula-juros-e-economia",
+   "label": "Lula / juros e economia",
+   "links": [
+    "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml"
+   ]
+  },
+  {
+   "key": "tarcísio-linha-6",
+   "label": "Tarcísio / Linha 6",
+   "links": [
+    "https://www.estadao.com.br/politica/aliados-de-tarcisio-projetam-saida-em-massa-de-prefeitos-do-psd-de-kassab-em-sao-paulo/"
    ]
   }
  ]

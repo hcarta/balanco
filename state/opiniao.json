@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-11-29T00",
+ "window": "2026-11-30T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Escolha de Trabuco para Fazenda foi acerto incontestável",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/11/escolha-de-trabuco-para-fazenda-foi-acerto-incontestavel.ghtml",
-   "published": "2026-11-28T03:10:00.819000+00:00",
+   "title": "Toda a sociedade arca com alta do Custo Brasil",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/11/toda-a-sociedade-arca-com-alta-do-custo-brasil.ghtml",
+   "published": "2026-11-29T03:10:00.525000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,12 +31,12 @@
    "preferred": false
   },
   {
-   "source": "Band",
-   "author": "Nathália Pase",
-   "title": "Presidente do PL deve se reunir com Lula para discutir anistia e indulto",
-   "link": "https://www.band.com.br/colunistas/bastidores-de-brasilia/presidente-do-pl-deve-se-reunir-com-lula-para-discutir-anistia-e-indulto",
-   "published": "2026-11-28T21:17:31+00:00",
-   "bias": 0.0,
+   "source": "UOL Notícias",
+   "author": "Josias de Souza",
+   "title": "Toga que indica toga é aberração",
+   "link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/11/29/toga-que-indica-toga-e-aberracao.htm",
+   "published": "2026-11-30T00:40:21.376732+00:00",
+   "bias": -0.2,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
@@ -45,25 +45,11 @@
    "preferred": false
   },
   {
-   "source": "Estadão",
-   "author": "Notas & Informações",
-   "title": "Dê-se ao respeito, Lula",
-   "link": "https://www.estadao.com.br/opiniao/de-se-ao-respeito-lula/",
-   "published": "2026-11-28T20:06:52+00:00",
-   "bias": 0.5,
-   "bucket": "CR",
-   "side": "R",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Sra. Takaichi vs Sra. Watanabe: um embate financeiro iminente no Japão",
-   "link": "https://valor.globo.com/opiniao/coluna/sra-takaichi-vs-sra-watanabe-um-embate-financeiro-iminente-no-japao.ghtml",
-   "published": "2026-11-28T11:00:01.100000+00:00",
+   "title": "O autocrata capenga dos EUA",
+   "link": "https://valor.globo.com/opiniao/coluna/o-autocrata-capenga-dos-eua.ghtml",
+   "published": "2026-11-29T14:00:00.762000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -73,11 +59,25 @@
    "preferred": false
   },
   {
+   "source": "Estadão",
+   "author": "Notas & Informações",
+   "title": "O novo ministro da Fazenda, por escrito",
+   "link": "https://www.estadao.com.br/opiniao/o-novo-ministro-da-fazenda-por-escrito/",
+   "published": "2026-11-29T06:01:00+00:00",
+   "bias": 0.5,
+   "bucket": "CR",
+   "side": "R",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
    "source": "Brasil 247",
-   "author": "João Lister",
-   "title": "Perdão sem arrependimento? O debate sobre o indulto ao 8 de Janeiro chega ao Planalto",
-   "link": "https://www.brasil247.com/blog/perdao-sem-arrependimento-o-debate-sobre-o-indulto-ao-8-de-janeiro-chega-ao-planalto/",
-   "published": "2026-11-29T00:33:36+00:00",
+   "author": "Marcelo Pires Mendonça",
+   "title": "A República das dignidades pequenas e teimosas…",
+   "link": "https://www.brasil247.com/blog/a-republica-das-dignidades-pequenas-e-teimosas/",
+   "published": "2026-11-29T16:14:01+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-11-29T01:11:23.289686+00:00"
+ "generated_at": "2026-11-30T00:42:08.733654+00:00"
 }
