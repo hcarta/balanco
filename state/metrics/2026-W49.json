@@ -2,20 +2,20 @@
  "week": "2026-W49",
  "days": {
   "2026-11-30": {
-   "n_stories": 382,
-   "n_articles": 1570,
-   "median_independent": 2.0,
-   "pct_blindspot": 19.9,
-   "pct_longread": 5.0,
+   "n_stories": 319,
+   "n_articles": 1291,
+   "median_independent": 2,
+   "pct_blindspot": 20.4,
+   "pct_longread": 6.6,
    "avg_pct": {
-    "L": 9.4,
-    "CL": 11.6,
-    "C": 39.9,
-    "CR": 31.4,
-    "R": 7.6
+    "L": 8.8,
+    "CL": 10.2,
+    "C": 43.7,
+    "CR": 30.8,
+    "R": 6.4
    },
    "date": "2026-11-30",
-   "generated_at": "2026-11-30T00:43:33.596933+00:00"
+   "generated_at": "2026-11-30T23:19:46.322159+00:00"
   }
  }
 }

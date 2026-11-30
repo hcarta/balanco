@@ -393,18 +393,18 @@
    "generated_at": "2026-11-29T18:14:47.403435+00:00"
   },
   "2026-11-30": {
-   "n_heads": 30,
-   "n_unmatched": 27,
-   "unmatched_rate": 90.0,
-   "n_pautas": 6,
-   "n_emergent": 3,
+   "n_heads": 37,
+   "n_unmatched": 32,
+   "unmatched_rate": 86.5,
+   "n_pautas": 7,
+   "n_emergent": 4,
    "n_reused": 0,
-   "n_new_keys": 3,
+   "n_new_keys": 4,
    "n_front_only": 0,
-   "n_pauta_stories": 27,
+   "n_pauta_stories": 28,
    "n_aliases": 0,
    "date": "2026-11-30",
-   "generated_at": "2026-11-30T00:43:33.656007+00:00"
+   "generated_at": "2026-11-30T23:19:46.385911+00:00"
   }
  }
 }

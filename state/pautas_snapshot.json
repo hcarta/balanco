@@ -1,52 +1,63 @@
 {
- "generated_at": "2026-11-30T00:42:08.733198+00:00",
+ "generated_at": "2026-11-30T23:18:08.045570+00:00",
  "pautas": [
   {
-   "key": "spain",
-   "label": "Spain",
+   "key": "segurança-pública",
+   "label": "Segurança Pública",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/eleicoes-na-espanha-sanchez-liga-para-feijoo-e-reconhece-vitoria-do-pp/",
-    "https://g1.globo.com/mundo/noticia/2026/11/29/quem-e-alberto-nunez-feijoo.ghtml",
-    "https://oglobo.globo.com/mundo/noticia/2026/11/29/analise-por-que-pedro-sanchez-perdeu-a-espanha.ghtml",
-    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/29/espanha-eleicoes-gerais-votacao-pleito.ghtm"
-   ]
-  },
-  {
-   "key": "spain-2",
-   "label": "Spain",
-   "links": [
-    "https://www1.folha.uol.com.br/mundo/2026/11/boca-de-urna-na-espanha-indica-vitoria-da-direita-que-pode-governar-com-a-ultradireita.shtml",
-    "https://www.estadao.com.br/internacional/direita-lidera-na-espanha-e-teria-maioria-absoluta-com-extrema-direita-do-vox/",
-    "https://www.cnnbrasil.com.br/internacional/eleicoes-na-espanha-pp-lidera-apuracao-a-frente-do-psoe-de-sanchez-veja/"
-   ]
-  },
-  {
-   "key": "valdemar",
-   "label": "Valdemar",
-   "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/11/29/valdemar-diz-ter-cancelado-reuniao-com-lula-e-afirma-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/29/presidente-do-pl-cancela-reuniao-com-lula-para-tratar-de-anistia.ghtm"
-   ]
-  },
-  {
-   "key": "eleição-eua-trump",
-   "label": "Eleição EUA / Trump",
-   "links": [
-    "https://www.cnnbrasil.com.br/internacional/trump-celebra-resultados-na-espanha-e-critica-sanchez-pessimo-trabalho/"
+    "https://www.cnnbrasil.com.br/politica/alckmin-vai-assumir-comando-do-ministerio-da-seguranca-diz-planalto/",
+    "https://www.estadao.com.br/politica/lula-confirma-alckmin-para-ministro-da-seguranca-publica/",
+    "https://www1.folha.uol.com.br/cotidiano/2026/11/lula-anuncia-alckmin-como-ministro-da-seguranca-publica.shtml",
+    "https://oglobo.globo.com/politica/noticia/2026/11/30/lula-confirma-alckmin-no-ministerio-da-seguranca.ghtml",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/lula-alckmin-ministerio.ghtm"
    ]
   },
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml"
+    "https://www.estadao.com.br/economia/trabuco-e-durigan-se-encontram-em-sao-paulo-nesta-terca-e-devem-discutir-pec-de-contencao-de-gastos/",
+    "https://oglobo.globo.com/economia/noticia/2026/11/30/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil.ghtml",
+    "https://economia.uol.com.br/noticias/redacao/2026/11/30/caged-ministro-luiz-marinho-desaceleracao-da-economia-juros.ghtm"
    ]
   },
   {
-   "key": "tarcísio-linha-6",
-   "label": "Tarcísio / Linha 6",
+   "key": "vorcaro",
+   "label": "Vorcaro",
    "links": [
-    "https://www.estadao.com.br/politica/aliados-de-tarcisio-projetam-saida-em-massa-de-prefeitos-do-psd-de-kassab-em-sao-paulo/"
+    "https://oglobo.globo.com/politica/noticia/2026/11/30/caso-master-pf-indicia-vorcaro-pai-do-banqueiro-e-cinco-policiais-federais-em-investigacao-sobre-milicia-privada-a-turma.ghtml",
+    "https://www.cnnbrasil.com.br/politica/vorcaro-era-o-mandante-do-monitoramento-ilegal-do-grupo-a-turma-diz-pf/",
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-vorcaro-por-organizacao-criminosa-e-corrupcao-ativa-em-inquerito-sobre-a-turma/"
+   ]
+  },
+  {
+   "key": "lula",
+   "label": "Lula",
+   "links": [
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedido-por-ministra-negra-no-stf.ghtm",
+    "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml"
+   ]
+  },
+  {
+   "key": "justiça",
+   "label": "Justiça",
+   "links": [
+    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/30/mpf-aciona-justica-e-cobra-reacao-conjunta-a-queimadas-no-para.ghtm",
+    "https://g1.globo.com/pa/para/noticia/2026/11/30/maioria-dos-incendios-florestais-no-pa-tem-origem-da-grilagem-e-crime-organizado-sob-efeito-do-super-el-nino-diz-mpf.ghtml"
+   ]
+  },
+  {
+   "key": "flávio-bolsonaro",
+   "label": "Flávio Bolsonaro",
+   "links": [
+    "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-manter-passaportes-de-flavio-bolsonaro-cancelados/"
+   ]
+  },
+  {
+   "key": "argentina-milei",
+   "label": "Argentina / Milei",
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/a-cnn-milei-diz-que-nao-parabenizara-lula-por-eleicao-nao-teria-por-que/"
    ]
   }
  ]
