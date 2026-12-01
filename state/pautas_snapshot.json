@@ -1,63 +1,35 @@
 {
- "generated_at": "2026-11-30T23:18:08.045570+00:00",
+ "generated_at": "2026-12-01T12:07:55.472728+00:00",
  "pautas": [
   {
-   "key": "segurança-pública",
-   "label": "Segurança Pública",
+   "key": "segurança",
+   "label": "Segurança",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/alckmin-vai-assumir-comando-do-ministerio-da-seguranca-diz-planalto/",
-    "https://www.estadao.com.br/politica/lula-confirma-alckmin-para-ministro-da-seguranca-publica/",
-    "https://www1.folha.uol.com.br/cotidiano/2026/11/lula-anuncia-alckmin-como-ministro-da-seguranca-publica.shtml",
-    "https://oglobo.globo.com/politica/noticia/2026/11/30/lula-confirma-alckmin-no-ministerio-da-seguranca.ghtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/lula-alckmin-ministerio.ghtm"
+    "https://oglobo.globo.com/politica/noticia/2026/12/01/lula-confirma-alckmin-na-seguranca-sob-desafios-de-enfrentar-faccoes-e-dialogar-com-governadores.ghtml",
+    "https://www.cnnbrasil.com.br/politica/governo-e-oposicao-celebram-alckmin-na-seguranca-experiencia/"
    ]
   },
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://www.estadao.com.br/economia/trabuco-e-durigan-se-encontram-em-sao-paulo-nesta-terca-e-devem-discutir-pec-de-contencao-de-gastos/",
-    "https://oglobo.globo.com/economia/noticia/2026/11/30/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil.ghtml",
-    "https://economia.uol.com.br/noticias/redacao/2026/11/30/caged-ministro-luiz-marinho-desaceleracao-da-economia-juros.ghtm"
+    "https://oglobo.globo.com/economia/noticia/2026/12/01/trabuco-e-durigan-se-encontram-hoje-em-almoco-da-febraban-e-dao-pontape-inicial-em-transicao-na-fazenda.ghtml",
+    "https://www.estadao.com.br/politica/coluna-do-estadao/bastidores-durigan-sai-de-cena-e-trabuco-muda-clima-do-almoco-dos-banqueiros-apos-anos-de-tensao/"
    ]
   },
   {
-   "key": "vorcaro",
-   "label": "Vorcaro",
+   "key": "idh",
+   "label": "Idh",
    "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/11/30/caso-master-pf-indicia-vorcaro-pai-do-banqueiro-e-cinco-policiais-federais-em-investigacao-sobre-milicia-privada-a-turma.ghtml",
-    "https://www.cnnbrasil.com.br/politica/vorcaro-era-o-mandante-do-monitoramento-ilegal-do-grupo-a-turma-diz-pf/",
-    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-vorcaro-por-organizacao-criminosa-e-corrupcao-ativa-em-inquerito-sobre-a-turma/"
-   ]
-  },
-  {
-   "key": "lula",
-   "label": "Lula",
-   "links": [
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedido-por-ministra-negra-no-stf.ghtm",
-    "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml"
-   ]
-  },
-  {
-   "key": "justiça",
-   "label": "Justiça",
-   "links": [
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/30/mpf-aciona-justica-e-cobra-reacao-conjunta-a-queimadas-no-para.ghtm",
-    "https://g1.globo.com/pa/para/noticia/2026/11/30/maioria-dos-incendios-florestais-no-pa-tem-origem-da-grilagem-e-crime-organizado-sob-efeito-do-super-el-nino-diz-mpf.ghtml"
+    "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/",
+    "https://g1.globo.com/economia/noticia/2026/12/01/brasil-no-ranking-global-de-desenvolvimento-humano.ghtml"
    ]
   },
   {
    "key": "flávio-bolsonaro",
    "label": "Flávio Bolsonaro",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-manter-passaportes-de-flavio-bolsonaro-cancelados/"
-   ]
-  },
-  {
-   "key": "argentina-milei",
-   "label": "Argentina / Milei",
-   "links": [
-    "https://www.cnnbrasil.com.br/internacional/a-cnn-milei-diz-que-nao-parabenizara-lula-por-eleicao-nao-teria-por-que/"
+    "https://www1.folha.uol.com.br/poder/2026/11/flavio-bolsonaro-tenta-ditar-ritmo-da-direita-1-mes-apos-fuga-aos-eua-mas-ve-lideranca-abalada.shtml"
    ]
   }
  ]
