@@ -1,35 +1,34 @@
 {
- "generated_at": "2026-12-01T12:07:55.472728+00:00",
+ "generated_at": "2026-12-02T11:16:13.751187+00:00",
  "pautas": [
   {
-   "key": "segurança",
-   "label": "Segurança",
+   "key": "eventual",
+   "label": "Eventual",
    "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/01/lula-confirma-alckmin-na-seguranca-sob-desafios-de-enfrentar-faccoes-e-dialogar-com-governadores.ghtml",
-    "https://www.cnnbrasil.com.br/politica/governo-e-oposicao-celebram-alckmin-na-seguranca-experiencia/"
+    "https://www1.folha.uol.com.br/mercado/2026/12/eventual-aumento-de-salario-no-stf-geraria-efeito-cascata-e-ameacaria-contas-da-uniao-estados-e-municipios.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/eventual-aumento-de-salario-no-stf-geraria-efeito-cascata-e-ameacaria-contas-da-uniao-estados-e-municipios.shtml"
    ]
   },
   {
-   "key": "lula-juros-e-economia",
-   "label": "Lula / juros e economia",
+   "key": "warren-buffett",
+   "label": "Warren Buffett",
    "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/01/trabuco-e-durigan-se-encontram-hoje-em-almoco-da-febraban-e-dao-pontape-inicial-em-transicao-na-fazenda.ghtml",
-    "https://www.estadao.com.br/politica/coluna-do-estadao/bastidores-durigan-sai-de-cena-e-trabuco-muda-clima-do-almoco-dos-banqueiros-apos-anos-de-tensao/"
+    "https://www.cnnbrasil.com.br/economia/money/negocios/de-nadar-pelado-a-mercado-cassino-10-frases-que-definem-warren-buffett/",
+    "https://g1.globo.com/economia/noticia/2026/12/01/warren-buffett-morre-aos-96-anos.ghtml"
    ]
   },
   {
-   "key": "idh",
-   "label": "Idh",
+   "key": "tarcísio-linha-6",
+   "label": "Tarcísio / Linha 6",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/brasil-fica-na-83a-posicao-no-ranking-mundial-de-desenvolvimento/",
-    "https://g1.globo.com/economia/noticia/2026/12/01/brasil-no-ranking-global-de-desenvolvimento-humano.ghtml"
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/tarcisio-extingue-fundo-verba-de-instituto-de-saude-e-vacinas.ghtm"
    ]
   },
   {
-   "key": "flávio-bolsonaro",
-   "label": "Flávio Bolsonaro",
+   "key": "irã-hormuz",
+   "label": "Irã / Hormuz",
    "links": [
-    "https://www1.folha.uol.com.br/poder/2026/11/flavio-bolsonaro-tenta-ditar-ritmo-da-direita-1-mes-apos-fuga-aos-eua-mas-ve-lideranca-abalada.shtml"
+    "https://www.cnnbrasil.com.br/internacional/ira-ameaca-data-centers-e-preve-nova-grande-depressao-em-caso-de-guerra/"
    ]
   }
  ]
