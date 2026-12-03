@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-02T00",
+ "window": "2026-12-03T12",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Escolha de Alckmin para Segurança foi acerto de Lula",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/escolha-de-alckmin-para-seguranca-foi-acerto-de-lula.ghtml",
-   "published": "2026-12-02T03:10:00.780000+00:00",
+   "title": "Fogo na Amazônia expõe despreparo das autoridades",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/fogo-na-amazonia-expoe-despreparo-das-autoridades.ghtml",
+   "published": "2026-12-03T03:10:01.195000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -32,10 +32,10 @@
   },
   {
    "source": "Nexo Jornal",
-   "author": "Marta Arretche",
-   "title": "Não é estelionato postergar o Pé-de-Meia Universitário",
-   "link": "https://www.nexojornal.com.br/colunistas/2026/12/01/lula-pe-de-meia-universidade-estelionato-promessa-de-campanha",
-   "published": "2026-12-02T00:14:39+00:00",
+   "author": "Kauê Lopes dos Santos",
+   "title": "Milton Santos, o intelectual cosmopolita",
+   "link": "https://www.nexojornal.com.br/colunistas/2026/12/02/milton-santos-livros-globalizacao-a-natureza-do-espaco",
+   "published": "2026-12-02T23:55:10+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Buffett engrandeceu o capitalismo, o mesmo não se pode dizer de Musk, Huang, Gates e outros bilionários",
-   "link": "https://valor.globo.com/empresas/marketing/coluna/buffett-engrandeceu-o-capitalismo-o-mesmo-nao-se-pode-dizer-musk-huang-gates-e-outros-bilionarios.ghtml",
-   "published": "2026-12-02T11:09:17.273000+00:00",
+   "title": "A ascensão do chip-dólar",
+   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/a-ascensao-do-chip-dolar.ghtml",
+   "published": "2026-12-03T09:00:00.972000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -61,9 +61,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Trabuco vai ter muito trabalho",
-   "link": "https://www.estadao.com.br/opiniao/trabuco-vai-ter-muito-trabalho/",
-   "published": "2026-12-02T06:02:00+00:00",
+   "title": "O jogo de empurra do caso Master",
+   "link": "https://www.estadao.com.br/opiniao/o-jogo-de-empurra-do-caso-master/",
+   "published": "2026-12-03T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -74,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "Altamiro Borges",
-   "title": "Cerco se fecha contra produtora do Dark Horse",
-   "link": "https://www.brasil247.com/blog/cerco-se-fecha-contra-produtora-do-dark-horse/",
-   "published": "2026-12-02T11:00:26+00:00",
+   "author": "Paulo Henrique Arantes",
+   "title": "Lula precisa institucionalizar a diversidade que subiu com ele a rampa do Planalto",
+   "link": "https://www.brasil247.com/blog/lula-precisa-institucionalizar-a-diversidade-que-subiu-com-ele-a-rampa-do-planalto/",
+   "published": "2026-12-03T12:55:06+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-02T11:16:13.751672+00:00"
+ "generated_at": "2026-12-03T13:48:07.129966+00:00"
 }
