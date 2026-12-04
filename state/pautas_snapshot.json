@@ -1,20 +1,45 @@
 {
- "generated_at": "2026-12-03T13:48:07.129556+00:00",
+ "generated_at": "2026-12-04T08:34:53.325633+00:00",
  "pautas": [
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/03/lula-se-reune-com-motta-e-alcolumbre-no-alvorada-em-meio-a-articulacoes-para-novo-ajuste-fiscal.ghtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/empresas-do-simples-passam-a-usar-emissor-que-padroniza-notas-veja-como-fazer.shtml"
+    "https://oglobo.globo.com/economia/noticia/2026/12/04/com-vetos-de-lula-novo-pacote-fiscal-desagrada-ao-mercado-antes-mesmo-de-ser-apresentado-entenda-por-que.ghtml",
+    "https://www.estadao.com.br/politica/raquel-landim/trabuco-precisa-montar-o-time-e-entrar-em-campo-pelo-ajuste-fiscal/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/03/governo-evita-usar-ajuste-fiscal-e-texto-sera-apresentado-na-segunda.ghtm"
    ]
   },
   {
-   "key": "facções",
-   "label": "Facções",
+   "key": "dosimetria",
+   "label": "Dosimetria",
    "links": [
-    "https://www1.folha.uol.com.br/cotidiano/2026/12/faccoes-criminosas-chegam-a-mais-da-metade-dos-municipios-da-amazonia-legal-pela-1a-vez.shtml",
-    "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/03/faccoes-interiorizam-e-ja-chegam-a-cidades-com-86-da-populacao-da-amazonia.htm"
+    "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
+    "https://www1.folha.uol.com.br/poder/2026/12/stf-comeca-a-julgar-lei-da-dosimetria-entenda-a-possivel-reducao-de-penas-por-golpismo.shtml",
+    "https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml"
+   ]
+  },
+  {
+   "key": "flávio-bolsonaro",
+   "label": "Flávio Bolsonaro",
+   "links": [
+    "https://www.cnnbrasil.com.br/politica/algumas-frases-de-valdemar-estao-incomodando-e-atrapalhando-diz-flavio/",
+    "https://www.estadao.com.br/politica/flavio-bolsonaro-nega-dialogo-com-o-governo-em-resposta-a-valdemar-nao-tem-que-ter-papo-nprp/"
+   ]
+  },
+  {
+   "key": "master",
+   "label": "Master",
+   "links": [
+    "https://www.cnnbrasil.com.br/politica/decisao-de-fachin-empurra-para-2027-indefinicoes-sobre-caso-master-no-stf/",
+    "https://g1.globo.com/politica/noticia/2026/12/04/novos-relatorios-da-pf-sobre-relacao-entre-ministros-do-stf-e-master-podem-arrastar-crise-no-tribunal-para-2027.ghtml"
+   ]
+  },
+  {
+   "key": "argentina-milei",
+   "label": "Argentina / Milei",
+   "links": [
+    "https://g1.globo.com/mundo/noticia/2026/12/04/lula-e-milei-frente-a-frente-relembre-os-ataques-e-a-crise-diplomatica-entre-os-paises.ghtml"
    ]
   }
  ]

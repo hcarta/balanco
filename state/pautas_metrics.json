@@ -447,6 +447,20 @@
    "n_aliases": 0,
    "date": "2026-12-03",
    "generated_at": "2026-12-03T13:49:59.530950+00:00"
+  },
+  "2026-12-04": {
+   "n_heads": 38,
+   "n_unmatched": 32,
+   "unmatched_rate": 84.2,
+   "n_pautas": 5,
+   "n_emergent": 2,
+   "n_reused": 0,
+   "n_new_keys": 2,
+   "n_front_only": 0,
+   "n_pauta_stories": 29,
+   "n_aliases": 0,
+   "date": "2026-12-04",
+   "generated_at": "2026-12-04T08:35:57.670072+00:00"
   }
  }
 }
