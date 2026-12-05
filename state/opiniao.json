@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-04T00",
+ "window": "2026-12-05T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -31,11 +31,25 @@
    "preferred": false
   },
   {
+   "source": "Band",
+   "author": "Fernando Schüler",
+   "title": "Schüler: Mudança na quarentena das agências reguladoras é vergonhosa",
+   "link": "https://www.band.com.br/colunistas/fernando-schuler/schuler-mudanca-na-quarentena-das-agencias-reguladoras-e-vergonhosa",
+   "published": "2026-12-05T00:28:37+00:00",
+   "bias": 0.0,
+   "bucket": "C",
+   "side": "C",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Reforma tributária, IA e o déficit da previdência",
-   "link": "https://valor.globo.com/legislacao/coluna/reforma-tributaria-ia-e-o-deficit-da-previdencia.ghtml",
-   "published": "2026-12-04T08:00:03.350000+00:00",
+   "title": "Autonomia é uma jornada, afirmam executivos de automação",
+   "link": "https://valor.globo.com/empresas/artigo/autonomia-e-uma-jornada-afirmam-executivos-de-automacao.ghtml",
+   "published": "2026-12-04T12:00:01.034000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -59,26 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Band",
-   "author": "Afonso Marangoni",
-   "title": "Silveira afirma que Lula não admite pressão por cargos no governo",
-   "link": "https://www.band.com.br/colunistas/bastidores-de-brasilia/silveira-afirma-que-lula-nao-admite-pressao-por-cargos-no-governo",
-   "published": "2026-12-03T14:31:23+00:00",
-   "bias": 0.0,
-   "bucket": "C",
-   "side": "C",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "CartaCapital",
-   "author": "Leonardo Miazzo",
-   "title": "Mudanças no Enem podem aprofundar as desigualdades educacionais",
-   "link": "https://www.cartacapital.com.br/artigo/mudancas-no-enem-podem-aprofundar-as-desigualdades-educacionais/",
-   "published": "2026-12-03T22:30:54+00:00",
-   "bias": -1.2,
+   "source": "Brasil 247",
+   "author": "A Crise Historica do Mercosul Tem Nomes e Lula Anuncia Que Brasil Tambem Negocia",
+   "title": "A crise histórica do Mercosul tem nomes, e Lula anuncia que Brasil também negociará sozinho com outros países",
+   "link": "https://www.brasil247.com/blog/a-crise-historica-do-mercosul-tem-nomes-e-lula-anuncia-que-brasil-tambem-negociara-sozinho-com-outros-paises/",
+   "published": "2026-12-04T23:24:10+00:00",
+   "bias": -1.9,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-04T08:34:53.326156+00:00"
+ "generated_at": "2026-12-05T00:50:45.305515+00:00"
 }

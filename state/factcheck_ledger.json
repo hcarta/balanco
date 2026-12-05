@@ -111,6 +111,14 @@
    "verdadeiro": 0,
    "checagem": 1,
    "revisar": false
+  },
+  "veja": {
+   "total": 1,
+   "falso": 1,
+   "enganoso": 0,
+   "verdadeiro": 0,
+   "checagem": 0,
+   "revisar": false
   }
  },
  "matches": [
@@ -412,6 +420,19 @@
    "score": 0.55,
    "date": "2026-11-23T21:20:26+00:00",
    "terms": "bolsonaro;flávio;fuga;globo;vestido"
+  },
+  {
+   "source_id": "veja",
+   "source": "Veja",
+   "article": "Flávio Bolsonaro diz que frase de Valdemar sobre derrota na eleição foi ‘a mais infeliz de todas’",
+   "article_link": "https://veja.abril.com.br/politica/flavio-bolsonaro-diz-que-frase-de-valdemar-sobre-derrota-na-eleicao-foi-a-mais-infeliz-de-todas/",
+   "check": "É #FAKE que vídeo de Flávio Bolsonaro chorando foi divulgado após derrota para Lula no segundo turno da eleição",
+   "check_link": "https://g1.globo.com/fato-ou-fake/eleicoes/noticia/2026/10/27/e-fake-que-video-de-flavio-bolsonaro-chorando-foi-divulgado-apos-derrota-para-lula-no-segundo-turno-da-eleicao.ghtml",
+   "checker": "G1 Fato ou Fake",
+   "verdict": "falso",
+   "score": 0.5,
+   "date": "2026-10-27T18:24:41+00:00",
+   "terms": "bolsonaro;derrota;eleição;flávio"
   }
  ]
 }
