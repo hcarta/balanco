@@ -1,27 +1,27 @@
 {
  "v": 5,
- "window": "2026-12-05T00",
+ "window": "2026-12-05T18",
  "items": [
   {
    "source": "Folha de S.Paulo",
-   "author": "Rui Tavares",
-   "title": "Minoria na Europa, esquerda não pode ficar lambendo feridas",
-   "link": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/minoria-na-europa-esquerda-nao-pode-ficar-lambendo-feridas.shtml",
-   "published": "2026-12-02T02:00:00+00:00",
+   "author": "Celso Rocha de Barros",
+   "title": "Lula 4 está zerando lista de tarefas da frente ampla",
+   "link": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml",
+   "published": "2026-12-05T22:43:00+00:00",
    "bias": -0.3,
    "bucket": "CL",
    "side": "L",
    "factuality": "high",
    "editorial": false,
    "weekly": true,
-   "preferred": true
+   "preferred": false
   },
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Infiltração do PCC em prefeituras se tornou alarmante",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/infiltracao-do-pcc-em-prefeituras-se-tornou-alarmante.ghtml",
-   "published": "2026-12-04T03:10:00.809000+00:00",
+   "title": "PF precisa ser ágil em resposta a pedido de Fachin",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/pf-precisa-ser-agil-em-resposta-a-pedido-de-fachin.ghtml",
+   "published": "2026-12-05T03:10:01.114000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -32,10 +32,10 @@
   },
   {
    "source": "Band",
-   "author": "Fernando Schüler",
-   "title": "Schüler: Mudança na quarentena das agências reguladoras é vergonhosa",
-   "link": "https://www.band.com.br/colunistas/fernando-schuler/schuler-mudanca-na-quarentena-das-agencias-reguladoras-e-vergonhosa",
-   "published": "2026-12-05T00:28:37+00:00",
+   "author": "Julia Bazon Devito",
+   "title": "Rio Atibaia: o rio que acompanha a história de Sousas há quase 200 anos",
+   "link": "https://www.band.com.br/colunistas/vem-pra-terrinha/rio-atibaia-acompanha-historia-sousas",
+   "published": "2026-12-05T21:30:00+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Autonomia é uma jornada, afirmam executivos de automação",
-   "link": "https://valor.globo.com/empresas/artigo/autonomia-e-uma-jornada-afirmam-executivos-de-automacao.ghtml",
-   "published": "2026-12-04T12:00:01.034000+00:00",
+   "title": "Quando o julgamento humano não é tudo aquilo que parece ser",
+   "link": "https://valor.globo.com/carreira/coluna/quando-o-julgamento-humano-nao-e-tudo-aquilo-que-parece-ser.ghtml",
+   "published": "2026-12-05T10:15:00.932000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -61,9 +61,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Lei da Dosimetria precisa vigorar",
-   "link": "https://www.estadao.com.br/opiniao/lei-da-dosimetria-precisa-vigorar/",
-   "published": "2026-12-04T06:01:00+00:00",
+   "title": "Lula quer um mágico na Fazenda",
+   "link": "https://www.estadao.com.br/opiniao/lula-quer-um-magico-na-fazenda/",
+   "published": "2026-12-05T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -74,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "A Crise Historica do Mercosul Tem Nomes e Lula Anuncia Que Brasil Tambem Negocia",
-   "title": "A crise histórica do Mercosul tem nomes, e Lula anuncia que Brasil também negociará sozinho com outros países",
-   "link": "https://www.brasil247.com/blog/a-crise-historica-do-mercosul-tem-nomes-e-lula-anuncia-que-brasil-tambem-negociara-sozinho-com-outros-paises/",
-   "published": "2026-12-04T23:24:10+00:00",
+   "author": "Reynaldo José Aragon Gonçalves",
+   "title": "A comunicação como questão de Estado: os desafios estratégicos do Lula 4",
+   "link": "https://www.brasil247.com/blog/a-comunicacao-como-questao-de-estado-os-desafios-estrategicos-do-lula-4/",
+   "published": "2026-12-05T17:29:47+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-05T00:50:45.305515+00:00"
+ "generated_at": "2026-12-05T23:59:27.632342+00:00"
 }

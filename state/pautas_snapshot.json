@@ -1,68 +1,74 @@
 {
- "generated_at": "2026-12-05T00:50:45.304965+00:00",
+ "generated_at": "2026-12-05T23:59:27.631793+00:00",
  "pautas": [
   {
-   "key": "lula-juros-e-economia",
-   "label": "Lula / juros e economia",
+   "key": "guerra",
+   "label": "Guerra",
    "links": [
-    "https://oglobo.globo.com/economia/financas/noticia/2026/12/04/governo-ainda-costura-pacote-e-incerteza-leva-dolar-a-r-570-bolsa-cai-35percent-na-semana.ghtml",
-    "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/04/fechamento-dolar-ibovespa-bolsa-4-dezembro-2026.htm",
-    "https://www.estadao.com.br/economia/em-discurso-lido-por-vieira-lula-defende-responsabilidade-fiscal-a-servico-a-da-justica-social/"
-   ]
-  },
-  {
-   "key": "bolsonaro",
-   "label": "Bolsonaro",
-   "links": [
-    "https://www.cnnbrasil.com.br/politica/stf-julga-constitucionalidade-lei-da-dosimetria/",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/stf-julgamento-lei-dosimetria-pena-jair-bolsonaro-trama-golpista.ghtm",
-    "https://www.estadao.com.br/politica/moraes-vota-para-validar-lei-da-dosimetria-que-beneficia-jair-bolsonaro/"
-   ]
-  },
-  {
-   "key": "argentina-milei",
-   "label": "Argentina / Milei",
-   "links": [
-    "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
-    "https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/discurso-lula-mercosul.ghtm"
+    "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml",
+    "https://oglobo.globo.com/mundo/noticia/2026/12/05/eua-executam-militar-condenado-por-massacre-na-primeira-execucao-por-pelotao-de-fuzilamento-desde-a-2a-guerra.ghtml",
+    "https://www.estadao.com.br/internacional/pelotao-de-fuzilamento-nos-eua-executa-ex-major-nidal-hasan-em-fort-hood-onde-ele-matou-13-pessoas/",
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/05/execucao-fuzilamento-ex-major.ghtm",
+    "https://www.cnnbrasil.com.br/internacional/analise-por-que-o-exercito-dos-eua-esta-retomando-o-pelotao-de-fuzilamento/"
    ]
   },
   {
    "key": "lula",
    "label": "Lula",
    "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/leia-a-integra-do-discurso-de-lula-na-cupula-do-mercosul-no-uruguai.shtml",
-    "https://g1.globo.com/politica/noticia/2026/12/04/leia-a-integra-do-discurso-de-lula-na-cupula-do-mercosul-no-uruguai.ghtml"
+    "https://www.cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp/",
+    "https://www.estadao.com.br/politica/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-sao-paulo/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/lula-cirurgia-sp.ghtm",
+    "https://oglobo.globo.com/politica/noticia/2026/12/05/lula-retira-cancer-de-pele-no-braco-e-faz-procedimento-nas-palpebras.ghtml",
+    "https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml"
    ]
   },
   {
-   "key": "europa",
-   "label": "Europa",
+   "key": "bolsonaro",
+   "label": "Bolsonaro",
    "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/europa-difama-carne-do-mercosul-para-mascarar-sua-baixa-competitividade-diz-lula.shtml",
-    "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml"
+    "https://www.cnnbrasil.com.br/politica/bolsonaro-recebe-alta-hospitalar-neste-sabado-5/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/bolsonaro-recebe-alta-hospitalar-apos-15-dias-internado.ghtm",
+    "https://www.estadao.com.br/politica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao-em-brasilia/",
+    "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml"
    ]
   },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/04/lula-critica-paises-que-negociam-fora-do-mercosul-e-diz-que-brasil-fara-o-mesmo-reciprocidade.ghtml"
+    "https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
+    "https://g1.globo.com/mundo/noticia/2026/12/05/trump-se-manifesta-apos-execucao-por-fuzilamento-de-ex-major-nos-eua.ghtml"
    ]
   },
   {
-   "key": "tarcísio-linha-6",
-   "label": "Tarcísio / Linha 6",
+   "key": "não-há-como-se-preparar-os-relatos-de-americanos-que-testemunharam",
+   "label": "'Não há como se preparar': os relatos de americanos que testemunharam ",
    "links": [
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/governador-sao-paulo-tarcisio-de-freitas-fazendas-de-pesquisa.ghtm"
+    "https://www1.folha.uol.com.br/mundo/2026/12/nao-ha-como-se-preparar-os-relatos-de-americanos-que-testemunharam-execucoes-por-fuzilamento.shtml",
+    "https://g1.globo.com/mundo/noticia/2026/12/05/nao-ha-como-se-preparar-os-relatos-de-americanos-que-testemunharam-execucoes-por-fuzilamento.ghtml"
    ]
   },
   {
-   "key": "irã-hormuz",
-   "label": "Irã / Hormuz",
+   "key": "bolsonaro-2",
+   "label": "Bolsonaro",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/eua-hackers-ligados-ao-ira-roubam-dados-de-prisoes-e-fazem-ameaca-de-bomba/"
+    "https://oglobo.globo.com/politica/noticia/2026/12/04/moraes-vota-por-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro-por-tentativa-de-golpe.ghtml",
+    "https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml"
+   ]
+  },
+  {
+   "key": "lula-juros-e-economia",
+   "label": "Lula / juros e economia",
+   "links": [
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/"
+   ]
+  },
+  {
+   "key": "argentina-milei",
+   "label": "Argentina / Milei",
+   "links": [
+    "https://www.estadao.com.br/internacional/lourival-santanna/cupula-do-mercosul-expoe-estrategias-opostas-de-lula-e-milei-contra-pressao-tarifaria-de-trump/"
    ]
   }
  ]
