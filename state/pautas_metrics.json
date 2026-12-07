@@ -491,18 +491,18 @@
    "generated_at": "2026-12-06T23:16:41.690957+00:00"
   },
   "2026-12-07": {
-   "n_heads": 38,
-   "n_unmatched": 33,
-   "unmatched_rate": 86.8,
-   "n_pautas": 5,
-   "n_emergent": 2,
-   "n_reused": 1,
-   "n_new_keys": 1,
+   "n_heads": 45,
+   "n_unmatched": 37,
+   "unmatched_rate": 82.2,
+   "n_pautas": 3,
+   "n_emergent": 0,
+   "n_reused": 0,
+   "n_new_keys": 0,
    "n_front_only": 0,
-   "n_pauta_stories": 25,
+   "n_pauta_stories": 22,
    "n_aliases": 0,
    "date": "2026-12-07",
-   "generated_at": "2026-12-07T04:34:52.789077+00:00"
+   "generated_at": "2026-12-07T16:11:18.244422+00:00"
   }
  }
 }

@@ -1,45 +1,29 @@
 {
- "generated_at": "2026-12-07T04:32:18.370490+00:00",
+ "generated_at": "2026-12-07T16:10:02.195121+00:00",
  "pautas": [
-  {
-   "key": "israel",
-   "label": "Israel",
-   "links": [
-    "https://www.cnnbrasil.com.br/internacional/eisenkot-inicia-contagem-regressiva-para-formar-novo-governo-em-israel/",
-    "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml",
-    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/eisenkot-diz-ter-formado-governo-e-pode-tirar-netanyahu-do-poder-em-israel.ghtm",
-    "https://www.estadao.com.br/internacional/eisenkot-avisa-ao-presidente-de-israel-que-conseguiu-votos-para-formar-governo-e-destituir-netanyahu/"
-   ]
-  },
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml"
-   ]
-  },
-  {
-   "key": "dosimetria",
-   "label": "Dosimetria",
-   "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-pela-validade-da-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
-    "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-declarar-lei-da-dosimetria-constitucional/"
+    "https://www.estadao.com.br/economia/governo-quer-alta-real-do-gasto-ate-15-ao-ano-com-pec-e-projeto-do-ajuste-fiscal-veja-medidas/",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-fiscal-tera-gatilho-para-limitar-avanco-do-gasto-a-2/",
+    "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/economistas-preveem-duas-altas-consecutivas-de-juros-pelo-fed.shtml"
    ]
   },
   {
    "key": "argentina-milei",
    "label": "Argentina / Milei",
    "links": [
-    "https://www.estadao.com.br/politica/diogo-schelp/argentina-perde-mais-que-o-brasil-se-lula-cumprir-ultimato-ao-mercosul/",
-    "https://www1.folha.uol.com.br/mundo/2026/12/em-provocacao-milei-acusa-lula-de-ter-abracado-os-que-puseram-duas-bombas-na-argentina.shtml"
+    "https://www.estadao.com.br/internacional/andres-oppenheimer/javier-milei-tem-um-inimigo-na-sua-luta-pela-reeleicao-na-argentina-ele-mesmo/"
    ]
   },
   {
-   "key": "tarcísio-linha-6",
-   "label": "Tarcísio / Linha 6",
+   "key": "irã-hormuz",
+   "label": "Irã / Hormuz",
    "links": [
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/06/bebe-se-voce-e-homem-homem-desafia-tarcisio-com-suposta-agua-da-sabesp.ghtm"
+    "https://www.cnnbrasil.com.br/internacional/ira-inicia-processo-para-permitir-que-mulheres-pilotem-motos/"
    ]
   }
  ]

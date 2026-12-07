@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-07T00",
+ "window": "2026-12-07T12",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -31,12 +31,26 @@
    "preferred": false
   },
   {
-   "source": "UOL Notícias",
-   "author": "Josias de Souza",
-   "title": "Irmãos Bolsonaro mastigam aliados com apetite canibal",
-   "link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/06/irmaos-bolsonaro-mastigam-aliados-com-apetite-canibal.htm",
-   "published": "2026-12-06T23:10:33.070469+00:00",
-   "bias": -0.2,
+   "source": "Estadão",
+   "author": "Paula Toco",
+   "title": "Manual para não atropelar pedestres – sim, você precisa dele",
+   "link": "https://www.estadao.com.br/jornal-do-carro/colunas/manual-para-nao-atropelar-pedestres-sim-voce-precisa-dele/",
+   "published": "2026-12-07T15:00:00+00:00",
+   "bias": 0.5,
+   "bucket": "CR",
+   "side": "R",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Band",
+   "author": "Da redação",
+   "title": "Governo tem desafio no controle das emendas parlamentares | Rodrigo Orengo",
+   "link": "https://www.band.com.br/colunistas/rodrigo-orengo/governo-tem-desafio-no-controle-das-emendas-parlamentares-rodrigo-orengo-2",
+   "published": "2026-12-07T14:31:20+00:00",
+   "bias": 0.0,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
@@ -47,9 +61,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Canadá sinaliza que tem pressa e aposta no Brasil",
-   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/canada-sinaliza-que-tem-pressa-e-aposta-no-brasil.ghtml",
-   "published": "2026-12-06T10:06:16.012000+00:00",
+   "title": "Nós, da resistência letrada",
+   "link": "https://valor.globo.com/opiniao/isabel-clemente/coluna/nos-da-resistencia-letrada.ghtml",
+   "published": "2026-12-07T12:02:31.308000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -59,26 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Estadão",
-   "author": "Notas & Informações",
-   "title": "Lula e a conveniência de uma mulher no STF",
-   "link": "https://www.estadao.com.br/opiniao/lula-e-a-conveniencia-de-uma-mulher-no-stf/",
-   "published": "2026-12-06T06:02:00+00:00",
-   "bias": 0.5,
-   "bucket": "CR",
-   "side": "R",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "Brasil 247",
-   "author": "Luís José Bassoli",
-   "title": "Breve análise da Nova Lei da Dosimetria",
-   "link": "https://www.brasil247.com/blog/breve-analise-da-nova-lei-da-dosimetria/",
-   "published": "2026-12-06T23:13:42+00:00",
-   "bias": -1.9,
+   "source": "CartaCapital",
+   "author": "Augusto Diniz",
+   "title": "‘Meu olhar da vida vem do hip hop’, diz Drik Barbosa",
+   "link": "https://www.cartacapital.com.br/blogs/augusto-diniz/meu-olhar-da-vida-vem-do-hip-hop-diz-drik-barbosa/",
+   "published": "2026-12-07T13:28:19+00:00",
+   "bias": -1.2,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-07T04:32:18.370984+00:00"
+ "generated_at": "2026-12-07T16:10:02.195601+00:00"
 }
