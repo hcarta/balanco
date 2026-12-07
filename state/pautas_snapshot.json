@@ -1,74 +1,45 @@
 {
- "generated_at": "2026-12-05T23:59:27.631793+00:00",
+ "generated_at": "2026-12-07T04:32:18.370490+00:00",
  "pautas": [
   {
-   "key": "guerra",
-   "label": "Guerra",
+   "key": "israel",
+   "label": "Israel",
    "links": [
-    "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml",
-    "https://oglobo.globo.com/mundo/noticia/2026/12/05/eua-executam-militar-condenado-por-massacre-na-primeira-execucao-por-pelotao-de-fuzilamento-desde-a-2a-guerra.ghtml",
-    "https://www.estadao.com.br/internacional/pelotao-de-fuzilamento-nos-eua-executa-ex-major-nidal-hasan-em-fort-hood-onde-ele-matou-13-pessoas/",
-    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/05/execucao-fuzilamento-ex-major.ghtm",
-    "https://www.cnnbrasil.com.br/internacional/analise-por-que-o-exercito-dos-eua-esta-retomando-o-pelotao-de-fuzilamento/"
-   ]
-  },
-  {
-   "key": "lula",
-   "label": "Lula",
-   "links": [
-    "https://www.cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp/",
-    "https://www.estadao.com.br/politica/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-sao-paulo/",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/lula-cirurgia-sp.ghtm",
-    "https://oglobo.globo.com/politica/noticia/2026/12/05/lula-retira-cancer-de-pele-no-braco-e-faz-procedimento-nas-palpebras.ghtml",
-    "https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml"
-   ]
-  },
-  {
-   "key": "bolsonaro",
-   "label": "Bolsonaro",
-   "links": [
-    "https://www.cnnbrasil.com.br/politica/bolsonaro-recebe-alta-hospitalar-neste-sabado-5/",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/bolsonaro-recebe-alta-hospitalar-apos-15-dias-internado.ghtm",
-    "https://www.estadao.com.br/politica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao-em-brasilia/",
-    "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml"
-   ]
-  },
-  {
-   "key": "eleição-eua-trump",
-   "label": "Eleição EUA / Trump",
-   "links": [
-    "https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
-    "https://g1.globo.com/mundo/noticia/2026/12/05/trump-se-manifesta-apos-execucao-por-fuzilamento-de-ex-major-nos-eua.ghtml"
-   ]
-  },
-  {
-   "key": "não-há-como-se-preparar-os-relatos-de-americanos-que-testemunharam",
-   "label": "'Não há como se preparar': os relatos de americanos que testemunharam ",
-   "links": [
-    "https://www1.folha.uol.com.br/mundo/2026/12/nao-ha-como-se-preparar-os-relatos-de-americanos-que-testemunharam-execucoes-por-fuzilamento.shtml",
-    "https://g1.globo.com/mundo/noticia/2026/12/05/nao-ha-como-se-preparar-os-relatos-de-americanos-que-testemunharam-execucoes-por-fuzilamento.ghtml"
-   ]
-  },
-  {
-   "key": "bolsonaro-2",
-   "label": "Bolsonaro",
-   "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/04/moraes-vota-por-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro-por-tentativa-de-golpe.ghtml",
-    "https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml"
+    "https://www.cnnbrasil.com.br/internacional/eisenkot-inicia-contagem-regressiva-para-formar-novo-governo-em-israel/",
+    "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml",
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/eisenkot-diz-ter-formado-governo-e-pode-tirar-netanyahu-do-poder-em-israel.ghtm",
+    "https://www.estadao.com.br/internacional/eisenkot-avisa-ao-presidente-de-israel-que-conseguiu-votos-para-formar-governo-e-destituir-netanyahu/"
    ]
   },
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/"
+    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml"
+   ]
+  },
+  {
+   "key": "dosimetria",
+   "label": "Dosimetria",
+   "links": [
+    "https://oglobo.globo.com/politica/noticia/2026/12/06/stf-forma-maioria-pela-validade-da-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml",
+    "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-declarar-lei-da-dosimetria-constitucional/"
    ]
   },
   {
    "key": "argentina-milei",
    "label": "Argentina / Milei",
    "links": [
-    "https://www.estadao.com.br/internacional/lourival-santanna/cupula-do-mercosul-expoe-estrategias-opostas-de-lula-e-milei-contra-pressao-tarifaria-de-trump/"
+    "https://www.estadao.com.br/politica/diogo-schelp/argentina-perde-mais-que-o-brasil-se-lula-cumprir-ultimato-ao-mercosul/",
+    "https://www1.folha.uol.com.br/mundo/2026/12/em-provocacao-milei-acusa-lula-de-ter-abracado-os-que-puseram-duas-bombas-na-argentina.shtml"
+   ]
+  },
+  {
+   "key": "tarcísio-linha-6",
+   "label": "Tarcísio / Linha 6",
+   "links": [
+    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/06/bebe-se-voce-e-homem-homem-desafia-tarcisio-com-suposta-agua-da-sabesp.ghtm"
    ]
   }
  ]
