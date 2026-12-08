@@ -1,29 +1,22 @@
 {
- "generated_at": "2026-12-07T16:10:02.195121+00:00",
+ "generated_at": "2026-12-08T05:23:11.243210+00:00",
  "pautas": [
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://www.estadao.com.br/economia/governo-quer-alta-real-do-gasto-ate-15-ao-ano-com-pec-e-projeto-do-ajuste-fiscal-veja-medidas/",
-    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pec-do-ajuste-fiscal-tera-gatilho-para-limitar-avanco-do-gasto-a-2/",
-    "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/economistas-preveem-duas-altas-consecutivas-de-juros-pelo-fed.shtml"
+    "https://www.estadao.com.br/economia/avaliacao-analistas-ajuste-fiscal/",
+    "https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-novo-ajuste-fiscal-com-impacto-de-r-1004-bi-veja-medidas/",
+    "https://g1.globo.com/economia/noticia/2026/12/08/moretti-mantem-protagonismo-na-elaboracao-e-negociacao-do-segundo-pacote-fiscal-de-lula.ghtml",
+    "https://oglobo.globo.com/economia/noticia/2026/12/07/em-primeira-entrevista-apos-ser-anunciado-na-fazenda-trabuco-diz-que-foi-observador-de-pacote-fiscal-e-endossa-plano.ghtml"
    ]
   },
   {
-   "key": "argentina-milei",
-   "label": "Argentina / Milei",
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
    "links": [
-    "https://www.estadao.com.br/internacional/andres-oppenheimer/javier-milei-tem-um-inimigo-na-sua-luta-pela-reeleicao-na-argentina-ele-mesmo/"
-   ]
-  },
-  {
-   "key": "irã-hormuz",
-   "label": "Irã / Hormuz",
-   "links": [
-    "https://www.cnnbrasil.com.br/internacional/ira-inicia-processo-para-permitir-que-mulheres-pilotem-motos/"
+    "https://www.cnnbrasil.com.br/internacional/congresso-dos-eua-diverge-sobre-orcamento-e-governo-pode-ser-paralisado/"
    ]
   }
  ]

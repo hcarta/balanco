@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-07T12",
+ "window": "2026-12-08T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,14 +19,28 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Vale a pena tentar conter a expansão do funcionalismo",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/vale-a-pena-tentar-conter-a-expansao-do-funcionalismo.ghtml",
-   "published": "2026-12-07T03:10:00.453000+00:00",
+   "title": "Pacote fiscal exige ajustes para ter chance de sucesso",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/pacote-fiscal-exige-ajustes-para-ter-chance-de-sucesso.ghtml",
+   "published": "2026-12-07T20:52:12.677000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
    "editorial": true,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Nexo Jornal",
+   "author": "Alicia Kowaltowski",
+   "title": "Meus desejos de Ano Novo para a ciência brasileira",
+   "link": "https://www.nexojornal.com.br/colunistas/2026/12/07/ciencia-no-brasil-incentivo-pesquisa-academica-cnpq-governo-lula",
+   "published": "2026-12-07T22:52:41+00:00",
+   "bias": 0.0,
+   "bucket": "C",
+   "side": "C",
+   "factuality": "very_high",
+   "editorial": false,
    "weekly": false,
    "preferred": false
   },
@@ -39,20 +53,6 @@
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "Band",
-   "author": "Da redação",
-   "title": "Governo tem desafio no controle das emendas parlamentares | Rodrigo Orengo",
-   "link": "https://www.band.com.br/colunistas/rodrigo-orengo/governo-tem-desafio-no-controle-das-emendas-parlamentares-rodrigo-orengo-2",
-   "published": "2026-12-07T14:31:20+00:00",
-   "bias": 0.0,
-   "bucket": "C",
-   "side": "C",
    "factuality": "high",
    "editorial": false,
    "weekly": false,
@@ -74,10 +74,10 @@
   },
   {
    "source": "CartaCapital",
-   "author": "Augusto Diniz",
-   "title": "‘Meu olhar da vida vem do hip hop’, diz Drik Barbosa",
-   "link": "https://www.cartacapital.com.br/blogs/augusto-diniz/meu-olhar-da-vida-vem-do-hip-hop-diz-drik-barbosa/",
-   "published": "2026-12-07T13:28:19+00:00",
+   "author": "Leonardo Miazzo",
+   "title": "As agruras da derrota e os desafios da vitória",
+   "link": "https://www.cartacapital.com.br/artigo/as-agruras-da-derrota-e-os-desafios-da-vitoria/",
+   "published": "2026-12-07T21:35:13+00:00",
    "bias": -1.2,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-07T16:10:02.195601+00:00"
+ "generated_at": "2026-12-08T05:23:11.243624+00:00"
 }
