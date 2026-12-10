@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-09T00",
+ "window": "2026-12-10T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -18,24 +18,38 @@
   },
   {
    "source": "O Globo",
-   "author": "Clima Extremo",
-   "title": "Tribunal declara ilegal plano da Nova Zelândia para reduzir emissões",
-   "link": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/tribunal-declara-ilegal-plano-da-nova-zelandia-para-reduzir-emissoes.ghtml",
-   "published": "2026-12-09T02:45:05.946000+00:00",
+   "author": "Editorial",
+   "title": "Ortodoxia do BC tem de ser mantida em novo governo",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/ortodoxia-do-bc-tem-de-ser-mantida-em-novo-governo.ghtml",
+   "published": "2026-12-10T03:10:00.452000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
+   "factuality": "high",
+   "editorial": true,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Estadão",
+   "author": "Notas & Informações",
+   "title": "Muita pressa, pouca reflexão",
+   "link": "https://www.estadao.com.br/opiniao/muita-pressa-pouca-reflexao/",
+   "published": "2026-12-10T06:02:00+00:00",
+   "bias": 0.5,
+   "bucket": "CR",
+   "side": "R",
    "factuality": "high",
    "editorial": false,
    "weekly": false,
    "preferred": false
   },
   {
-   "source": "Band",
-   "author": "Eduardo Oinegue",
-   "title": "Dá vontade de vomitar no terno e na toga dessa gente",
-   "link": "https://www.band.com.br/colunistas/eduardo-oinegue/da-vontade-de-vomitar-no-terno-e-na-toga-dessa-gente",
-   "published": "2026-12-09T00:50:21+00:00",
+   "source": "G1",
+   "author": "Longevidade Modo de Usar",
+   "title": "Espiritualidade e religiosidade estão associadas a uma melhor qualidade de vida na velhice",
+   "link": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/10/espiritualidade-e-religiosidade-estao-associadas-a-uma-melhor-qualidade-de-vida-na-velhice.ghtml",
+   "published": "2026-12-10T05:00:00+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -47,9 +61,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Universalizar a educação integral exige mais que ampliar matrículas",
-   "link": "https://valor.globo.com/opiniao/coluna/universalizar-a-educacao-integral-exige-mais-que-ampliar-matriculas.ghtml",
-   "published": "2026-12-08T10:00:00.817000+00:00",
+   "title": "As 4 coisas que o governo federal realmente precisa fazer para melhorar a gestão",
+   "link": "https://valor.globo.com/opiniao/coluna/as-4-coisas-que-o-governo-federal-realmente-precisa-fazer-para-melhorar-a-gestao.ghtml",
+   "published": "2026-12-09T13:37:59.412000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -59,26 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Gazeta do Povo",
-   "author": "Renan Ramalho",
-   "title": "Proposta de Gilmar dá ao indicado de Lula poder de enterrar o caso Master no STF",
-   "link": "https://www.gazetadopovo.com.br/vozes/renan-ramalho/proposta-de-gilmar-da-ao-indicado-de-lula-poder-de-enterrar-o-caso-master-no-stf/",
-   "published": "2026-12-09T00:25:00+00:00",
-   "bias": 1.2,
-   "bucket": "R",
-   "side": "R",
-   "factuality": "mixed",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "Brasil 247",
-   "author": "Marcelo Auler",
-   "title": "Globo demite os “jornalistas necessários ao bom jornalismo”",
-   "link": "https://www.brasil247.com/blog/globo-demite-os-jornalistas-necessarios-ao-bom-jornalismo/",
-   "published": "2026-12-08T16:59:05+00:00",
-   "bias": -1.9,
+   "source": "CartaCapital",
+   "author": "Leonardo Miazzo",
+   "title": "A Argentina subterrânea de Milei",
+   "link": "https://www.cartacapital.com.br/artigo/a-argentina-subterranea-de-milei/",
+   "published": "2026-12-09T21:46:21+00:00",
+   "bias": -1.2,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-09T02:54:29.589910+00:00"
+ "generated_at": "2026-12-10T06:27:16.014425+00:00"
 }
