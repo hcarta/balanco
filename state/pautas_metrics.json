@@ -533,18 +533,32 @@
    "generated_at": "2026-12-09T16:23:37.654374+00:00"
   },
   "2026-12-10": {
-   "n_heads": 46,
-   "n_unmatched": 32,
-   "unmatched_rate": 69.6,
-   "n_pautas": 4,
-   "n_emergent": 3,
+   "n_heads": 45,
+   "n_unmatched": 39,
+   "unmatched_rate": 86.7,
+   "n_pautas": 5,
+   "n_emergent": 4,
    "n_reused": 0,
-   "n_new_keys": 3,
+   "n_new_keys": 4,
    "n_front_only": 0,
-   "n_pauta_stories": 59,
+   "n_pauta_stories": 75,
    "n_aliases": 0,
    "date": "2026-12-10",
-   "generated_at": "2026-12-10T06:29:47.865620+00:00"
+   "generated_at": "2026-12-10T23:27:51.192577+00:00"
+  },
+  "2026-12-11": {
+   "n_heads": 36,
+   "n_unmatched": 30,
+   "unmatched_rate": 83.3,
+   "n_pautas": 1,
+   "n_emergent": 0,
+   "n_reused": 0,
+   "n_new_keys": 0,
+   "n_front_only": 0,
+   "n_pauta_stories": 31,
+   "n_aliases": 0,
+   "date": "2026-12-11",
+   "generated_at": "2026-12-11T12:20:52.074514+00:00"
   }
  }
 }
