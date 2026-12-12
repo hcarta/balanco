@@ -1,27 +1,27 @@
 {
  "v": 5,
- "window": "2026-12-11T12",
+ "window": "2026-12-12T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
-   "author": "Rui Tavares",
-   "title": "Ascensão da extrema direita mostra que irresponsáveis de hoje também são covardes",
-   "link": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/ascensao-da-extrema-direita-mostra-que-irresponsaveis-de-hoje-tambem-sao-covardes.shtml",
-   "published": "2026-12-09T02:00:00+00:00",
+   "author": "Conrado Hübner Mendes",
+   "title": "O JusPorn Awards 2026 abre as cortinas",
+   "link": "https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/12/o-jusporn-awards-2026-abre-as-cortinas.shtml",
+   "published": "2026-12-09T22:30:00+00:00",
    "bias": -0.3,
    "bucket": "CL",
    "side": "L",
    "factuality": "high",
    "editorial": false,
    "weekly": true,
-   "preferred": true
+   "preferred": false
   },
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "PGR tem de ser ágil e pedir investigação de ministros do STF",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/pgr-tem-de-ser-agil-e-pedir-investigacao-de-ministros-do-stf.ghtml",
-   "published": "2026-12-11T03:10:00.384000+00:00",
+   "title": "Gadi Eisenkot traz esperança de novos tempos para Israel",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/gadi-eisenkot-traz-esperanca-de-novos-tempos-para-israel.ghtml",
+   "published": "2026-12-12T03:10:00.983000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,25 +31,11 @@
    "preferred": false
   },
   {
-   "source": "CartaCapital",
-   "author": "Editorial",
-   "title": "O direito e a lei da selva",
-   "link": "https://www.cartacapital.com.br/editorial/o-direito-e-a-lei-da-selva/",
-   "published": "2026-12-10T21:41:48+00:00",
-   "bias": -1.2,
-   "bucket": "L",
-   "side": "L",
-   "factuality": "mixed",
-   "editorial": true,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "G1",
-   "author": "Mauro Ferreira",
-   "title": "Livro sobre Doces Bárbaros compila com fluência tudo o que já foi escrito e dito sobre o grupo que 'invadiu' o Brasil há 50 anos com desbunde e liberdade",
-   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/11/livro-sobre-doces-barbaros-compila-com-fluencia-tudo-o-que-ja-foi-escrito-e-dito-sobre-o-grupo-que-invadiu-o-brasil-ha-50-anos-com-desbunde-e-liberdade.ghtml",
-   "published": "2026-12-11T12:08:03+00:00",
+   "source": "Band",
+   "author": "Fernando Schüler",
+   "title": "Fernando Schüler critica condenação de Eduardo Tagliaferro no STF",
+   "link": "https://www.band.com.br/colunistas/fernando-schuler/fernando-schuler-critica-condenacao-de-eduardo-tagliaferro-no-stf",
+   "published": "2026-12-12T03:52:20+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -73,19 +59,33 @@
    "preferred": false
   },
   {
-   "source": "Estadão",
-   "author": "Notas & Informações",
-   "title": "O que falta para investigar os ministros do STF?",
-   "link": "https://www.estadao.com.br/opiniao/o-que-falta-para-investigar-os-ministros-do-stf/",
-   "published": "2026-12-11T06:02:00+00:00",
+   "source": "Brasil 247",
+   "author": "Mohamed Saad Kamil",
+   "title": "Um modelo humanitário único de inclusão e apoio apesar dos desafios",
+   "link": "https://www.brasil247.com/blog/um-modelo-humanitario-unico-de-inclusao-e-apoio-apesar-dos-desafios/",
+   "published": "2026-12-12T03:26:20+00:00",
+   "bias": -1.9,
+   "bucket": "L",
+   "side": "L",
+   "factuality": "mixed",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Veja",
+   "author": "Redação VEJA",
+   "title": "A opinião pragmática de Sergio Moro sobre a Lei da Dosimetria",
+   "link": "https://veja.abril.com.br/politica/a-opiniao-pragmatica-de-sergio-moro-sobre-a-lei-da-dosimetria/",
+   "published": "2026-12-12T02:09:51+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
-   "factuality": "high",
+   "factuality": "mixed",
    "editorial": false,
    "weekly": false,
    "preferred": false
   }
  ],
- "generated_at": "2026-12-11T12:18:59.879832+00:00"
+ "generated_at": "2026-12-12T06:05:05.355268+00:00"
 }

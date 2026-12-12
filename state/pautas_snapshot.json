@@ -1,15 +1,68 @@
 {
- "generated_at": "2026-12-11T12:18:59.879332+00:00",
+ "generated_at": "2026-12-12T06:05:05.354745+00:00",
  "pautas": [
+  {
+   "key": "pgr",
+   "label": "PGR",
+   "links": [
+    "https://www.cnnbrasil.com.br/politica/gonet-ve-prazo-insuficiente-e-pede-que-stf-adie-inicio-da-escala-5x2/",
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pgr-defende-adiamento-do-inicio-da-escala-5x2/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/pgr-defende-mais-tempo-para-a-implementacao-da-escala-5x2.ghtm"
+   ]
+  },
+  {
+   "key": "cidades",
+   "label": "Cidades",
+   "links": [
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
+    "https://www.estadao.com.br/politica/lula-escolhe-kassab-para-assumir-ministerio-das-cidades/"
+   ]
+  },
+  {
+   "key": "nova",
+   "label": "Nova",
+   "links": [
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/"
+   ]
+  },
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/11/por-que-o-mercado-se-frustrou-com-o-pacote-fiscal-analistas-respondem.ghtml",
-    "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/10/pec-do-ajuste-fiscal-texto-que-limita-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-e-aprovado-em-primeiro-turno-como-votaram-os-deputados.ghtml",
-    "https://economia.uol.com.br/noticias/redacao/2026/12/11/entenda-pacote-fiscal-2.htm",
-    "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/",
-    "https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votou-cada-deputado-no-texto-base-da-pec-de-ajuste-fiscal.shtml"
+    "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
+    "https://economia.uol.com.br/noticias/redacao/2026/12/11/promulgacao-pec-ajuste-fiscal-congresso-senado-camara.ghtm"
+   ]
+  },
+  {
+   "key": "paulo-pimenta",
+   "label": "Paulo Pimenta",
+   "links": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml"
+   ]
+  },
+  {
+   "key": "fachin",
+   "label": "Fachin",
+   "links": [
+    "https://oglobo.globo.com/politica/noticia/2026/12/11/fachin-diz-que-nao-colocou-crise-do-stf-debaixo-do-tapete-e-critica-responsabilizacao-coletiva-por-conduta-de-ministros.ghtml",
+    "https://www.cnnbrasil.com.br/politica/fachin-diz-zelar-pela-imagem-do-stf-e-nao-deixar-nada-debaixo-do-tapete/"
+   ]
+  },
+  {
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-projeto-de-lei-para-evitar-paralisacao-do-governo/",
+    "https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml"
+   ]
+  },
+  {
+   "key": "tarcísio-linha-6",
+   "label": "Tarcísio / Linha 6",
+   "links": [
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/governo-tarcisio-troca-comando-de-delegacia-que-investiga-policiais-e-corpos-espalhados-por-sp.shtml"
    ]
   }
  ]
