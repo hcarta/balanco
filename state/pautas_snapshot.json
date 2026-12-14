@@ -1,28 +1,42 @@
 {
- "generated_at": "2026-12-13T10:04:31.711985+00:00",
+ "generated_at": "2026-12-14T01:47:00.575572+00:00",
  "pautas": [
   {
-   "key": "eleição-eua-trump",
-   "label": "Eleição EUA / Trump",
+   "key": "dino",
+   "label": "Dino",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/trump-diz-que-algo-provavelmente-acontecera-em-cuba-em-um-futuro-proximo/",
-    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/13/perdoado-por-trump-homem-e-detido-apos-confronto-em-mesquita-nos-eua.ghtm",
-    "https://www1.folha.uol.com.br/mundo/2026/12/trump-fala-alto-com-zelenski-por-telefone-e-o-acusa-de-obstruir-esforcos-de-paz.shtml"
+    "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
+    "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+    "https://oglobo.globo.com/economia/noticia/2026/12/13/dino-vota-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro.ghtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+    "https://www.cnnbrasil.com.br/politica/dino-antecipa-voto-e-defende-manter-inicio-da-5x2-no-dia-16-de-dezembro/",
+    "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml"
    ]
   },
   {
    "key": "lula",
    "label": "Lula",
    "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/13/esplanada-em-banho-maria-os-motivos-que-levaram-lula-a-adiar-anuncio-de-novos-ministros-antes-de-viagem-aos-eua.ghtml",
-    "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml"
+    "https://www.cnnbrasil.com.br/internacional/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump/",
+    "https://economia.uol.com.br/noticias/redacao/2026/12/13/g20.ghtm",
+    "https://g1.globo.com/politica/noticia/2026/12/13/lula-chega-em-miami-nos-eua-para-participar-da-cupula-do-g20.ghtml"
    ]
   },
   {
-   "key": "obesidade-sus",
-   "label": "Obesidade / SUS",
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
    "links": [
-    "https://www1.folha.uol.com.br/equilibrioesaude/2026/09/pacientes-enfrentam-filas-e-barreiras-para-tratar-saude-mental-no-sus.shtml"
+    "https://www.cnnbrasil.com.br/internacional/trump-recebe-lideres-do-g20-em-resort-de-luxo-enquanto-adia-tensoes-globais/",
+    "https://www.estadao.com.br/internacional/oliver-stuenkel/democratas-iniciam-campanha-presidencial-com-grande-vantagem/",
+    "https://g1.globo.com/mundo/noticia/2026/12/13/trump-e-xi-jinping-se-preparam-para-novo-encontro-em-meio-a-tensoes-entre-eua-e-china.ghtml"
+   ]
+  },
+  {
+   "key": "paraguai",
+   "label": "Paraguai",
+   "links": [
+    "https://www.estadao.com.br/sao-paulo/homem-suspeito-de-integrar-o-pcc-e-preso-no-litoral-norte-de-sp-apos-fugir-de-prisao-no-paraguai-npr/",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/pm-prende-no-litoral-de-sp-membro-do-pcc-foragido-de-presidio-do-paraguai.shtml"
    ]
   },
   {
@@ -30,6 +44,13 @@
    "label": "Argentina / Milei",
    "links": [
     "https://www.estadao.com.br/tecmundo/frankito-o-curioso/pobreza-no-brasil-seria-de-70-segundo-o-criterio-argentino/"
+   ]
+  },
+  {
+   "key": "lula-juros-e-economia",
+   "label": "Lula / juros e economia",
+   "links": [
+    "https://www1.folha.uol.com.br/mercado/2026/12/estados-terao-de-fazer-ajuste-fiscal-e-rever-prioridades-em-2027-diz-secretaria-de-fazenda.shtml"
    ]
   }
  ]

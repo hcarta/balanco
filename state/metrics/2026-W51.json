@@ -1,0 +1,21 @@
+{
+ "week": "2026-W51",
+ "days": {
+  "2026-12-14": {
+   "n_stories": 300,
+   "n_articles": 1206,
+   "median_independent": 2.0,
+   "pct_blindspot": 19.3,
+   "pct_longread": 8.0,
+   "avg_pct": {
+    "L": 6.5,
+    "CL": 11.8,
+    "C": 40.2,
+    "CR": 31.5,
+    "R": 9.9
+   },
+   "date": "2026-12-14",
+   "generated_at": "2026-12-14T01:48:34.000507+00:00"
+  }
+ }
+}

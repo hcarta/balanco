@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-13T00",
+ "window": "2026-12-14T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -31,12 +31,12 @@
    "preferred": false
   },
   {
-   "source": "UOL Notícias",
-   "author": "Mariana Sanches",
-   "title": "Lula vai para o G20 nos EUA e deve levar o mesmo tom duro usado no Mercosul",
-   "link": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/13/lula-vai-para-o-g20-nos-eua-e-deve-levar-o-mesmo-tom-duro-usado-no-mercosul.htm",
-   "published": "2026-12-13T09:57:46.639998+00:00",
-   "bias": -0.2,
+   "source": "G1",
+   "author": "Mauro Ferreira",
+   "title": "Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos feats do EP 'Terradeninguém.com'",
+   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/grupo-racionais-mcs-reune-seu-jorge-max-de-castro-rashid-e-luccas-carlos-nos-feats-do-ep-terradeninguemcom.ghtml",
+   "published": "2026-12-13T21:08:25+00:00",
+   "bias": 0.0,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Indústria brasileira perde espaço enquanto a Ásia avança",
-   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/industria-brasileira-perde-espaco-enquanto-a-asia-avanca.ghtml",
-   "published": "2026-12-13T09:00:01.729000+00:00",
+   "title": "Comércio, indústria e serviços: confira o resumo da economia em outubro",
+   "link": "https://valor.globo.com/brasil/artigo/comercio-industria-e-servicos-confira-o-resumo-da-economia-em-outubro.ghtml",
+   "published": "2026-12-13T17:04:56.279000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -74,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "Alexandre Machado Rosa",
-   "title": "Precisamos falar do SUS (I): do INAMPS ao direito universal à saúde",
-   "link": "https://www.brasil247.com/blog/precisamos-falar-do-sus-i-do-inamps-ao-direito-universal-a-saude/",
-   "published": "2026-12-13T08:28:06+00:00",
+   "author": "Fernando Capotondo",
+   "title": "Os avós e as crianças primeiro: os extremos se tocam no Plano China 2030",
+   "link": "https://www.brasil247.com/blog/os-avos-e-as-criancas-primeiro-os-extremos-se-tocam-no-plano-china-2030/",
+   "published": "2026-12-14T00:15:26+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-13T10:04:31.712560+00:00"
+ "generated_at": "2026-12-14T01:47:00.576452+00:00"
 }
