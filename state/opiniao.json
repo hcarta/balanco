@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-14T00",
+ "window": "2026-12-15T12",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Show de Roger Waters na posse envergonha Brasil",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/show-de-roger-waters-na-posse-envergonha-brasil.ghtml",
-   "published": "2026-12-13T03:10:01.164000+00:00",
+   "title": "Ardis para inflar supersalários não encontram limites",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/ardis-para-inflar-supersalarios-nao-encontram-limites.ghtml",
+   "published": "2026-12-15T03:10:00.310000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,12 +31,12 @@
    "preferred": false
   },
   {
-   "source": "G1",
-   "author": "Mauro Ferreira",
-   "title": "Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos feats do EP 'Terradeninguém.com'",
-   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/grupo-racionais-mcs-reune-seu-jorge-max-de-castro-rashid-e-luccas-carlos-nos-feats-do-ep-terradeninguemcom.ghtml",
-   "published": "2026-12-13T21:08:25+00:00",
-   "bias": 0.0,
+   "source": "UOL Notícias",
+   "author": "Josias de Souza",
+   "title": "PF na casa de Ibaneis é mais lógico do que Master na CEF",
+   "link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/15/pf-na-casa-de-ibaneis-e-mais-logico-do-que-master-na-cef.htm",
+   "published": "2026-12-15T13:27:16.441959+00:00",
+   "bias": -0.2,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Comércio, indústria e serviços: confira o resumo da economia em outubro",
-   "link": "https://valor.globo.com/brasil/artigo/comercio-industria-e-servicos-confira-o-resumo-da-economia-em-outubro.ghtml",
-   "published": "2026-12-13T17:04:56.279000+00:00",
+   "title": "UE resiste à pressão para rever plano sobre agrotóxicos",
+   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/ue-resiste-a-pressao-para-rever-plano-sobre-agrotoxicos.ghtml",
+   "published": "2026-12-15T09:00:00.801000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -61,9 +61,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Tempos difíceis para a liberdade de expressão",
-   "link": "https://www.estadao.com.br/opiniao/tempos-dificeis-para-a-liberdade-de-expressao/",
-   "published": "2026-12-13T06:02:00+00:00",
+   "title": "Senado tem de ouvir a sociedade",
+   "link": "https://www.estadao.com.br/opiniao/senado-tem-de-ouvir-a-sociedade/",
+   "published": "2026-12-15T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -73,12 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Brasil 247",
-   "author": "Fernando Capotondo",
-   "title": "Os avós e as crianças primeiro: os extremos se tocam no Plano China 2030",
-   "link": "https://www.brasil247.com/blog/os-avos-e-as-criancas-primeiro-os-extremos-se-tocam-no-plano-china-2030/",
-   "published": "2026-12-14T00:15:26+00:00",
-   "bias": -1.9,
+   "source": "CartaCapital",
+   "author": "Augusto Diniz",
+   "title": "Novo trabalho dos Racionais evoca São Paulo, a cruel e antimeritocrática ‘selva de pedra’",
+   "link": "https://www.cartacapital.com.br/blogs/augusto-diniz/novo-trabalho-dos-racionais-evoca-sao-paulo-a-cruel-e-antimeritocratica-selva-de-pedra/",
+   "published": "2026-12-15T13:03:53+00:00",
+   "bias": -1.2,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-14T01:47:00.576452+00:00"
+ "generated_at": "2026-12-15T13:29:34.839668+00:00"
 }
