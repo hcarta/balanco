@@ -1,32 +1,53 @@
 {
- "generated_at": "2026-12-15T13:29:34.839103+00:00",
+ "generated_at": "2026-12-16T06:50:13.882394+00:00",
  "pautas": [
   {
-   "key": "ibaneis-rocha",
-   "label": "Ibaneis Rocha",
+   "key": "escala",
+   "label": "Escala",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/ibaneis-rocha-ex-governador-do-df-e-alvo-de-buscas-da-pf-no-caso-master/",
-    "https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-buscas-relacionadas-a-ibaneis-rocha-em-nova-fase-da-operacao-sobre-banco-master.shtml",
-    "https://oglobo.globo.com/politica/noticia/2026/12/15/caso-master-pf-faz-nova-operacao-sobre-fraudes-em-banco-e-vorcaro.ghtml",
-    "https://noticias.uol.com.br/colunas/fabio-serapiao/2026/12/15/pf-operacao-caso-master.htm"
+    "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml",
+    "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-veja-o-que-muda-na-jornada-de-trabalho.ghtml",
+    "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
+   ]
+  },
+  {
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/lula-diz-que-nao-viu-trump-chegar-e-explica-ausencia-em-jantar-entenda/",
+    "https://www.estadao.com.br/internacional/lula-nega-ter-ignorado-trump-e-diz-que-brasil-nao-assinou-declaracao-por-nao-ver-resultados-praticos-npr/",
+    "https://g1.globo.com/mundo/noticia/2026/12/16/os-sinais-que-mostram-o-distanciamento-entre-lula-e-trump-na-cupula-do-g20.ghtml"
+   ]
+  },
+  {
+   "key": "escala-2",
+   "label": "Escala",
+   "links": [
+    "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm",
+    "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-comeca-a-valer-hoje-veja-o-que-muda-na-jornada-de-trabalho-e-entenda-as-novas-regras.ghtml"
+   ]
+  },
+  {
+   "key": "lula",
+   "label": "Lula",
+   "links": [
+    "https://oglobo.globo.com/economia/noticia/2026/12/15/lula-justifica-recusa-do-brasil-em-assinar-comunicado-do-g20-documento-inoperante-e-decisoes-inuteis.ghtml",
+    "https://www.cnnbrasil.com.br/internacional/postura-de-lula-no-g20-e-birra-de-crianca-diz-especialista/"
+   ]
+  },
+  {
+   "key": "dosimetria",
+   "label": "Dosimetria",
+   "links": [
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/carmen-lucia-vota-para-validar-dosimetria-e-placar-no-stf-vai-a-7-a-0.ghtm",
+    "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/"
    ]
   },
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
-    "https://www.estadao.com.br/economia/pacote-fiscal-nao-freia-divida-que-passara-de-100-do-pib-diz-estudo-de-consultoria-da-camara/",
-    "https://economia.uol.com.br/noticias/redacao/2026/12/15/ata-283-reuniao-do-copom.ghtm"
-   ]
-  },
-  {
-   "key": "zanin",
-   "label": "Zanin",
-   "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-zanin-acompanha-relator-e-stf-tem-cinco-votos-para-manter-o-inicio-da-nova-jornada-de-trabalho-na-quarta-feira.ghtml",
-    "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/",
-    "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml"
+    "https://www.estadao.com.br/economia/congresso-pode-votar-pautas-bomba-sobre-as-contas-publicas-e-conta-de-luz-apos-ajuste-fiscal/"
    ]
   }
  ]
