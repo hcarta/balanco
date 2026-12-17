@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-16T00",
+ "window": "2026-12-17T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,14 +19,42 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Doação privada tem de significar corte no fundo eleitoral",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/doacao-privada-tem-de-significar-corte-no-fundo-eleitoral.ghtml",
-   "published": "2026-12-16T03:10:00.818000+00:00",
+   "title": "Atitude quixotesca de Lula no G20 pareceu birra",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/atitude-quixotesca-de-lula-no-g20-pareceu-birra.ghtml",
+   "published": "2026-12-17T03:10:00.602000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
    "editorial": true,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Band",
+   "author": "Fernando Schüler",
+   "title": "Schüler critica decisão contra Dallagnol e vê 'invencionice jurídica'",
+   "link": "https://www.band.com.br/colunistas/fernando-schuler/schuler-critica-decisao-contra-dallagnol-e-ve-invencionice-juridica-2",
+   "published": "2026-12-17T04:00:10+00:00",
+   "bias": 0.0,
+   "bucket": "C",
+   "side": "C",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Valor Econômico",
+   "author": "Valor Econômico",
+   "title": "O que está em jogo na regulação da IA",
+   "link": "https://valor.globo.com/opiniao/coluna/o-que-esta-em-jogo-na-regulacao-da-ia.ghtml",
+   "published": "2026-12-16T15:54:26.778000+00:00",
+   "bias": 0.3,
+   "bucket": "CR",
+   "side": "R",
+   "factuality": "high",
+   "editorial": false,
    "weekly": false,
    "preferred": false
   },
@@ -45,40 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Band",
-   "author": "Eduardo Oinegue",
-   "title": "O Brasil foi expulso de um clube e não consegue voltar",
-   "link": "https://www.band.com.br/colunistas/eduardo-oinegue/o-brasil-foi-expulso-de-um-clube-e-nao-consegue-voltar",
-   "published": "2026-12-16T00:51:25+00:00",
-   "bias": 0.0,
-   "bucket": "C",
-   "side": "C",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "Valor Econômico",
-   "author": "Valor Econômico",
-   "title": "UE resiste à pressão para rever plano sobre agrotóxicos",
-   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/ue-resiste-a-pressao-para-rever-plano-sobre-agrotoxicos.ghtml",
-   "published": "2026-12-15T09:00:00.801000+00:00",
-   "bias": 0.3,
-   "bucket": "CR",
-   "side": "R",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "CartaCapital",
-   "author": "Augusto Diniz",
-   "title": "Novo trabalho dos Racionais evoca São Paulo, a cruel e antimeritocrática ‘selva de pedra’",
-   "link": "https://www.cartacapital.com.br/blogs/augusto-diniz/novo-trabalho-dos-racionais-evoca-sao-paulo-a-cruel-e-antimeritocratica-selva-de-pedra/",
-   "published": "2026-12-15T13:03:53+00:00",
-   "bias": -1.2,
+   "source": "Brasil 247",
+   "author": "Marcia Carmo",
+   "title": "“Brasil busca reduzir dependência do mercado norte-americano. Trump não é confiável”, diz assessor de Lula",
+   "link": "https://www.brasil247.com/blog/brasil-busca-reduzir-dependencia-do-mercado-norte-americano-trump-nao-e-confiavel-diz-assessor-de-lula/",
+   "published": "2026-12-17T01:33:38+00:00",
+   "bias": -1.9,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-16T06:50:13.883305+00:00"
+ "generated_at": "2026-12-17T05:32:13.169278+00:00"
 }

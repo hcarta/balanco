@@ -1,53 +1,68 @@
 {
- "generated_at": "2026-12-16T06:50:13.882394+00:00",
+ "generated_at": "2026-12-17T05:32:13.168726+00:00",
  "pautas": [
   {
-   "key": "escala",
-   "label": "Escala",
+   "key": "chuva",
+   "label": "Chuva",
    "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml",
-    "https://oglobo.globo.com/economia/noticia/2026/12/15/escala-5x2-veja-o-que-muda-na-jornada-de-trabalho.ghtml",
-    "https://www.cnnbrasil.com.br/politica/stf-julga-acoes-transicao-escala-5x2/"
+    "https://www.estadao.com.br/sao-paulo/ruas-viram-rios-e-carros-ficam-submersos-em-sp-previsao-e-de-temporal-ate-sexta-npr/",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/chuva-forte-coloca-sao-paulo-em-atencao-para-alagamentos.shtml",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/cidade-de-sao-paulo-recebeu-em-48-horas-chuva-prevista-para-21-dias-de-dezembro.shtml"
    ]
   },
   {
-   "key": "eleição-eua-trump",
-   "label": "Eleição EUA / Trump",
+   "key": "nunes-marques",
+   "label": "Nunes Marques",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/lula-diz-que-nao-viu-trump-chegar-e-explica-ausencia-em-jantar-entenda/",
-    "https://www.estadao.com.br/internacional/lula-nega-ter-ignorado-trump-e-diz-que-brasil-nao-assinou-declaracao-por-nao-ver-resultados-praticos-npr/",
-    "https://g1.globo.com/mundo/noticia/2026/12/16/os-sinais-que-mostram-o-distanciamento-entre-lula-e-trump-na-cupula-do-g20.ghtml"
+    "https://oglobo.globo.com/politica/noticia/2026/12/16/a-pedido-de-fachin-nunes-marques-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino.ghtml",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/a-pedido-de-fachin-nunes-marques-pauta-caso-deltan-para-quinta-no-tse.ghtm"
    ]
   },
   {
-   "key": "escala-2",
-   "label": "Escala",
+   "key": "jovem",
+   "label": "Jovem",
    "links": [
-    "https://economia.uol.com.br/noticias/redacao/2026/12/16/escala-5x2-veja-regras-para-salario-folgas-e-plantoes.ghtm",
-    "https://oglobo.globo.com/economia/noticia/2026/12/16/escala-5x2-comeca-a-valer-hoje-veja-o-que-muda-na-jornada-de-trabalho-e-entenda-as-novas-regras.ghtml"
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/jovem-arrastado-por-correnteza-durante-chuva-na-grande-sp-consegue-sair-de-corrego-e-e-encontrado-em-casa.ghtml",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-desaparece-apos-ser-arrastado-por-correnteza-de-rio-em-sp/"
    ]
   },
   {
-   "key": "lula",
-   "label": "Lula",
+   "key": "câmara",
+   "label": "Câmara",
    "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/15/lula-justifica-recusa-do-brasil-em-assinar-comunicado-do-g20-documento-inoperante-e-decisoes-inuteis.ghtml",
-    "https://www.cnnbrasil.com.br/internacional/postura-de-lula-no-g20-e-birra-de-crianca-diz-especialista/"
+    "https://oglobo.globo.com/politica/noticia/2026/12/16/camara-altera-texto-do-senado-e-volta-a-prever-punicao-a-bancos-que-recusarem-servicos-a-politicos-investigados.ghtml",
+    "https://www.estadao.com.br/economia/camara-aprova-punicao-a-bancos-por-discriminacao-de-politicos-e-investigados/"
    ]
   },
   {
-   "key": "dosimetria",
-   "label": "Dosimetria",
+   "key": "moraes",
+   "label": "Moraes",
    "links": [
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/carmen-lucia-vota-para-validar-dosimetria-e-placar-no-stf-vai-a-7-a-0.ghtm",
-    "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/"
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/dino-devolve-para-julgamento-processo-sobre-abertura-de-investigacao-contra-moraes/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/processo-moraes-master-volta-julgamento.ghtm"
    ]
   },
   {
-   "key": "lula-juros-e-economia",
-   "label": "Lula / juros e economia",
+   "key": "desenrola",
+   "label": "Desenrola",
    "links": [
-    "https://www.estadao.com.br/economia/congresso-pode-votar-pautas-bomba-sobre-as-contas-publicas-e-conta-de-luz-apos-ajuste-fiscal/"
+    "https://www.estadao.com.br/economia/senado-aprova-mp-do-desenrola-3-com-trecho-para-prorrogar-gas-do-povo-ate-2031-texto-volta-a-camara/",
+    "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml"
+   ]
+  },
+  {
+   "key": "defesa",
+   "label": "Defesa",
+   "links": [
+    "https://www.cnnbrasil.com.br/politica/bolsonaro-pede-reducao-da-pena-para-22-anos-apos-stf-confirmar-dosimetria/",
+    "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml"
+   ]
+  },
+  {
+   "key": "obesidade-sus",
+   "label": "Obesidade / SUS",
+   "links": [
+    "https://www.estadao.com.br/brasil/anvisa-suspende-importacao-de-insumos-de-canetas-antiobesidade-para-farmacias-de-manipulacao/"
    ]
   }
  ]
