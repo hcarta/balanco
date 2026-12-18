@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-17T00",
+ "window": "2026-12-18T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -32,10 +32,10 @@
   },
   {
    "source": "Band",
-   "author": "Fernando Schüler",
-   "title": "Schüler critica decisão contra Dallagnol e vê 'invencionice jurídica'",
-   "link": "https://www.band.com.br/colunistas/fernando-schuler/schuler-critica-decisao-contra-dallagnol-e-ve-invencionice-juridica-2",
-   "published": "2026-12-17T04:00:10+00:00",
+   "author": "Juliana Rosa",
+   "title": "Relatório do BC corta previsão de crescimento em 2027 para 0,7%",
+   "link": "https://www.band.com.br/colunistas/juliana-rosa/relatorio-do-bc-corta-previsao-de-crescimento-em-2027-para-07",
+   "published": "2026-12-17T23:26:04+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "O que está em jogo na regulação da IA",
-   "link": "https://valor.globo.com/opiniao/coluna/o-que-esta-em-jogo-na-regulacao-da-ia.ghtml",
-   "published": "2026-12-16T15:54:26.778000+00:00",
+   "title": "Quem deve decidir como as crianças aprendem: Google ou pais e professores?",
+   "link": "https://valor.globo.com/empresas/marketing/coluna/quem-deve-decidir-como-as-criancas-aprendem-google-ou-pais-e-professores.ghtml",
+   "published": "2026-12-17T12:13:13.765000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -61,9 +61,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "O STF como tribunal de exceção",
-   "link": "https://www.estadao.com.br/opiniao/o-stf-como-tribunal-de-excecao/",
-   "published": "2026-12-16T06:02:00+00:00",
+   "title": "Os empresários que se lasquem",
+   "link": "https://www.estadao.com.br/opiniao/os-empresarios-que-se-lasquem/",
+   "published": "2026-12-17T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -74,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "Marcia Carmo",
-   "title": "“Brasil busca reduzir dependência do mercado norte-americano. Trump não é confiável”, diz assessor de Lula",
-   "link": "https://www.brasil247.com/blog/brasil-busca-reduzir-dependencia-do-mercado-norte-americano-trump-nao-e-confiavel-diz-assessor-de-lula/",
-   "published": "2026-12-17T01:33:38+00:00",
+   "author": "Esmael Morais",
+   "title": "TRE-PR mantém diplomação de Deltan apesar de maioria no TSE",
+   "link": "https://www.brasil247.com/blog/tre-pr-mantem-diplomacao-de-deltan-apesar-de-maioria-no-tse/",
+   "published": "2026-12-17T17:50:14+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-17T05:32:13.169278+00:00"
+ "generated_at": "2026-12-18T01:25:03.647907+00:00"
 }
