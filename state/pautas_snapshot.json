@@ -1,48 +1,62 @@
 {
- "generated_at": "2026-12-18T01:25:03.647413+00:00",
+ "generated_at": "2026-12-19T02:02:13.194475+00:00",
  "pautas": [
+  {
+   "key": "brb",
+   "label": "Brb",
+   "links": [
+    "https://c-level.folha.uol.com.br/financas/2026/12/fux-valida-acordo-entre-df-e-governo-federal-para-salvar-brb.shtml",
+    "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/crise-do-brb-fux-homologa-novo-acordo.ghtml",
+    "https://oglobo.globo.com/economia/noticia/2026/12/18/acordo-da-uniao-com-df-para-salvar-brb-preve-emprestimo-de-r-3-bi-da-caixa.ghtml",
+    "https://c-level.folha.uol.com.br/financas/2026/12/fux-valida-acordo-entre-df-e-governo-federal-para-salvar-brb.shtml",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/"
+   ]
+  },
+  {
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/trump-indica-plano-para-invasao-de-cuba-e-diz-que-alguns-regimes-nao-terao-outra-escolha-a-nao-ser-cair/",
+    "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml",
+    "https://www.estadao.com.br/internacional/republicanos-sinalizam-rebeliao-no-partido-republicano-apos-derrubarem-veto-de-trump-sobre-epstein/"
+   ]
+  },
+  {
+   "key": "boulos",
+   "label": "Boulos",
+   "links": [
+    "https://oglobo.globo.com/politica/noticia/2026/12/18/apos-filiacao-ao-pt-lula-confirma-que-boulos-seguira-na-secretaria-geral-no-proximo-governo.ghtml",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml"
+   ]
+  },
   {
    "key": "lula",
    "label": "Lula",
    "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml",
-    "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml",
-    "https://www.cnnbrasil.com.br/politica/congresso-derruba-vetos-e-retoma-reajustes-para-o-judiciario-senado-e-tcu/"
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-critica-r-68-bi-em-emendas-do-congresso-um-assalto.ghtm",
+    "https://www.cnnbrasil.com.br/politica/lula-critica-fundo-partidario-emendas-e-diz-que-psol-tem-dado-uma-licao-em-nos-durante-filiacoes-ao-pt/"
    ]
   },
   {
-   "key": "tse",
-   "label": "TSE",
+   "key": "união-brasil",
+   "label": "União Brasil",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/fux-suspende-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan/",
-    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-derruba-decisao-de-ministro-do-tse-que-suspendia-diplomacao-de-dallagnol/",
-    "https://oglobo.globo.com/politica/noticia/2026/12/17/fux-suspende-decisao-do-tse-e-mandar-tre-restabelecer-diplomacao-de-deltan.ghtml",
-    "https://www1.folha.uol.com.br/poder/2026/12/fux-reverte-decisao-do-tse-e-devolve-diploma-de-senador-a-deltan-dallagnol.shtml"
-   ]
-  },
-  {
-   "key": "orçamento",
-   "label": "Orçamento",
-   "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/17/orcamento-de-2027-com-superavit-efetivo-de-r-438-bi-e-r-687-bi-em-emendas.ghtml",
-    "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml"
-   ]
-  },
-  {
-   "key": "moraes",
-   "label": "Moraes",
-   "links": [
-    "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml",
-    "https://www.cnnbrasil.com.br/politica/moraes-reduz-penas-de-37-condenados-pelo-8-1-apos-stf-validar-dosimetria/"
+    "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/stf-bens-ibaneis-rocha-rueda.ghtml",
+    "https://c-level.folha.uol.com.br/financas/2026/12/mendonca-determina-bloqueio-de-bens-de-ibaneis-e-antonio-rueda.shtml"
    ]
   },
   {
    "key": "lula-juros-e-economia",
    "label": "Lula / juros e economia",
    "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-seis-dias-apos-aprovar-ajuste-fiscal.ghtml",
-    "https://www.estadao.com.br/economia/congresso-derruba-vetos-a-reajustes-salariais-de-servidores-uma-semana-apos-aprovar-ajuste-fiscal/"
+    "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/"
+   ]
+  },
+  {
+   "key": "tarcísio-linha-6",
+   "label": "Tarcísio / Linha 6",
+   "links": [
+    "https://www.estadao.com.br/politica/lula-diz-governo-paulista-plagiar-projetos-sem-mencionar-tarcisio-nprp/"
    ]
   }
  ]
