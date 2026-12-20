@@ -1,13 +1,27 @@
 {
  "v": 5,
- "window": "2026-12-19T00",
+ "window": "2026-12-20T00",
  "items": [
+  {
+   "source": "Folha de S.Paulo",
+   "author": "Celso Rocha de Barros",
+   "title": "Debate deve comparar os riscos que Brasil correrá com e sem o ajuste fiscal",
+   "link": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/debate-deve-comparar-os-riscos-que-brasil-correra-com-e-sem-o-ajuste-fiscal.shtml",
+   "published": "2026-12-19T15:11:00+00:00",
+   "bias": -0.3,
+   "bucket": "CL",
+   "side": "L",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": true,
+   "preferred": false
+  },
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Lula tem de vetar PL sobre contas de políticos",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/lula-tem-de-vetar-pl-sobre-contas-de-politicos.ghtml",
-   "published": "2026-12-18T03:10:00.486000+00:00",
+   "title": "STF afronta a democracia que jurou guardar",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/stf-afronta-a-democracia-que-jurou-guardar.ghtml",
+   "published": "2026-12-19T03:10:01.275000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -17,28 +31,14 @@
    "preferred": false
   },
   {
-   "source": "Nexo Jornal",
-   "author": "Januária Cristina Alves",
-   "title": "Serendipidade: a palavra que não pode faltar em 2027",
-   "link": "https://www.nexojornal.com.br/colunistas/2026/12/18/internet-algoritmo-distracao-serendipidade",
-   "published": "2026-12-18T03:09:22+00:00",
-   "bias": 0.0,
+   "source": "UOL Notícias",
+   "author": "Joildo Santos",
+   "title": "A proteção digital das crianças também passa pelo celular dos pais",
+   "link": "https://noticias.uol.com.br/colunas/joildo-santos/2026/12/19/quando-a-crianca-pede-o-celular-emprestado-quem-escolhe-o-proximo-video.htm",
+   "published": "2026-12-20T00:39:54.301373+00:00",
+   "bias": -0.2,
    "bucket": "C",
    "side": "C",
-   "factuality": "very_high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "Folha de S.Paulo",
-   "author": "Anna Júlia Lopes",
-   "title": "TRE-PR diz a Dino que só foi comunicado de decisão da 1ª Turma após início da diplomação de Deltan",
-   "link": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/tre-pr-diz-a-dino-que-so-foi-comunicado-de-decisao-da-1a-turma-apos-inicio-da-diplomacao-de-deltan.shtml",
-   "published": "2026-12-19T01:15:00+00:00",
-   "bias": -0.3,
-   "bucket": "CL",
-   "side": "L",
    "factuality": "high",
    "editorial": false,
    "weekly": false,
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Audo terá mais capital político para negociar com os EUA",
-   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/audo-tera-mais-capital-politico-para-negociar-com-os-eua.ghtml",
-   "published": "2026-12-18T21:09:50.488000+00:00",
+   "title": "A satisfação como competência humana",
+   "link": "https://valor.globo.com/inovacao/coluna/a-satisfacao-como-competencia-humana.ghtml",
+   "published": "2026-12-19T14:12:35.435000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -60,10 +60,10 @@
   },
   {
    "source": "Estadão",
-   "author": "Notas & Informações",
-   "title": "O papelão de Lula no G-20",
-   "link": "https://www.estadao.com.br/opiniao/o-papelao-de-lula-no-g-20/",
-   "published": "2026-12-18T06:02:00+00:00",
+   "author": "Rafael Togni",
+   "title": "Ducati Streetfighter V2 chega ao Brasil com novo motor de 890 cilindradas para ficar abaixo da Stree",
+   "link": "https://www.estadao.com.br/jornal-do-carro/colunas/ducati-streetfighter-v2-chega-ao-brasil-com-novo-motor-de-890-cilindradas-para-ficar-abaixo-da-stree/",
+   "published": "2026-12-19T08:30:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -74,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "Ricardo Nêggo Tom",
-   "title": "A Bancada Evangélica apoia a violência contra as mulheres",
-   "link": "https://www.brasil247.com/blog/a-bancada-evangelica-apoia-a-violencia-contra-as-mulheres/",
-   "published": "2026-12-18T22:33:35+00:00",
+   "author": "Alexandre Fleming",
+   "title": "Quarenta anos no mesmo fio",
+   "link": "https://www.brasil247.com/blog/quarenta-anos-no-mesmo-fio/",
+   "published": "2026-12-20T00:33:09+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-19T02:02:13.195037+00:00"
+ "generated_at": "2026-12-20T00:43:06.176395+00:00"
 }
