@@ -1,44 +1,53 @@
 {
- "generated_at": "2026-12-20T00:43:06.175912+00:00",
+ "generated_at": "2026-12-21T00:23:15.356235+00:00",
  "pautas": [
   {
-   "key": "governo-propõe-acordo-para-adiar-início-de-novos-impostos-da-reforma-t",
-   "label": "Governo propõe acordo para adiar início de novos impostos da reforma t",
+   "key": "lula-juros-e-economia",
+   "label": "Lula / juros e economia",
    "links": [
-    "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
-    "https://economia.uol.com.br/noticias/redacao/2026/12/19/governo-quer-adiar-para-marco-nova-fase-da-reforma-tributaria.ghtm",
-    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/"
+    "https://oglobo.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes-estima-governo.ghtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml"
    ]
   },
   {
-   "key": "governo-lula",
-   "label": "Governo Lula",
+   "key": "margareth",
+   "label": "Margareth",
    "links": [
-    "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
-    "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/"
+    "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+    "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-permanencia-de-esther-dweck-marinho-e-margareth-em-ministerio-no-quarto-mandato.ghtml",
+    "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/"
    ]
   },
   {
-   "key": "tarcísio-linha-6",
-   "label": "Tarcísio / Linha 6",
+   "key": "orçamento",
+   "label": "Orçamento",
    "links": [
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/19/tarcisio-visita-cidades-alagadas-e-diz-nao-saber-como-resolver-o-problema.htm",
-    "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/tarcisio-visita-alto-tiete-e-diz-nao-haver-solucao-para-chuvas-no-estado-de-sao-paulo.ghtml"
-   ]
-  },
-  {
-   "key": "tubarão",
-   "label": "Tubarão",
-   "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/19/moraes-reduz-pena-de-fatima-de-tubarao-pelos-atos-golpistas-apos-lei-da-dosimetria.ghtml",
-    "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-fatima-de-tubarao-de-17-anos-para-11-anos-e-6-meses/"
+    "https://www.estadao.com.br/politica/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento/",
+    "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento.htm"
    ]
   },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/cubanos-estarao-muito-melhores-com-intervencao-dos-eua-diz-futuro-secretario-de-trump/"
+    "https://www.cnnbrasil.com.br/internacional/trump-quer-oferecer-vitoria-ao-seu-eleitorado-com-invasao-em-cuba-diz-especialista/",
+    "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml"
+   ]
+  },
+  {
+   "key": "flávio-bolsonaro",
+   "label": "Flávio Bolsonaro",
+   "links": [
+    "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/",
+    "https://oglobo.globo.com/politica/noticia/2026/12/20/corregedor-do-tse-admite-acao-contra-flavio-bolsonaro-e-prefeito-de-salvador-por-reducao-de-frota-de-onibus-no-segundo-turno.ghtml"
+   ]
+  },
+  {
+   "key": "argentina-milei",
+   "label": "Argentina / Milei",
+   "links": [
+    "https://www.estadao.com.br/tecmundo/frankito-o-curioso/zimbabue-o-pais-pobre-que-consome-tanta-carne-quanto-a-argentina/"
    ]
   }
  ]

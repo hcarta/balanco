@@ -98,20 +98,20 @@
    "generated_at": "2026-12-19T21:43:19.564466+00:00"
   },
   "2026-12-20": {
-   "n_stories": 555,
-   "n_articles": 2568,
-   "median_independent": 2,
-   "pct_blindspot": 21.1,
-   "pct_longread": 8.6,
+   "n_stories": 478,
+   "n_articles": 2130,
+   "median_independent": 2.0,
+   "pct_blindspot": 20.7,
+   "pct_longread": 7.7,
    "avg_pct": {
-    "L": 7.1,
-    "CL": 11.7,
-    "C": 37.1,
-    "CR": 36.0,
-    "R": 8.0
+    "L": 8.5,
+    "CL": 10.8,
+    "C": 39.3,
+    "CR": 33.7,
+    "R": 7.6
    },
    "date": "2026-12-20",
-   "generated_at": "2026-12-20T00:44:49.292452+00:00"
+   "generated_at": "2026-12-20T20:43:42.827672+00:00"
   }
  }
 }

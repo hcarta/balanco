@@ -673,18 +673,32 @@
    "generated_at": "2026-12-19T21:43:19.668674+00:00"
   },
   "2026-12-20": {
-   "n_heads": 36,
-   "n_unmatched": 33,
-   "unmatched_rate": 91.7,
+   "n_heads": 45,
+   "n_unmatched": 38,
+   "unmatched_rate": 84.4,
    "n_pautas": 5,
-   "n_emergent": 3,
+   "n_emergent": 2,
    "n_reused": 2,
-   "n_new_keys": 1,
+   "n_new_keys": 0,
    "n_front_only": 0,
-   "n_pauta_stories": 34,
+   "n_pauta_stories": 24,
    "n_aliases": 0,
    "date": "2026-12-20",
-   "generated_at": "2026-12-20T00:44:49.359747+00:00"
+   "generated_at": "2026-12-20T20:43:42.893017+00:00"
+  },
+  "2026-12-21": {
+   "n_heads": 41,
+   "n_unmatched": 32,
+   "unmatched_rate": 78.0,
+   "n_pautas": 6,
+   "n_emergent": 2,
+   "n_reused": 0,
+   "n_new_keys": 2,
+   "n_front_only": 0,
+   "n_pauta_stories": 27,
+   "n_aliases": 1,
+   "date": "2026-12-21",
+   "generated_at": "2026-12-21T00:25:01.462609+00:00"
   }
  }
 }
