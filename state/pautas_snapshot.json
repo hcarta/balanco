@@ -1,44 +1,31 @@
 {
- "generated_at": "2026-12-22T04:07:24.776949+00:00",
+ "generated_at": "2026-12-22T19:13:34.257149+00:00",
  "pautas": [
   {
-   "key": "dino",
-   "label": "Dino",
+   "key": "flávio-bolsonaro",
+   "label": "Flávio Bolsonaro",
    "links": [
-    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/",
-    "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm",
-    "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
-    "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
-    "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/21/a-atuacao-de-trabuco-no-adiamento-da-reforma-tributaria-e-seus-significados.ghtml"
+    "https://www.estadao.com.br/politica/o-que-liga-flavio-bolsonaro-a-willer-tomaz-entenda-por-que-os-dois-estao-na-mira-da-pf-npr/",
+    "https://noticias.uol.com.br/colunas/fabio-serapiao/2026/12/22/pf-cumpre-mandados-em-investigacao-sobre-flavio-bolsonaro-e-willer-tomaz.htm",
+    "https://www.cnnbrasil.com.br/politica/o-que-se-sabe-sobre-a-relacao-de-flavio-bolsonaro-com-willer-tomaz/",
+    "https://oglobo.globo.com/politica/noticia/2026/12/22/safari-na-africa-do-sul-mansao-em-angra-e-bets-o-que-se-sabe-sobre-a-relacao-entre-flavio-bolsonaro-e-willer-tomaz.ghtml"
    ]
   },
   {
-   "key": "hugo-motta",
-   "label": "Hugo Motta",
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
    "links": [
-    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/mendonca-autoriza-pf-a-investigar-ligacoes-entre-hugo-motta-e-daniel-vorcaro-no-caso-master/",
-    "https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
-    "https://oglobo.globo.com/politica/noticia/2026/12/21/mendonca-do-stf-autoriza-abertura-de-inquerito-contra-hugo-motta-no-caso-master.ghtml",
-    "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml",
-    "https://www.cnnbrasil.com.br/politica/mendonca-autoriza-inquerito-contra-hugo-motta-no-caso-master/"
+    "https://oglobo.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-diz-nao-poder-aceitar-convite-de-lula-para-ministerio.ghtml",
+    "https://www1.folha.uol.com.br/poder/2026/12/presidente-do-republicanos-diz-recusar-convite-de-lula-em-respeito-a-eleitor-de-centro-direita.shtml",
+    "https://www.cnnbrasil.com.br/internacional/eisenkot-novo-premie-de-israel-chega-aos-eua-para-primeira-reuniao-com-trump/"
    ]
   },
   {
-   "key": "gilmar-mendes",
-   "label": "Gilmar Mendes",
+   "key": "trabuco",
+   "label": "Trabuco",
    "links": [
-    "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/stf-comeca-a-julgar-regras-para-colocar-fim-a-guerra-de-liminares-entre-ministros-gilmar-mendes-vota-para-proibir-que-um-derrube-sozinho-a-decisao-do-outro.ghtml",
-    "https://oglobo.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-vetar-ministros-dos-supremo-de-derrubar-decisoes-de-colegas.ghtml",
-    "https://www.cnnbrasil.com.br/politica/os-recados-de-gilmar-mendes-no-julgamento-sobre-os-limites-para-decisoes-monocraticas-de-ministros-do-stf/"
-   ]
-  },
-  {
-   "key": "lula",
-   "label": "Lula",
-   "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-e-isnaldo-como-ministros-no-quarto-mandato-de-lula.ghtml",
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
-    "https://www.estadao.com.br/politica/lula-escolhe-jader-filho-para-comunicacoes-e-renan-filho-para-transportes/"
+    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml",
+    "https://www.estadao.com.br/politica/raquel-landim/trabuco-alckmin-e-isnaldo-a-trinca-de-um-governo-lula-centrista/"
    ]
   }
  ]

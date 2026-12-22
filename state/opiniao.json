@@ -1,21 +1,7 @@
 {
  "v": 5,
- "window": "2026-12-22T00",
+ "window": "2026-12-22T18",
  "items": [
-  {
-   "source": "Folha de S.Paulo",
-   "author": "Celso Rocha de Barros",
-   "title": "Debate deve comparar os riscos que Brasil correrá com e sem o ajuste fiscal",
-   "link": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/debate-deve-comparar-os-riscos-que-brasil-correra-com-e-sem-o-ajuste-fiscal.shtml",
-   "published": "2026-12-19T15:11:00+00:00",
-   "bias": -0.3,
-   "bucket": "CL",
-   "side": "L",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": true,
-   "preferred": false
-  },
   {
    "source": "O Globo",
    "author": "Editorial",
@@ -31,14 +17,28 @@
    "preferred": false
   },
   {
-   "source": "Band",
-   "author": "Fernando Mitre",
-   "title": "Mitre: O MDB volta ao núcleo do Governo",
-   "link": "https://www.band.com.br/colunistas/fernando-mitre/mitre-o-mdb-volta-ao-nucleo-do-governo",
-   "published": "2026-12-22T03:23:05+00:00",
+   "source": "Nexo Jornal",
+   "author": "Luiz Augusto Campos",
+   "title": "Quem subirá a rampa do Planalto com Lula em 2027?",
+   "link": "https://www.nexojornal.com.br/colunistas/2026/12/22/lula-posse-2027-politica-governo-brasilia",
+   "published": "2026-12-22T18:36:58+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
+   "factuality": "very_high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Folha de S.Paulo",
+   "author": "Carlos Petrocilo",
+   "title": "Nunes adota tom conciliador e diz que respeita acordo de Lula com MDB",
+   "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-adota-com-conciliador-e-diz-que-respeita-acordo-de-lula-com-mdb.shtml",
+   "published": "2026-12-22T19:00:00+00:00",
+   "bias": -0.3,
+   "bucket": "CL",
+   "side": "L",
    "factuality": "high",
    "editorial": false,
    "weekly": false,
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "IA deve complicar a vida de Trabuco em 2027",
-   "link": "https://valor.globo.com/empresas/coluna/ia-deve-complicar-a-vida-de-trabuco-em-2027.ghtml",
-   "published": "2026-12-21T21:17:06.313000+00:00",
+   "title": "El Niño atingirá pico em janeiro, mas seus efeitos se prolongarão",
+   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/el-nino-atingira-pico-em-janeiro-mas-seus-efeitos-se-prolongarao.ghtml",
+   "published": "2026-12-22T10:43:51.249000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -61,9 +61,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "O arreganho da milícia digital de Lula",
-   "link": "https://www.estadao.com.br/opiniao/o-arreganho-da-milicia-digital-de-lula/",
-   "published": "2026-12-21T06:02:00+00:00",
+   "title": "Um tarefeiro no Itamaraty",
+   "link": "https://www.estadao.com.br/opiniao/um-tarefeiro-no-itamaraty/",
+   "published": "2026-12-22T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -73,12 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Brasil 247",
-   "author": "Felipe Pires",
-   "title": "A cidade que deve ao samba: previsibilidade também é respeito",
-   "link": "https://www.brasil247.com/blog/a-cidade-que-deve-ao-samba-previsibilidade-tambem-e-respeito/",
-   "published": "2026-12-21T23:36:16+00:00",
-   "bias": -1.9,
+   "source": "CartaCapital",
+   "author": "Leonardo Miazzo",
+   "title": "Quanto de vida nos resta?",
+   "link": "https://www.cartacapital.com.br/opiniao/quanto-de-vida-nos-resta/",
+   "published": "2026-12-22T18:35:06+00:00",
+   "bias": -1.2,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-22T04:07:24.777416+00:00"
+ "generated_at": "2026-12-22T19:13:34.257624+00:00"
 }

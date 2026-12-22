@@ -701,18 +701,18 @@
    "generated_at": "2026-12-21T23:18:04.037321+00:00"
   },
   "2026-12-22": {
-   "n_heads": 40,
-   "n_unmatched": 40,
-   "unmatched_rate": 100.0,
-   "n_pautas": 4,
-   "n_emergent": 4,
-   "n_reused": 1,
-   "n_new_keys": 3,
+   "n_heads": 38,
+   "n_unmatched": 31,
+   "unmatched_rate": 81.6,
+   "n_pautas": 3,
+   "n_emergent": 1,
+   "n_reused": 0,
+   "n_new_keys": 1,
    "n_front_only": 0,
-   "n_pauta_stories": 18,
-   "n_aliases": 2,
+   "n_pauta_stories": 29,
+   "n_aliases": 0,
    "date": "2026-12-22",
-   "generated_at": "2026-12-22T04:09:48.075206+00:00"
+   "generated_at": "2026-12-22T19:15:32.217573+00:00"
   }
  }
 }
