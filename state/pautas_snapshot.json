@@ -1,53 +1,44 @@
 {
- "generated_at": "2026-12-21T00:23:15.356235+00:00",
+ "generated_at": "2026-12-22T04:07:24.776949+00:00",
  "pautas": [
   {
-   "key": "lula-juros-e-economia",
-   "label": "Lula / juros e economia",
+   "key": "dino",
+   "label": "Dino",
    "links": [
-    "https://oglobo.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-pode-ter-impacto-fiscal-de-ate-r-113-bilhoes-estima-governo.ghtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml"
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-julga-acordo-que-adia-reforma-tributaria-para-marco-de-2027/",
+    "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm",
+    "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
+    "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+    "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/21/a-atuacao-de-trabuco-no-adiamento-da-reforma-tributaria-e-seus-significados.ghtml"
    ]
   },
   {
-   "key": "margareth",
-   "label": "Margareth",
+   "key": "hugo-motta",
+   "label": "Hugo Motta",
    "links": [
-    "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
-    "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-permanencia-de-esther-dweck-marinho-e-margareth-em-ministerio-no-quarto-mandato.ghtml",
-    "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/"
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/mendonca-autoriza-pf-a-investigar-ligacoes-entre-hugo-motta-e-daniel-vorcaro-no-caso-master/",
+    "https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
+    "https://oglobo.globo.com/politica/noticia/2026/12/21/mendonca-do-stf-autoriza-abertura-de-inquerito-contra-hugo-motta-no-caso-master.ghtml",
+    "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml",
+    "https://www.cnnbrasil.com.br/politica/mendonca-autoriza-inquerito-contra-hugo-motta-no-caso-master/"
    ]
   },
   {
-   "key": "orçamento",
-   "label": "Orçamento",
+   "key": "gilmar-mendes",
+   "label": "Gilmar Mendes",
    "links": [
-    "https://www.estadao.com.br/politica/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento/",
-    "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento.htm"
+    "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/stf-comeca-a-julgar-regras-para-colocar-fim-a-guerra-de-liminares-entre-ministros-gilmar-mendes-vota-para-proibir-que-um-derrube-sozinho-a-decisao-do-outro.ghtml",
+    "https://oglobo.globo.com/politica/noticia/2026/12/21/gilmar-vota-para-vetar-ministros-dos-supremo-de-derrubar-decisoes-de-colegas.ghtml",
+    "https://www.cnnbrasil.com.br/politica/os-recados-de-gilmar-mendes-no-julgamento-sobre-os-limites-para-decisoes-monocraticas-de-ministros-do-stf/"
    ]
   },
   {
-   "key": "eleição-eua-trump",
-   "label": "Eleição EUA / Trump",
+   "key": "lula",
+   "label": "Lula",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/trump-quer-oferecer-vitoria-ao-seu-eleitorado-com-invasao-em-cuba-diz-especialista/",
-    "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml"
-   ]
-  },
-  {
-   "key": "flávio-bolsonaro",
-   "label": "Flávio Bolsonaro",
-   "links": [
-    "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/",
-    "https://oglobo.globo.com/politica/noticia/2026/12/20/corregedor-do-tse-admite-acao-contra-flavio-bolsonaro-e-prefeito-de-salvador-por-reducao-de-frota-de-onibus-no-segundo-turno.ghtml"
-   ]
-  },
-  {
-   "key": "argentina-milei",
-   "label": "Argentina / Milei",
-   "links": [
-    "https://www.estadao.com.br/tecmundo/frankito-o-curioso/zimbabue-o-pais-pobre-que-consome-tanta-carne-quanto-a-argentina/"
+    "https://oglobo.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-e-isnaldo-como-ministros-no-quarto-mandato-de-lula.ghtml",
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
+    "https://www.estadao.com.br/politica/lula-escolhe-jader-filho-para-comunicacoes-e-renan-filho-para-transportes/"
    ]
   }
  ]

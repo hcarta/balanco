@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-21T00",
+ "window": "2026-12-22T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Janones age como um miliciano digital",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/janones-age-como-um-miliciano-digital.ghtml",
-   "published": "2026-12-20T03:10:00.385000+00:00",
+   "title": "Alckmin terá de otimizar gastos em segurança",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/alckmin-tera-de-otimizar-gastos-em-seguranca.ghtml",
+   "published": "2026-12-22T03:10:00.679000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,25 +31,39 @@
    "preferred": false
   },
   {
-   "source": "Nexo Jornal",
-   "author": "Carolina Alves",
-   "title": "Ajuste fiscal: quando a teoria econômica vira dogma",
-   "link": "https://www.nexojornal.com.br/colunistas/2026/12/20/ajuste-fiscal-governo-lula-taxa-selic-pib-do-brasil",
-   "published": "2026-12-20T21:20:29+00:00",
+   "source": "Band",
+   "author": "Fernando Mitre",
+   "title": "Mitre: O MDB volta ao núcleo do Governo",
+   "link": "https://www.band.com.br/colunistas/fernando-mitre/mitre-o-mdb-volta-ao-nucleo-do-governo",
+   "published": "2026-12-22T03:23:05+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
-   "factuality": "very_high",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Valor Econômico",
+   "author": "Valor Econômico",
+   "title": "IA deve complicar a vida de Trabuco em 2027",
+   "link": "https://valor.globo.com/empresas/coluna/ia-deve-complicar-a-vida-de-trabuco-em-2027.ghtml",
+   "published": "2026-12-21T21:17:06.313000+00:00",
+   "bias": 0.3,
+   "bucket": "CR",
+   "side": "R",
+   "factuality": "high",
    "editorial": false,
    "weekly": false,
    "preferred": false
   },
   {
    "source": "Estadão",
-   "author": "Paulo Morais Lopes",
-   "title": "Quem guarda o guardião?",
-   "link": "https://www.estadao.com.br/opiniao/espaco-aberto/quem-guarda-o-guardiao/",
-   "published": "2026-12-20T13:01:45+00:00",
+   "author": "Notas & Informações",
+   "title": "O arreganho da milícia digital de Lula",
+   "link": "https://www.estadao.com.br/opiniao/o-arreganho-da-milicia-digital-de-lula/",
+   "published": "2026-12-21T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -60,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "Oliveiros Marques",
-   "title": "Parlamentares católicos e evangélicos confessam",
-   "link": "https://www.brasil247.com/blog/parlamentares-catolicos-e-evangelicos-confessam/",
-   "published": "2026-12-21T00:17:22+00:00",
+   "author": "Felipe Pires",
+   "title": "A cidade que deve ao samba: previsibilidade também é respeito",
+   "link": "https://www.brasil247.com/blog/a-cidade-que-deve-ao-samba-previsibilidade-tambem-e-respeito/",
+   "published": "2026-12-21T23:36:16+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -71,21 +85,7 @@
    "editorial": false,
    "weekly": false,
    "preferred": false
-  },
-  {
-   "source": "Gazeta do Povo",
-   "author": "Alexandre Garcia",
-   "title": "Tagliaferro é condenado a 11 anos de prisão. E quem dava as ordens?",
-   "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/tagliaferro-condenado-11-anos-prisao-quem-dava-as-ordens/",
-   "published": "2026-12-21T00:04:27+00:00",
-   "bias": 1.2,
-   "bucket": "R",
-   "side": "R",
-   "factuality": "mixed",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
   }
  ],
- "generated_at": "2026-12-21T00:23:15.356619+00:00"
+ "generated_at": "2026-12-22T04:07:24.777416+00:00"
 }
