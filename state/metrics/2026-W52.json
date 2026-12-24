@@ -34,20 +34,36 @@
    "generated_at": "2026-12-22T19:15:32.142929+00:00"
   },
   "2026-12-23": {
-   "n_stories": 458,
-   "n_articles": 1868,
+   "n_stories": 466,
+   "n_articles": 2033,
    "median_independent": 2.0,
-   "pct_blindspot": 21.2,
-   "pct_longread": 7.9,
+   "pct_blindspot": 22.1,
+   "pct_longread": 8.8,
    "avg_pct": {
-    "L": 7.8,
-    "CL": 11.2,
-    "C": 43.9,
-    "CR": 29.4,
-    "R": 7.6
+    "L": 7.6,
+    "CL": 11.6,
+    "C": 40.6,
+    "CR": 31.3,
+    "R": 8.7
    },
    "date": "2026-12-23",
-   "generated_at": "2026-12-23T00:01:02.011210+00:00"
+   "generated_at": "2026-12-23T19:46:09.703084+00:00"
+  },
+  "2026-12-24": {
+   "n_stories": 465,
+   "n_articles": 2088,
+   "median_independent": 2,
+   "pct_blindspot": 20.6,
+   "pct_longread": 9.7,
+   "avg_pct": {
+    "L": 7.5,
+    "CL": 12.5,
+    "C": 40.1,
+    "CR": 31.5,
+    "R": 8.3
+   },
+   "date": "2026-12-24",
+   "generated_at": "2026-12-24T00:11:57.765911+00:00"
   }
  }
 }

@@ -17,11 +17,11 @@
    "revisar": false
   },
   "g1": {
-   "total": 1,
+   "total": 2,
    "falso": 0,
    "enganoso": 0,
    "verdadeiro": 0,
-   "checagem": 1,
+   "checagem": 2,
    "revisar": false
   },
   "terra": {
@@ -433,6 +433,19 @@
    "score": 0.5,
    "date": "2026-10-27T18:24:41+00:00",
    "terms": "bolsonaro;derrota;eleição;flávio"
+  },
+  {
+   "source_id": "g1",
+   "source": "G1",
+   "article": "CNPJ técnico é obrigatório para autônomos e profissionais liberais",
+   "article_link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/22/cnpj-tecnico-e-obrigatorio-para-autonomos-e-profissionais-liberais.ghtml",
+   "check": "‘CNPJ técnico’ não será obrigatório para todos os autônomos",
+   "check_link": "https://www.agencialupa.org/verificacao/2026/12/11/cnpj-tecnico-nao-sera-obrigatorio-para-todos-os-autonomos/",
+   "checker": "Agência Lupa",
+   "verdict": "checagem",
+   "score": 0.84,
+   "date": "2026-12-11T13:07:02+00:00",
+   "terms": "autônomos;cnpj;obrigatório;técnico"
   }
  ]
 }

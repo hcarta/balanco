@@ -1,65 +1,68 @@
 {
- "generated_at": "2026-12-22T23:59:18.138568+00:00",
+ "generated_at": "2026-12-24T00:09:51.248671+00:00",
  "pautas": [
   {
-   "key": "eleição-eua-trump",
-   "label": "Eleição EUA / Trump",
+   "key": "lula",
+   "label": "Lula",
    "links": [
-    "https://oglobo.globo.com/mundo/noticia/2026/12/22/lula-concede-aval-a-embaixador-dos-eua.ghtml",
-    "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
-    "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/22/brasil-da-aval-a-embaixador-de-trump-que-devolve-visto-a-brasileira.htm",
-    "https://www.cnnbrasil.com.br/internacional/rubio-anuncia-acordo-com-governo-brasileiro-sobre-agrement-para-embaixador-americano/",
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-que-aceita-indicacao-do-republicanos-para-ministerio-apos-resistir-a-nomeacao.shtml"
+    "https://www.cnnbrasil.com.br/politica/lula-segura-anuncio-de-ministros-da-justica-e-educacao/",
+    "https://www.estadao.com.br/politica/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4/",
+    "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-deve-ter-conversa-com-atual-ministro-da-educacao-antes-de-anunciar-fonteles-para-o-proximo-mandato.ghtml"
    ]
   },
   {
-   "key": "flávio-bolsonaro",
-   "label": "Flávio Bolsonaro",
+   "key": "gleisi",
+   "label": "Gleisi",
    "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/22/tse-admite-acao-de-flavio-bolsonaro-contra-lula-e-alckmin-por-abuso-de-poder-politico-e-economico.ghtml",
-    "https://www1.folha.uol.com.br/poder/2026/12/tse-aceita-abrir-investigacao-contra-lula-e-alckmin-apos-pedido-de-flavio-sobre-medidas-eleitoreiras.shtml",
-    "https://www.cnnbrasil.com.br/politica/flavio-acusa-moraes-de-perseguicao-e-diz-que-operacao-da-pf-e-fruto-de-investigacao-ilegal/",
-    "https://www.estadao.com.br/politica/o-que-liga-flavio-bolsonaro-a-willer-tomaz-entenda-por-que-os-dois-estao-na-mira-da-pf-npr/",
-    "https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml"
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm"
    ]
   },
   {
    "key": "trabuco",
    "label": "Trabuco",
    "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml",
-    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml"
+    "https://www.estadao.com.br/economia/alvaro-gribel/trabuco-seguir-trinca-pessoa-salto-borges-sucesso-questao-fiscal/",
+    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml"
    ]
   },
   {
-   "key": "grande-abc",
-   "label": "Grande Abc",
+   "key": "rui-costa",
+   "label": "Rui Costa",
    "links": [
-    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/cidade-de-sp-recorde-calor-estado-de-atencao-alagamentos.ghtml",
-    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-recorde-de-calor-chuva-forte-provoca-alagamentos-em-sao-paulo-e-no-grande-abc/"
+    "https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml",
+    "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml"
    ]
   },
   {
-   "key": "defesa-civil",
-   "label": "Defesa Civil",
+   "key": "fachin",
+   "label": "Fachin",
    "links": [
-    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/rio-sistema-alerta-rio-calor.ghtml",
-    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-de-janeiro-entra-em-calor-4-penultimo-nivel-da-escala-e-defesa-civil-dispara-alerta-severo-para-moradores-da-capital/"
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-diz-que-rede-de-extremistas-planejava-provocar-guerra-civil-incendiar-stf-e-matar-ministros/",
+    "https://www.cnnbrasil.com.br/politica/grupo-que-planejou-ataques-durante-a-posse-planejava-incendiar-stf-e-assassinar-ministros/"
    ]
   },
   {
-   "key": "diamante",
-   "label": "Diamante",
+   "key": "novo",
+   "label": "Novo",
    "links": [
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/trem-sao-paulo-dezembro-2026.ghtm",
-    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/falha-de-energia-afeta-operacao-na-linha-8-diamante-nesta-terca-feira-passageiros-relatam-espera-de-45-minutos.ghtml"
+    "https://www.estadao.com.br/paladar/bebida/os-melhores-espumantes-para-brindar-o-natal-e-o-ano-novo/",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/veja-os-melhores-horarios-para-pegar-a-estrada-no-natal-e-no-ano-novo-em-sp.shtml"
    ]
   },
   {
-   "key": "argentina-milei",
-   "label": "Argentina / Milei",
+   "key": "bolsa",
+   "label": "Bolsa",
    "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/22/governo-brasileiro-convida-vice-de-milei-para-posse-de-lula.ghtml"
+    "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-aceleracao-do-ipca-15-e-expectativa-por-inflacao-dos-eua.shtml",
+    "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
+   ]
+  },
+  {
+   "key": "eleição-eua-trump",
+   "label": "Eleição EUA / Trump",
+   "links": [
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/brasil-ve-ameaca-a-paz-em-exercicios-dos-eua-perto-de-cuba.ghtm"
    ]
   }
  ]

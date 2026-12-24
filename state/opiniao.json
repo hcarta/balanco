@@ -1,13 +1,27 @@
 {
  "v": 5,
- "window": "2026-12-22T18",
+ "window": "2026-12-24T00",
  "items": [
+  {
+   "source": "Folha de S.Paulo",
+   "author": "Rui Tavares",
+   "title": "A democracia que não se protege deixa de sê-lo",
+   "link": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/a-democracia-que-nao-se-protege-deixa-de-se-lo.shtml",
+   "published": "2026-12-23T02:00:00+00:00",
+   "bias": -0.3,
+   "bucket": "CL",
+   "side": "L",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": true,
+   "preferred": true
+  },
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Alckmin terá de otimizar gastos em segurança",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/alckmin-tera-de-otimizar-gastos-em-seguranca.ghtml",
-   "published": "2026-12-22T03:10:00.679000+00:00",
+   "title": "É preciso investigar policiais omissos em espancamento",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/e-preciso-investigar-policiais-omissos-em-espancamento.ghtml",
+   "published": "2026-12-23T03:10:00.914000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -17,28 +31,14 @@
    "preferred": false
   },
   {
-   "source": "Nexo Jornal",
-   "author": "Luiz Augusto Campos",
-   "title": "Quem subirá a rampa do Planalto com Lula em 2027?",
-   "link": "https://www.nexojornal.com.br/colunistas/2026/12/22/lula-posse-2027-politica-governo-brasilia",
-   "published": "2026-12-22T18:36:58+00:00",
+   "source": "Band",
+   "author": "Caiã Messina",
+   "title": "Lula viaja a SP para o Natal e fará pronunciamento em rádio e TV na quinta",
+   "link": "https://www.band.com.br/colunistas/bastidores-de-brasilia/lula-viaja-a-sp-para-o-natal-e-fara-pronunciamento-em-radio-e-tv-na-quinta",
+   "published": "2026-12-23T18:15:38+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
-   "factuality": "very_high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "Folha de S.Paulo",
-   "author": "Carlos Petrocilo",
-   "title": "Nunes adota tom conciliador e diz que respeita acordo de Lula com MDB",
-   "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-adota-com-conciliador-e-diz-que-respeita-acordo-de-lula-com-mdb.shtml",
-   "published": "2026-12-22T19:00:00+00:00",
-   "bias": -0.3,
-   "bucket": "CL",
-   "side": "L",
    "factuality": "high",
    "editorial": false,
    "weekly": false,
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "El Niño atingirá pico em janeiro, mas seus efeitos se prolongarão",
-   "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/el-nino-atingira-pico-em-janeiro-mas-seus-efeitos-se-prolongarao.ghtml",
-   "published": "2026-12-22T10:43:51.249000+00:00",
+   "title": "Envelhecimento da população exige novas formas de moradia e cuidado",
+   "link": "https://valor.globo.com/opiniao/renato-bernhoeft/coluna/envelhecimento-da-populacao-exige-novas-formas-de-moradia-e-cuidado.ghtml",
+   "published": "2026-12-23T09:00:00.842000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -61,9 +61,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Um tarefeiro no Itamaraty",
-   "link": "https://www.estadao.com.br/opiniao/um-tarefeiro-no-itamaraty/",
-   "published": "2026-12-22T06:02:00+00:00",
+   "title": "O obsequioso silêncio do Congresso",
+   "link": "https://www.estadao.com.br/opiniao/o-obsequioso-silencio-do-congresso/",
+   "published": "2026-12-23T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -73,12 +73,12 @@
    "preferred": false
   },
   {
-   "source": "CartaCapital",
-   "author": "Leonardo Miazzo",
-   "title": "Quanto de vida nos resta?",
-   "link": "https://www.cartacapital.com.br/opiniao/quanto-de-vida-nos-resta/",
-   "published": "2026-12-22T18:35:06+00:00",
-   "bias": -1.2,
+   "source": "Brasil 247",
+   "author": "Reynaldo José Aragon Gonçalves",
+   "title": "O Brasil e a construção estratégica do poder nacional",
+   "link": "https://www.brasil247.com/blog/o-brasil-e-a-construcao-estrategica-do-poder-nacional/",
+   "published": "2026-12-23T23:09:17+00:00",
+   "bias": -1.9,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-22T19:13:34.257624+00:00"
+ "generated_at": "2026-12-24T00:09:51.249215+00:00"
 }
