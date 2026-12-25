@@ -1,68 +1,57 @@
 {
- "generated_at": "2026-12-24T00:09:51.248671+00:00",
+ "generated_at": "2026-12-25T01:15:20.753756+00:00",
  "pautas": [
+  {
+   "key": "master",
+   "label": "Master",
+   "links": [
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/gonet-ve-risco-de-anulacao-das-investigacoes-cita-lava-jato-e-pede-saida-de-mendonca-do-caso-master/",
+    "https://oglobo.globo.com/politica/noticia/2026/12/24/pgr-pede-que-fachin-reassuma-caso-master-no-lugar-de-mendonca-e-alerta-para-risco-de-anulacao-das-investigacoes.ghtml",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/gonet-pede-volta-imediata-de-fachin-ao-comando-do-caso-master.ghtm",
+    "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
+    "https://www.cnnbrasil.com.br/politica/lava-jato-mira-enviesada-e-crise-com-a-pf-os-recados-de-gonet-ao-pedir-saida-de-andre-mendonca-do-caso-master/"
+   ]
+  },
+  {
+   "key": "nível",
+   "label": "Nível",
+   "links": [
+    "https://oglobo.globo.com/rio/noticia/2026/12/24/nivel-5-de-calor-temperatura-maxima-deve-chegar-a-40oc-no-inicio-da-tarde-desta-quinta-feira.ghtml",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/calor-atinge-358c-em-sao-paulo-e-bate-recorde-do-ano-pelo-terceiro-dia-consecutivo.shtml",
+    "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/natal-tera-onda-de-calor-em-15-estados-e-no-df-rio-pode-chegar-a-sensacao-termica-de-45c-e-sp-deve-bater-recorde.ghtml",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/novo-recorde-de-calor-sao-paulo-registra-366c-na-estacao-de-interlagos-na-vespera-de-natal/"
+   ]
+  },
   {
    "key": "lula",
    "label": "Lula",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/lula-segura-anuncio-de-ministros-da-justica-e-educacao/",
-    "https://www.estadao.com.br/politica/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4/",
-    "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-deve-ter-conversa-com-atual-ministro-da-educacao-antes-de-anunciar-fonteles-para-o-proximo-mandato.ghtml"
+    "https://www.cnnbrasil.com.br/politica/em-pronunciamento-lula-admite-custo-de-vida-alto-e-comemora-fim-das-bets-e-da-escala-6x1/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/lula-pronunciamento-natal.ghtm",
+    "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml"
    ]
   },
   {
-   "key": "gleisi",
-   "label": "Gleisi",
+   "key": "guarulhos",
+   "label": "Guarulhos",
    "links": [
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/lula-confirma-camilo-gleisi-e-mais-oito-ministros-para-o-quarto-mandato.ghtm"
-   ]
-  },
-  {
-   "key": "trabuco",
-   "label": "Trabuco",
-   "links": [
-    "https://www.estadao.com.br/economia/alvaro-gribel/trabuco-seguir-trinca-pessoa-salto-borges-sucesso-questao-fiscal/",
-    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml"
-   ]
-  },
-  {
-   "key": "rui-costa",
-   "label": "Rui Costa",
-   "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml",
-    "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml"
-   ]
-  },
-  {
-   "key": "fachin",
-   "label": "Fachin",
-   "links": [
-    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-diz-que-rede-de-extremistas-planejava-provocar-guerra-civil-incendiar-stf-e-matar-ministros/",
-    "https://www.cnnbrasil.com.br/politica/grupo-que-planejou-ataques-durante-a-posse-planejava-incendiar-stf-e-assassinar-ministros/"
-   ]
-  },
-  {
-   "key": "novo",
-   "label": "Novo",
-   "links": [
-    "https://www.estadao.com.br/paladar/bebida/os-melhores-espumantes-para-brindar-o-natal-e-o-ano-novo/",
-    "https://www1.folha.uol.com.br/cotidiano/2026/12/veja-os-melhores-horarios-para-pegar-a-estrada-no-natal-e-no-ano-novo-em-sp.shtml"
-   ]
-  },
-  {
-   "key": "bolsa",
-   "label": "Bolsa",
-   "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-aceleracao-do-ipca-15-e-expectativa-por-inflacao-dos-eua.shtml",
-    "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
+    "https://www.estadao.com.br/sao-paulo/vou-passar-o-natal-no-aeroporto-diz-passageiro-prejudicado-por-caos-em-guarulhos/",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/natal-no-aeroporto-de-guarulhos-comeca-com-cancelamentos-overbooking-e-revolta-de-passageiros/"
    ]
   },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/brasil-ve-ameaca-a-paz-em-exercicios-dos-eua-perto-de-cuba.ghtm"
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-trump-propoe-pagar-beneficio-a-pais-casados-que-ficam-em-casa.shtml",
+    "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/"
+   ]
+  },
+  {
+   "key": "tarcísio-linha-6",
+   "label": "Tarcísio / Linha 6",
+   "links": [
+    "https://www.estadao.com.br/politica/quem-ganha-e-quem-perde-poder-no-segundo-mandato-de-tarcisio-de-freitas/"
    ]
   }
  ]
