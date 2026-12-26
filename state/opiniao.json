@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-25T00",
+ "window": "2026-12-26T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Desafio de nova equipe econômica é aprimorar ajuste",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/desafio-de-nova-equipe-economica-e-aprimorar-ajuste.ghtml",
-   "published": "2026-12-24T03:10:01.329000+00:00",
+   "title": "Sucesso de escola na Maré é exemplo para todo o país",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/sucesso-de-escola-na-mare-e-exemplo-para-todo-o-pais.ghtml",
+   "published": "2026-12-25T03:10:01.397000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,28 +31,14 @@
    "preferred": false
   },
   {
-   "source": "Nexo Jornal",
-   "author": "Miguel Lago",
-   "title": "Como o capitalismo esvaziou o sentido do Natal",
-   "link": "https://www.nexojornal.com.br/colunistas/2026/12/24/natal-capitalismo-esvaziamento-sentido",
-   "published": "2026-12-24T19:48:40+00:00",
+   "source": "Band",
+   "author": "Eduardo Oinegue",
+   "title": "Oinegue: Paulo Gonet e a falta de constrangimento",
+   "link": "https://www.band.com.br/colunistas/eduardo-oinegue/oinegue-paulo-gonet-e-a-falta-de-constrangimento-2",
+   "published": "2026-12-25T23:10:02+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
-   "factuality": "very_high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "Valor Econômico",
-   "author": "Valor Econômico",
-   "title": "Jorge Lucki: Os melhores vinhos do Velho Mundo em 2026",
-   "link": "https://valor.globo.com/eu-e/coluna/jorge-lucki-os-melhores-vinhos-do-velho-mundo-em-2026.ghtml",
-   "published": "2026-12-24T11:00:00.755000+00:00",
-   "bias": 0.3,
-   "bucket": "CR",
-   "side": "R",
    "factuality": "high",
    "editorial": false,
    "weekly": false,
@@ -61,9 +47,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Só nome não ganha jogo",
-   "link": "https://www.estadao.com.br/opiniao/so-nome-nao-ganha-jogo/",
-   "published": "2026-12-24T06:02:00+00:00",
+   "title": "Apesar de tudo, um país solidário",
+   "link": "https://www.estadao.com.br/opiniao/apesar-de-tudo-um-pais-solidario/",
+   "published": "2026-12-25T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -73,11 +59,25 @@
    "preferred": false
   },
   {
+   "source": "Gazeta do Povo",
+   "author": "Alexandre Garcia",
+   "title": "Bombas, anarquismo e democracia",
+   "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/bombas-anarquismo-e-democracia/",
+   "published": "2026-12-25T21:35:02+00:00",
+   "bias": 1.2,
+   "bucket": "R",
+   "side": "R",
+   "factuality": "mixed",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
    "source": "Brasil 247",
-   "author": "Sara York",
-   "title": "Loja de depilação no Shopping Tijuca me recusou atendimento dizendo que eu era um homem",
-   "link": "https://www.brasil247.com/blog/loja-de-depilacao-no-shopping-tijuca-me-recusou-atendimento-dizendo-que-eu-era-um-homem/",
-   "published": "2026-12-24T20:04:18+00:00",
+   "author": "Jean Paul Prates",
+   "title": "O dilema do Oriente Médio e as escolhas do Brasil",
+   "link": "https://www.brasil247.com/blog/o-dilema-do-oriente-medio-e-as-escolhas-do-brasil/",
+   "published": "2026-12-25T14:54:45+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-25T01:15:20.754432+00:00"
+ "generated_at": "2026-12-26T01:36:46.771066+00:00"
 }
