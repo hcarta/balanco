@@ -1,40 +1,37 @@
 {
- "generated_at": "2026-12-26T01:36:46.770669+00:00",
+ "generated_at": "2026-12-27T02:51:12.108903+00:00",
  "pautas": [
   {
-   "key": "master",
-   "label": "Master",
+   "key": "lula",
+   "label": "Lula",
    "links": [
-    "https://www1.folha.uol.com.br/poder/2026/12/pgr-sugere-que-fachin-exclua-mendonca-moraes-kassio-e-toffoli-de-novo-sorteio-do-caso-master.shtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/25/fachin-avalia-pedido-da-pgr-para-mudanca-na-relatoria-do-caso-master-no-stf.htm",
-    "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/",
-    "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml"
+    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.ghtm",
+    "https://www.cnnbrasil.com.br/politica/pf-prende-advogado-que-ameacou-matar-lula-e-apoiadores/"
    ]
   },
   {
-   "key": "cidade",
-   "label": "Cidade",
+   "key": "interlagos",
+   "label": "Interlagos",
    "links": [
-    "https://www.estadao.com.br/sao-paulo/sp-tem-o-natal-mais-quente-da-historia/",
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/25/recorde-de-calor-natal-brasil-el-nino.ghtm",
-    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/25/sao-paulo-registra-natal-mais-quente-da-historia.ghtml",
-    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/horas-apos-bater-recorde-de-calor-sao-paulo-registra-chuva-de-granizo-com-pedras-de-ate-3-cm/"
-   ]
-  },
-  {
-   "key": "incêndio",
-   "label": "Incêndio",
-   "links": [
-    "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-13-mortos-em-porto-belo-santa-catarina/",
-    "https://www.estadao.com.br/brasil/incendio-lar-idosos-mortos-santa-catarina-npr/",
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/25/incendio-em-casa-de-repouso-deixa-mortos-em-sc.ghtm"
+    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/calor-sao-paulo-recorde.ghtm",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/calor-nao-da-tregua-sao-paulo-registra-372c-e-bate-novo-recorde-em-2026/"
    ]
   },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://www.estadao.com.br/internacional/como-trump-encontrou-um-parceiro-na-onu-para-sua-campanha-de-deportacao/"
+    "https://www.cnnbrasil.com.br/internacional/eua-exibem-poderio-militar-enquanto-trump-avalia-possivel-ataque-a-cuba/",
+    "https://www.estadao.com.br/einvestidor/wealth-management/de-250-bilionarios-menos-de-10-cumprem-promessa-de-doar-fortunas-por-que-elon-musk-tem-a-resposta/"
+   ]
+  },
+  {
+   "key": "república-dominicana",
+   "label": "República Dominicana",
+   "links": [
+    "https://www.cnnbrasil.com.br/internacional/republica-dominicana-apreende-combustivel-para-cuba-com-apoio-dos-eua/",
+    "https://www.estadao.com.br/internacional/republica-dominicana-apreende-com-ajuda-dos-eua-navio-que-levava-combustivel-para-cuba-npri/"
    ]
   }
  ]

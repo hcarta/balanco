@@ -1,27 +1,27 @@
 {
  "v": 5,
- "window": "2026-12-26T00",
+ "window": "2026-12-27T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
-   "author": "Rui Tavares",
-   "title": "A democracia que não se protege deixa de sê-lo",
-   "link": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/a-democracia-que-nao-se-protege-deixa-de-se-lo.shtml",
-   "published": "2026-12-23T02:00:00+00:00",
+   "author": "Celso Rocha de Barros",
+   "title": "Radicais de esquerda têm direito de apostar contra PT, mas devem ser lidos à luz dessa aposta",
+   "link": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/radicais-de-esquerda-tem-direito-de-apostar-contra-pt-mas-devem-ser-lidos-a-luz-dessa-aposta.shtml",
+   "published": "2026-12-26T17:23:00+00:00",
    "bias": -0.3,
    "bucket": "CL",
    "side": "L",
    "factuality": "high",
    "editorial": false,
    "weekly": true,
-   "preferred": true
+   "preferred": false
   },
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Sucesso de escola na Maré é exemplo para todo o país",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/sucesso-de-escola-na-mare-e-exemplo-para-todo-o-pais.ghtml",
-   "published": "2026-12-25T03:10:01.397000+00:00",
+   "title": "É oportuno veto a ultraprocessados nas escolas",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/e-oportuno-veto-a-ultraprocessados-nas-escolas.ghtml",
+   "published": "2026-12-26T03:10:11.739000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -33,9 +33,9 @@
   {
    "source": "Band",
    "author": "Eduardo Oinegue",
-   "title": "Oinegue: Paulo Gonet e a falta de constrangimento",
-   "link": "https://www.band.com.br/colunistas/eduardo-oinegue/oinegue-paulo-gonet-e-a-falta-de-constrangimento-2",
-   "published": "2026-12-25T23:10:02+00:00",
+   "title": "Oinegue: Gonet, o Supremo e um tapa na cara da Constituição",
+   "link": "https://www.band.com.br/colunistas/eduardo-oinegue/oinegue-gonet-o-supremo-e-um-tapa-na-cara-da-constituicao-2",
+   "published": "2026-12-26T23:28:24+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -47,9 +47,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Apesar de tudo, um país solidário",
-   "link": "https://www.estadao.com.br/opiniao/apesar-de-tudo-um-pais-solidario/",
-   "published": "2026-12-25T06:02:00+00:00",
+   "title": "O conservadorismo dos progressistas",
+   "link": "https://www.estadao.com.br/opiniao/o-conservadorismo-dos-progressistas/",
+   "published": "2026-12-26T06:01:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -60,10 +60,10 @@
   },
   {
    "source": "Gazeta do Povo",
-   "author": "Alexandre Garcia",
-   "title": "Bombas, anarquismo e democracia",
-   "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/bombas-anarquismo-e-democracia/",
-   "published": "2026-12-25T21:35:02+00:00",
+   "author": "Gazeta do Povo",
+   "title": "O discurso farsesco de Gilmar Mendes contra Deltan Dallagnol",
+   "link": "https://www.gazetadopovo.com.br/opiniao/editoriais/o-discurso-farsesco-de-gilmar-mendes-contra-deltan-dallagnol/",
+   "published": "2026-12-26T20:25:00+00:00",
    "bias": 1.2,
    "bucket": "R",
    "side": "R",
@@ -74,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "Jean Paul Prates",
-   "title": "O dilema do Oriente Médio e as escolhas do Brasil",
-   "link": "https://www.brasil247.com/blog/o-dilema-do-oriente-medio-e-as-escolhas-do-brasil/",
-   "published": "2026-12-25T14:54:45+00:00",
+   "author": "João Antonio Cunha",
+   "title": "A aliança entre sionistas e mídia corporativa na tentativa de silenciar Roger Waters",
+   "link": "https://www.brasil247.com/blog/a-alianca-entre-sionistas-e-midia-corporativa-na-tentativa-de-silenciar-roger-waters/",
+   "published": "2026-12-26T19:28:30+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-26T01:36:46.771066+00:00"
+ "generated_at": "2026-12-27T02:51:12.109485+00:00"
 }
