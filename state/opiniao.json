@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-27T00",
+ "window": "2026-12-28T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "É oportuno veto a ultraprocessados nas escolas",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/e-oportuno-veto-a-ultraprocessados-nas-escolas.ghtml",
-   "published": "2026-12-26T03:10:11.739000+00:00",
+   "title": "IA impõe risco crescente à segurança digital",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/ia-impoe-risco-crescente-a-seguranca-digital.ghtml",
+   "published": "2026-12-27T03:10:01.038000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,12 +31,12 @@
    "preferred": false
   },
   {
-   "source": "Band",
-   "author": "Eduardo Oinegue",
-   "title": "Oinegue: Gonet, o Supremo e um tapa na cara da Constituição",
-   "link": "https://www.band.com.br/colunistas/eduardo-oinegue/oinegue-gonet-o-supremo-e-um-tapa-na-cara-da-constituicao-2",
-   "published": "2026-12-26T23:28:24+00:00",
-   "bias": 0.0,
+   "source": "UOL Notícias",
+   "author": "Por Marcel Cardoso",
+   "title": "Airbus A350-1000 da Lufthansa fará primeiros voos para São Paulo",
+   "link": "https://aeromagazine.uol.com.br/artigo/lufthansa-airbus-a350-1000-sao-paulo-marco-2027.html?xid=2103",
+   "published": "2026-12-28T01:33:02.562474+00:00",
+   "bias": -0.2,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
@@ -47,9 +47,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "O conservadorismo dos progressistas",
-   "link": "https://www.estadao.com.br/opiniao/o-conservadorismo-dos-progressistas/",
-   "published": "2026-12-26T06:01:00+00:00",
+   "title": "A ruína dos freios e contrapesos",
+   "link": "https://www.estadao.com.br/opiniao/a-ruina-dos-freios-e-contrapesos/",
+   "published": "2026-12-27T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -60,10 +60,10 @@
   },
   {
    "source": "Gazeta do Povo",
-   "author": "Gazeta do Povo",
-   "title": "O discurso farsesco de Gilmar Mendes contra Deltan Dallagnol",
-   "link": "https://www.gazetadopovo.com.br/opiniao/editoriais/o-discurso-farsesco-de-gilmar-mendes-contra-deltan-dallagnol/",
-   "published": "2026-12-26T20:25:00+00:00",
+   "author": "Alexandre Garcia",
+   "title": "Comer no Brasil vai ficar mais difícil, dentro e fora de casa",
+   "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/comer-no-brasil-vai-ficar-mais-dificil-dentro-e-fora-de-casa/",
+   "published": "2026-12-28T00:25:02+00:00",
    "bias": 1.2,
    "bucket": "R",
    "side": "R",
@@ -73,12 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Brasil 247",
-   "author": "João Antonio Cunha",
-   "title": "A aliança entre sionistas e mídia corporativa na tentativa de silenciar Roger Waters",
-   "link": "https://www.brasil247.com/blog/a-alianca-entre-sionistas-e-midia-corporativa-na-tentativa-de-silenciar-roger-waters/",
-   "published": "2026-12-26T19:28:30+00:00",
-   "bias": -1.9,
+   "source": "CartaCapital",
+   "author": "Gabriel Andrade",
+   "title": "Acordo de Paris fracassa, e mundo já sente o que é viver em um planeta mais quente",
+   "link": "https://www.cartacapital.com.br/opiniao/acordo-de-paris-fracassa-e-mundo-ja-sente-o-que-e-viver-em-um-planeta-mais-quente/",
+   "published": "2026-12-27T20:33:04+00:00",
+   "bias": -1.2,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-27T02:51:12.109485+00:00"
+ "generated_at": "2026-12-28T01:35:15.133593+00:00"
 }
