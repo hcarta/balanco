@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-28T00",
+ "window": "2026-12-29T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "IA impõe risco crescente à segurança digital",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/ia-impoe-risco-crescente-a-seguranca-digital.ghtml",
-   "published": "2026-12-27T03:10:01.038000+00:00",
+   "title": "Ataque foi violação descabida da soberania de Cuba",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/ataque-foi-violacao-descabida-da-soberania-de-cuba.ghtml",
+   "published": "2026-12-29T03:10:01.024000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,12 +31,12 @@
    "preferred": false
   },
   {
-   "source": "UOL Notícias",
-   "author": "Por Marcel Cardoso",
-   "title": "Airbus A350-1000 da Lufthansa fará primeiros voos para São Paulo",
-   "link": "https://aeromagazine.uol.com.br/artigo/lufthansa-airbus-a350-1000-sao-paulo-marco-2027.html?xid=2103",
-   "published": "2026-12-28T01:33:02.562474+00:00",
-   "bias": -0.2,
+   "source": "G1",
+   "author": "Mauro Ferreira",
+   "title": "Zeca Veloso canta Chico Buarque com sentimento em single com o piano de Cristovão Bastos e produção de Kassin",
+   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/29/zeca-veloso-canta-chico-buarque-com-sentimento-em-single-com-o-piano-de-cristovao-bastos-e-producao-de-kassin.ghtml",
+   "published": "2026-12-29T03:00:00+00:00",
+   "bias": 0.0,
    "bucket": "C",
    "side": "C",
    "factuality": "high",
@@ -45,11 +45,25 @@
    "preferred": false
   },
   {
+   "source": "Valor Econômico",
+   "author": "Valor Econômico",
+   "title": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
+   "link": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
+   "published": "2026-12-28T09:00:01.104000+00:00",
+   "bias": 0.3,
+   "bucket": "CR",
+   "side": "R",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "A ruína dos freios e contrapesos",
-   "link": "https://www.estadao.com.br/opiniao/a-ruina-dos-freios-e-contrapesos/",
-   "published": "2026-12-27T06:02:00+00:00",
+   "title": "Fachin salva o STF de um vexame",
+   "link": "https://www.estadao.com.br/opiniao/fachin-salva-o-stf-de-um-vexame/",
+   "published": "2026-12-28T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -59,26 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Gazeta do Povo",
-   "author": "Alexandre Garcia",
-   "title": "Comer no Brasil vai ficar mais difícil, dentro e fora de casa",
-   "link": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/comer-no-brasil-vai-ficar-mais-dificil-dentro-e-fora-de-casa/",
-   "published": "2026-12-28T00:25:02+00:00",
-   "bias": 1.2,
-   "bucket": "R",
-   "side": "R",
-   "factuality": "mixed",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
-   "source": "CartaCapital",
-   "author": "Gabriel Andrade",
-   "title": "Acordo de Paris fracassa, e mundo já sente o que é viver em um planeta mais quente",
-   "link": "https://www.cartacapital.com.br/opiniao/acordo-de-paris-fracassa-e-mundo-ja-sente-o-que-e-viver-em-um-planeta-mais-quente/",
-   "published": "2026-12-27T20:33:04+00:00",
-   "bias": -1.2,
+   "source": "Brasil 247",
+   "author": "Marcelo Zero",
+   "title": "Terrorismo de Estado",
+   "link": "https://www.brasil247.com/blog/terrorismo-de-estado-2/",
+   "published": "2026-12-28T20:31:59+00:00",
+   "bias": -1.9,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-28T01:35:15.133593+00:00"
+ "generated_at": "2026-12-29T03:35:24.625187+00:00"
 }

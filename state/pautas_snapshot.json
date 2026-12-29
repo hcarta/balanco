@@ -1,53 +1,47 @@
 {
- "generated_at": "2026-12-28T01:35:15.133043+00:00",
+ "generated_at": "2026-12-29T03:35:24.621519+00:00",
  "pautas": [
-  {
-   "key": "russia",
-   "label": "Russia",
-   "links": [
-    "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
-    "https://g1.globo.com/mundo/noticia/2026/12/27/quem-e-leticia-villar.ghtml",
-    "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
-    "https://www.cnnbrasil.com.br/nacional/brasil/leticia-villar-atleta-brasileira-que-estava-presa-na-russia-volta-ao-brasil-apos-quase-um-ano-e-meio/"
-   ]
-  },
-  {
-   "key": "rio",
-   "label": "Rio",
-   "links": [
-    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/incendio-atinge-loja-no-meier.ghtml",
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/27/bombeiro-morre-enquanto-combatia-incendio-na-zona-norte-do-rio.ghtm",
-    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/incendio-no-meier-subsolo-dificulta-trabalho-dos-bombeiros-que-enfrentam-calor-de-ate-800c-e-visibilidade-zero/"
-   ]
-  },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/27/democratas-dos-eua-e-alguns-republicanos-alertam-contraataque-de-trump-a-cuba.htm",
-    "https://www.cnnbrasil.com.br/internacional/democratas-dos-eua-e-alguns-republicanos-alertam-contra-um-ataque-de-trump-a-cuba/"
+    "https://www.estadao.com.br/internacional/entenda-em-graficos-e-videos-o-ataque-dos-estados-unidos-contra-cuba/",
+    "https://oglobo.globo.com/mundo/noticia/2026/12/28/analise-ataque-em-cuba-e-novo-ato-de-trump-para-subordinar-as-americas-a-washington-por-bem-ou-por-mal.ghtml",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/trump-admite-falta-de-sinal-de-ataque-de-cuba-mas-defende-ofensiva.ghtm",
+    "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/trump-diz-que-ataque-a-cuba-e-primeira-fase-de-ofensiva-e-ameaca-novas-acoes.ghtml",
+    "https://www.cnnbrasil.com.br/internacional/democratas-prometem-conter-o-poderio-militar-de-trump-no-exterior-apos-ataques-a-cuba/"
    ]
   },
   {
-   "key": "novo",
-   "label": "Novo",
+   "key": "cuba",
+   "label": "Cuba",
    "links": [
-    "https://www.estadao.com.br/sao-paulo/tregua-calor-sao-paulo-litoral-previsao-do-tempo-ate-reveillon/",
-    "https://oglobo.globo.com/brasil/noticia/2026/12/27/onda-de-calor-em-sp-deve-persistir-ate-o-ano-novo-com-temperaturas-que-podem-chegar-a-42oc.ghtml"
+    "https://www.cnnbrasil.com.br/politica/lula-diz-que-ataques-dos-eua-contra-cuba-sao-inaceitaveis-e-defende-reuniao-do-conselho-de-seguranca-da-onu/",
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/lula-cita-paralisia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua.ghtm",
+    "https://oglobo.globo.com/mundo/noticia/2026/12/28/em-carta-aberta-lula-critica-ataque-dos-eua-a-cuba-e-diz-que-verdadeira-ameaca-a-paz-e-o-unilateralismo.ghtml"
    ]
   },
   {
-   "key": "lula-juros-e-economia",
-   "label": "Lula / juros e economia",
+   "key": "ataque",
+   "label": "Ataque",
    "links": [
-    "https://economia.uol.com.br/noticias/redacao/2026/12/27/lula-4-desafios-previdencia.htm"
+    "https://www1.folha.uol.com.br/mundo/2026/12/ataque-a-cuba-mostra-a-america-latina-que-nao-se-pode-confiar-nos-eua-diz-ex-assessor-de-obama.shtml",
+    "https://g1.globo.com/mundo/noticia/2026/12/28/europa-tem-protestos-em-repudio-ao-ataque-dos-eua-contra-cuba.ghtml"
+   ]
+  },
+  {
+   "key": "cuba-2",
+   "label": "Cuba",
+   "links": [
+    "https://g1.globo.com/mundo/noticia/2026/12/28/apos-ataque-dos-eua-presidente-de-cuba-participa-de-manifestacao-em-frente-a-embaixada-americana-em-havana.ghtml",
+    "https://oglobo.globo.com/mundo/noticia/2026/12/28/presidente-de-cuba-afirma-que-ataque-dos-eua-deixou-um-ferido-em-havana-e-e-totalmente-injustificado.ghtml"
    ]
   },
   {
    "key": "argentina-milei",
    "label": "Argentina / Milei",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/milei-chama-cuba-de-prova-do-fracasso-do-socialismo-e-oferece-ajuda-para-recuperar-a-liberdade/"
+    "https://www1.folha.uol.com.br/mundo/2026/12/milei-e-espriella-destoam-de-lideres-da-america-latina-e-apoiam-ataque-dos-eua-a-cuba.shtml"
    ]
   }
  ]

@@ -113,11 +113,19 @@
    "revisar": false
   },
   "veja": {
-   "total": 1,
+   "total": 2,
    "falso": 1,
    "enganoso": 0,
-   "verdadeiro": 0,
+   "verdadeiro": 1,
    "checagem": 0,
+   "revisar": false
+  },
+  "band": {
+   "total": 1,
+   "falso": 0,
+   "enganoso": 0,
+   "verdadeiro": 0,
+   "checagem": 1,
    "revisar": false
   }
  },
@@ -446,6 +454,32 @@
    "score": 0.84,
    "date": "2026-12-11T13:07:02+00:00",
    "terms": "autônomos;cnpj;obrigatório;técnico"
+  },
+  {
+   "source_id": "band",
+   "source": "Band",
+   "article": "Marco Rubio diz que ataque dos EUA contra Cuba foi ‘bem-sucedido’",
+   "article_link": "https://www.band.com.br/internacional/marco-rubio-diz-que-ataque-dos-eua-contra-cuba-foi-bem-sucedido",
+   "check": "Marco Rubio não disse que Lula conspirou contra os EUA",
+   "check_link": "https://www.agencialupa.org/verificacao/2026/11/24/marco-rubio-nao-disse-que-lula-conspirou-contra-os-eua/",
+   "checker": "Agência Lupa",
+   "verdict": "checagem",
+   "score": 0.5,
+   "date": "2026-11-24T13:09:13+00:00",
+   "terms": "eua;marco;rubio"
+  },
+  {
+   "source_id": "veja",
+   "source": "Veja",
+   "article": "O protocolo quebrado pelo papa Leão XIV no Vaticano",
+   "article_link": "https://veja.abril.com.br/mundo/o-protocolo-quebrado-pelo-papa-leao-xiv-no-vaticano/",
+   "check": "É #FATO: Foto mostra papa Leão XIV segurando carne em churrasco no Uruguai; veja imagem",
+   "check_link": "https://g1.globo.com/fato-ou-fake/noticia/2026/11/10/e-fato-foto-mostra-papa-leao-xiv-segurando-carne-em-churrasco-no-uruguai-veja-imagem.ghtml",
+   "checker": "G1 Fato ou Fake",
+   "verdict": "verdadeiro",
+   "score": 0.5,
+   "date": "2026-11-10T17:16:46+00:00",
+   "terms": "leão;papa;xiv"
   }
  ]
 }
