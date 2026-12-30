@@ -1,47 +1,56 @@
 {
- "generated_at": "2026-12-29T03:35:24.621519+00:00",
+ "generated_at": "2026-12-30T01:31:46.197030+00:00",
  "pautas": [
+  {
+   "key": "acidente",
+   "label": "Acidente",
+   "links": [
+    "https://www.cnnbrasil.com.br/nacional/brasil/naufragio-de-duas-lanchas-deixa-dois-mortos-e-um-desaparecido-em-buzios-rj-bombeiros-fazem-buscas/",
+    "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/29/quem-e-diogenes-goleiro-do-santos-fc-que-desapareceu-em-acidente-de-lancha-em-buzios-rj.ghtml",
+    "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/diogenes-santos-lancha-buzios-rio-de-janeiro.ghtm"
+   ]
+  },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://www.estadao.com.br/internacional/entenda-em-graficos-e-videos-o-ataque-dos-estados-unidos-contra-cuba/",
-    "https://oglobo.globo.com/mundo/noticia/2026/12/28/analise-ataque-em-cuba-e-novo-ato-de-trump-para-subordinar-as-americas-a-washington-por-bem-ou-por-mal.ghtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/28/trump-admite-falta-de-sinal-de-ataque-de-cuba-mas-defende-ofensiva.ghtm",
-    "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/trump-diz-que-ataque-a-cuba-e-primeira-fase-de-ofensiva-e-ameaca-novas-acoes.ghtml",
-    "https://www.cnnbrasil.com.br/internacional/democratas-prometem-conter-o-poderio-militar-de-trump-no-exterior-apos-ataques-a-cuba/"
+    "https://www.estadao.com.br/politica/marcelo-godoy/acoes-de-trump-inauguram-novos-tempos-asperos-para-lula-e-para-a-america-latina/",
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/ao-lado-de-bukele-e-milei-trump-diz-que-teremos-cuba-livre-apos-ataque.ghtm",
+    "https://www1.folha.uol.com.br/mundo/2026/12/democratas-tem-poucas-opcoes-para-deter-rapidamente-ofensiva-de-trump-contra-cuba.shtml"
    ]
   },
   {
-   "key": "cuba",
-   "label": "Cuba",
+   "key": "lula",
+   "label": "Lula",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/lula-diz-que-ataques-dos-eua-contra-cuba-sao-inaceitaveis-e-defende-reuniao-do-conselho-de-seguranca-da-onu/",
-    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/lula-cita-paralisia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua.ghtm",
-    "https://oglobo.globo.com/mundo/noticia/2026/12/28/em-carta-aberta-lula-critica-ataque-dos-eua-a-cuba-e-diz-que-verdadeira-ameaca-a-paz-e-o-unilateralismo.ghtml"
+    "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml",
+    "https://oglobo.globo.com/mundo/noticia/2026/12/29/lula-liga-para-presidente-de-cuba.ghtml",
+    "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml"
    ]
   },
   {
-   "key": "ataque",
-   "label": "Ataque",
+   "key": "light-2",
+   "label": "Light",
    "links": [
-    "https://www1.folha.uol.com.br/mundo/2026/12/ataque-a-cuba-mostra-a-america-latina-que-nao-se-pode-confiar-nos-eua-diz-ex-assessor-de-obama.shtml",
-    "https://g1.globo.com/mundo/noticia/2026/12/28/europa-tem-protestos-em-repudio-ao-ataque-dos-eua-contra-cuba.ghtml"
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/light-admite-que-nao-preparou-rede-para-calor-extremo-no-rio-pedido-para-economizar-energia-gera-vaias.ghtml",
+    "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-determina-que-light-restabeleca-luz-na-zona-sul-do-rio-diretor-diz-que-empresa-nao-preparou-sistema-para-onda-de-calor/",
+    "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-ainda-tem-24-mil-clientes-sem-luz-e-light-admite-falhas-para-enfrentar-calor-extremo.shtml"
    ]
   },
   {
-   "key": "cuba-2",
-   "label": "Cuba",
+   "key": "light",
+   "label": "Light",
    "links": [
-    "https://g1.globo.com/mundo/noticia/2026/12/28/apos-ataque-dos-eua-presidente-de-cuba-participa-de-manifestacao-em-frente-a-embaixada-americana-em-havana.ghtml",
-    "https://oglobo.globo.com/mundo/noticia/2026/12/28/presidente-de-cuba-afirma-que-ataque-dos-eua-deixou-um-ferido-em-havana-e-e-totalmente-injustificado.ghtml"
+    "https://oglobo.globo.com/rio/noticia/2026/12/29/aneel-cobra-da-light-explicacoes-urgentes-sobre-falta-de-luz-no-rio.ghtml",
+    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/justica-manda-light-restabelecer-energia-em-ate-12-horas-ou-fornecer-geradores-no-rio.ghtml"
    ]
   },
   {
-   "key": "argentina-milei",
-   "label": "Argentina / Milei",
+   "key": "lula-2",
+   "label": "Lula",
    "links": [
-    "https://www1.folha.uol.com.br/mundo/2026/12/milei-e-espriella-destoam-de-lideres-da-america-latina-e-apoiam-ataque-dos-eua-a-cuba.shtml"
+    "https://www.cnnbrasil.com.br/politica/lula-telefona-para-o-presidente-de-cuba-e-defende-zona-de-paz-e-cooperacao-na-regiao-e-na-america-latina/",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/29/lula-liga-para-diaz-canel-apos-reuniao-do-conselho-de-seguranca-da-onu.ghtm"
    ]
   }
  ]

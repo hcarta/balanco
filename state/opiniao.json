@@ -1,21 +1,7 @@
 {
  "v": 5,
- "window": "2026-12-29T00",
+ "window": "2026-12-30T00",
  "items": [
-  {
-   "source": "Folha de S.Paulo",
-   "author": "Celso Rocha de Barros",
-   "title": "Radicais de esquerda têm direito de apostar contra PT, mas devem ser lidos à luz dessa aposta",
-   "link": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/radicais-de-esquerda-tem-direito-de-apostar-contra-pt-mas-devem-ser-lidos-a-luz-dessa-aposta.shtml",
-   "published": "2026-12-26T17:23:00+00:00",
-   "bias": -0.3,
-   "bucket": "CL",
-   "side": "L",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": true,
-   "preferred": false
-  },
   {
    "source": "O Globo",
    "author": "Editorial",
@@ -31,11 +17,25 @@
    "preferred": false
   },
   {
-   "source": "G1",
-   "author": "Mauro Ferreira",
-   "title": "Zeca Veloso canta Chico Buarque com sentimento em single com o piano de Cristovão Bastos e produção de Kassin",
-   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/29/zeca-veloso-canta-chico-buarque-com-sentimento-em-single-com-o-piano-de-cristovao-bastos-e-producao-de-kassin.ghtml",
-   "published": "2026-12-29T03:00:00+00:00",
+   "source": "Folha de S.Paulo",
+   "author": "folha.uol.com.br",
+   "title": "Suspeições no caso Master levam a pedido insólito de Gonet",
+   "link": "https://www1.folha.uol.com.br/opiniao/2026/12/suspeicoes-no-caso-master-levam-a-pedido-insolito-de-gonet.shtml",
+   "published": "2026-12-30T01:00:00+00:00",
+   "bias": -0.3,
+   "bucket": "CL",
+   "side": "L",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
+   "source": "Band",
+   "author": "Victor Honorio",
+   "title": "Quatro monumentos de Campinas e suas histórias pouco conhecidas.",
+   "link": "https://www.band.com.br/colunistas/giro-campinas/quatro-monumentos-de-campinas-e-suas-historias-pouco-conhecidas",
+   "published": "2026-12-29T20:53:00+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -47,9 +47,9 @@
   {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Cibersegurança: IA ajuda mais quem ataca do que quem defende",
-   "link": "https://valor.globo.com/inovacao/coluna/ciberseguranca-ia-ajuda-mais-quem-ataca-do-que-quem-defende.ghtml",
-   "published": "2026-12-28T09:00:01.104000+00:00",
+   "title": "A indústria brasileira na era da eletrificação verde",
+   "link": "https://valor.globo.com/opiniao/coluna/a-industria-brasileira-na-era-da-eletrificacao-verde.ghtml",
+   "published": "2026-12-29T10:00:01.767000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -61,9 +61,9 @@
   {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Fachin salva o STF de um vexame",
-   "link": "https://www.estadao.com.br/opiniao/fachin-salva-o-stf-de-um-vexame/",
-   "published": "2026-12-28T06:02:00+00:00",
+   "title": "A cartada cubana de Trump",
+   "link": "https://www.estadao.com.br/opiniao/a-cartada-cubana-de-trump/",
+   "published": "2026-12-29T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -73,12 +73,12 @@
    "preferred": false
   },
   {
-   "source": "Brasil 247",
-   "author": "Marcelo Zero",
-   "title": "Terrorismo de Estado",
-   "link": "https://www.brasil247.com/blog/terrorismo-de-estado-2/",
-   "published": "2026-12-28T20:31:59+00:00",
-   "bias": -1.9,
+   "source": "CartaCapital",
+   "author": "Leonardo Miazzo",
+   "title": "Antonin Artaud: o poeta que procurou no peiote uma saída para a civilização",
+   "link": "https://www.cartacapital.com.br/opiniao/antonin-artaud-o-poeta-que-procurou-no-peiote-uma-saida-para-a-civilizacao/",
+   "published": "2026-12-30T00:53:57+00:00",
+   "bias": -1.2,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-29T03:35:24.625187+00:00"
+ "generated_at": "2026-12-30T01:31:46.197546+00:00"
 }
