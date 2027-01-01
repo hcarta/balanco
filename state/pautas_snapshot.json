@@ -1,79 +1,67 @@
 {
- "generated_at": "2026-12-31T03:35:34.624795+00:00",
+ "generated_at": "2027-01-01T01:36:30.565905+00:00",
  "pautas": [
   {
-   "key": "lula-2",
-   "label": "Lula",
+   "key": "cidades",
+   "label": "Cidades",
    "links": [
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/lula-anuncia-novos-ministros-live-exercito-janones.ghtm",
-    "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-nao-teve-nenhuma-conversa-com-marina-sobre-volta-ao-governo-e-diz-que-ela-deve-estar-cansada-de-ser-ministra.ghtml",
-    "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml"
+    "https://www.cnnbrasil.com.br/internacional/veja-como-foi-a-chegada-do-ano-de-2027-ao-redor-do-mundo/",
+    "https://www.estadao.com.br/internacional/cidades-ao-redor-do-mundo-ja-comemoram-ano-novo-com-fogos-de-artificio-veja-onde-ja-e-2027/"
    ]
   },
   {
-   "key": "moraes",
-   "label": "Moraes",
+   "key": "temporais",
+   "label": "Temporais",
    "links": [
-    "https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-pena-de-27-anos-e-3-meses-de-bolsonaro-na-trama-golpista.shtml",
-    "https://oglobo.globo.com/politica/noticia/2026/12/30/entenda-os-argumentos-de-moraes-para-negar-a-reducao-de-pena-de-bolsonaro-com-base-na-lei-da-dosimetria.ghtml",
-    "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/moraes-nega-pedido-de-bolsonaro-e-mantem-pena-de-27-anos-por-trama-golpista.ghtm",
-    "https://www.estadao.com.br/politica/blog-do-fausto-macedo/moraes-nega-reducao-da-pena-de-bolsonaro-com-base-na-lei-da-dosimetria/"
+    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/31/pessoas-afetadas-temporais-rs-defesa-civil-duas-morreram-feridas.ghtml",
+    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/balanco-temporais-rs-defesa-civil.ghtm"
    ]
   },
   {
-   "key": "lula-3",
-   "label": "Lula",
+   "key": "réveillon",
+   "label": "Réveillon",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/marina-silva-deseja-sorte-a-jorge-viana-no-ministerio-do-meio-ambiente-e-discorda-de-fala-de-lula-sobre-estar-cansada/",
-    "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
-    "https://oglobo.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-e-diz-que-nao-esta-cansada-de-lutar-pela-causa-ambiental.ghtml"
+    "https://oglobo.globo.com/brasil/noticia/2026/12/31/temporal-no-rio-grande-do-sul-deixa-dois-mortos-afeta-165-municipios-e-cancela-reveillon-em-porto-alegre.ghtml",
+    "https://www.cnnbrasil.com.br/nacional/sul/rs/veja-momento-em-que-palco-da-festa-de-reveillon-cai-em-porto-alegre-no-rs-festa-foi-cancelada/"
    ]
   },
   {
-   "key": "lula",
-   "label": "Lula",
+   "key": "gleisi-hoffmann",
+   "label": "Gleisi Hoffmann",
    "links": [
-    "https://www.cnnbrasil.com.br/politica/pt-ficara-com-quase-metade-da-equipe-ministerial-de-lula-mdb-tera-tres-postos-e-demais-partidos-no-maximo-dois/",
-    "https://g1.globo.com/politica/noticia/2026/12/30/veja-quem-sao-os-41-ministros-anunciados-por-lula.ghtml"
+    "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
+    "https://www.estadao.com.br/politica/gleisi-hoffmann-revela-cirurgia-de-emergencia-para-retirada-de-tumor-volto-a-ativa-npr/"
    ]
   },
   {
-   "key": "esplanada",
-   "label": "Esplanada",
+   "key": "jorge-viana",
+   "label": "Jorge Viana",
    "links": [
-    "https://www.estadao.com.br/politica/lula-anuncia-novos-nomes-para-4-mandato-e-completa-esplanada-com-41-ministros-veja-quem-sao/",
-    "https://oglobo.globo.com/politica/noticia/2026/12/30/lula-cria-esplanada-recorde-amplia-espaco-do-pt-e-empodera-centrao-no-quarto-mandato.ghtml"
+    "https://www1.folha.uol.com.br/ambiente/2026/12/jorge-viana-diz-que-nao-vai-retroceder-politica-ambiental-apos-criticas-a-lula-por-dispensar-marina.shtml",
+    "https://oglobo.globo.com/politica/noticia/2026/12/31/anunciado-ministro-do-meio-ambiente-jorge-viana-diz-que-nao-havera-retrocesso-na-politica-ambiental-de-marina-silva.ghtml"
    ]
   },
   {
-   "key": "diógenes",
-   "label": "Diógenes",
+   "key": "daniel-vorcaro",
+   "label": "Daniel Vorcaro",
    "links": [
-    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/viuva-de-diogenes-diz-que-condutor-da-lancha-nao-voltou-para-resgate-eu-supliquei-defesa-nega-omissao-de-socorro/",
-    "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/esposa-de-diogenes-relata-acidente-de-lancha-e-afirma-que-comandante-nao-voltou-para-prestar-socorro.ghtml"
+    "https://oglobo.globo.com/politica/noticia/2026/12/31/daniel-vorcaro-tem-alta-hospitalar-depois-de-ser-internado-com-dores-abdominais.ghtml",
+    "https://www.estadao.com.br/politica/daniel-vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-npr/"
    ]
   },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://www1.folha.uol.com.br/mercado/2026/12/brasil-diz-a-trump-que-tarifa-sobre-avioes-da-embraer-prejudicara-industria-americana.shtml",
-    "https://www.cnnbrasil.com.br/internacional/exclusivo-relatorio-da-cia-sobre-drones-de-cuba-coloca-em-duvida-justificativa-de-trump-para-ataques/"
+    "https://www.cnnbrasil.com.br/internacional/trump-pressiona-por-investigacoes-federais-sobre-cuba-com-base-em-lei-da-epoca-da-guerra-fria/",
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtm"
    ]
   },
   {
-   "key": "flávio-bolsonaro",
-   "label": "Flávio Bolsonaro",
+   "key": "irã-hormuz",
+   "label": "Irã / Hormuz",
    "links": [
-    "https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml"
-   ]
-  },
-  {
-   "key": "obesidade-sus",
-   "label": "Obesidade / SUS",
-   "links": [
-    "https://oglobo.globo.com/rio/noticia/2026/12/30/lula-cobra-explicacoes-sobre-apagoes-no-rio-e-pede-mobilizacao-do-sus-em-meio-a-onda-de-calor.ghtml"
+    "https://www.cnnbrasil.com.br/internacional/ira-ameaca-guerra-dolorosa-no-oriente-medio-caso-eua-realizem-um-novo-ataque/"
    ]
   }
  ]

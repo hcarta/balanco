@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2026-12-31T00",
+ "window": "2027-01-01T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -31,25 +31,11 @@
    "preferred": false
   },
   {
-   "source": "Nexo Jornal",
-   "author": "Kauê Lopes dos Santos",
-   "title": "Como o consumo no Brasil foi da aspiração à assimilação",
-   "link": "https://www.nexojornal.com.br/colunistas/2026/12/30/consumo-divida-credito-endividamento-brasileiro-juros",
-   "published": "2026-12-31T01:30:04+00:00",
-   "bias": 0.0,
-   "bucket": "C",
-   "side": "C",
-   "factuality": "very_high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
    "source": "Valor Econômico",
    "author": "Valor Econômico",
-   "title": "Análise: Futuro de Marina fica entre grife ou fachada",
-   "link": "https://valor.globo.com/politica/coluna/analise-futuro-de-marina-fica-entre-grife-ou-fachada.ghtml",
-   "published": "2026-12-31T00:04:08.556000+00:00",
+   "title": "Palavras e ideias para uma vida e um país melhor em 2027",
+   "link": "https://valor.globo.com/opiniao/noticia/2026/12/31/palavras-e-ideias-para-uma-vida-e-um-pais-melhor-em-2027.ghtml",
+   "published": "2026-12-31T18:14:24.197000+00:00",
    "bias": 0.3,
    "bucket": "CR",
    "side": "R",
@@ -59,11 +45,25 @@
    "preferred": false
   },
   {
+   "source": "G1",
+   "author": "Mauro Ferreira",
+   "title": "E lá se vai 2026 como mais um ano pautado pela salutar diversidade da música produzida no Brasil...",
+   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/31/e-la-se-vai-2026-como-mais-um-ano-pautado-pela-salutar-diversidade-da-musica-produzida-no-brasil.ghtml",
+   "published": "2026-12-31T11:54:46+00:00",
+   "bias": 0.0,
+   "bucket": "C",
+   "side": "C",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Ministério da Fazenda paralelo",
-   "link": "https://www.estadao.com.br/opiniao/ministerio-da-fazenda-paralelo/",
-   "published": "2026-12-30T06:02:00+00:00",
+   "title": "Lula e seus oprimidos de estimação",
+   "link": "https://www.estadao.com.br/opiniao/lula-e-seus-oprimidos-de-estimacao/",
+   "published": "2026-12-31T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -73,12 +73,12 @@
    "preferred": false
   },
   {
-   "source": "CartaCapital",
-   "author": "Leonardo Miazzo",
-   "title": "O império e a ilha: Trump, Cuba e as direitas norte-americanas",
-   "link": "https://www.cartacapital.com.br/opiniao/o-imperio-e-a-ilha-trump-cuba-e-as-direitas-norte-americanas/",
-   "published": "2026-12-31T01:01:14+00:00",
-   "bias": -1.2,
+   "source": "Brasil 247",
+   "author": "Urariano Mota",
+   "title": "As 10 melhores músicas de todos os tempos",
+   "link": "https://www.brasil247.com/blog/as-10-melhores-musicas-de-todos-os-tempos/",
+   "published": "2026-12-31T20:00:16+00:00",
+   "bias": -1.9,
    "bucket": "L",
    "side": "L",
    "factuality": "mixed",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2026-12-31T03:35:34.625406+00:00"
+ "generated_at": "2027-01-01T01:36:30.566343+00:00"
 }
