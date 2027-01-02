@@ -127,6 +127,14 @@
    "verdadeiro": 0,
    "checagem": 1,
    "revisar": false
+  },
+  "oeste": {
+   "total": 1,
+   "falso": 0,
+   "enganoso": 0,
+   "verdadeiro": 0,
+   "checagem": 1,
+   "revisar": false
   }
  },
  "matches": [
@@ -480,6 +488,19 @@
    "score": 0.5,
    "date": "2026-11-10T17:16:46+00:00",
    "terms": "leão;papa;xiv"
+  },
+  {
+   "source_id": "oeste",
+   "source": "Revista Oeste",
+   "article": "Réveillon 2026/2027: transmissão da Avenida Paulista",
+   "article_link": "https://revistaoeste.com/brasil/emreveillon-em-2026-2027-transmissao-da-avenida-paulista/",
+   "check": "Vídeo de 2024 circula como se fosse de ato de 7 de setembro de 2026 na Avenida Paulista",
+   "check_link": "https://www.agencialupa.org/verificacao/2026/09/11/video-de-2024-circula-como-se-fosse-de-ato-de-7-de-setembro-de-2026-na-avenida-paulista/",
+   "checker": "Agência Lupa",
+   "verdict": "checagem",
+   "score": 0.53,
+   "date": "2026-09-11T14:42:51+00:00",
+   "terms": "2026;avenida;paulista"
   }
  ]
 }

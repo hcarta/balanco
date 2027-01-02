@@ -1,67 +1,58 @@
 {
- "generated_at": "2027-01-01T01:36:30.565905+00:00",
+ "generated_at": "2027-01-02T00:02:35.966770+00:00",
  "pautas": [
   {
-   "key": "cidades",
-   "label": "Cidades",
+   "key": "irã-hormuz",
+   "label": "Irã / Hormuz",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/veja-como-foi-a-chegada-do-ano-de-2027-ao-redor-do-mundo/",
-    "https://www.estadao.com.br/internacional/cidades-ao-redor-do-mundo-ja-comemoram-ano-novo-com-fogos-de-artificio-veja-onde-ja-e-2027/"
+    "https://oglobo.globo.com/mundo/noticia/2027/01/01/ira-relata-explosoes-na-segunda-maior-cidade-do-pais.ghtml",
+    "https://www.estadao.com.br/internacional/tensao-cresce-entre-eua-e-ira-trump-estuda-retomar-ataques-e-reino-unido-esvazia-embaixada-npr/",
+    "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
+    "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/historico-guerra-eua-ira.ghtml",
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/ira-explosoes.ghtm",
+    "https://www.cnnbrasil.com.br/internacional/mojtaba-khamenei-lider-supremo-do-ira-esta-entre-alvos-dos-ataques-dos-eua-e-de-israel-diz-fonte/"
    ]
   },
   {
-   "key": "temporais",
-   "label": "Temporais",
+   "key": "judiciário",
+   "label": "Judiciário",
    "links": [
-    "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/31/pessoas-afetadas-temporais-rs-defesa-civil-duas-morreram-feridas.ghtml",
-    "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/balanco-temporais-rs-defesa-civil.ghtm"
-   ]
-  },
-  {
-   "key": "réveillon",
-   "label": "Réveillon",
-   "links": [
-    "https://oglobo.globo.com/brasil/noticia/2026/12/31/temporal-no-rio-grande-do-sul-deixa-dois-mortos-afeta-165-municipios-e-cancela-reveillon-em-porto-alegre.ghtml",
-    "https://www.cnnbrasil.com.br/nacional/sul/rs/veja-momento-em-que-palco-da-festa-de-reveillon-cai-em-porto-alegre-no-rs-festa-foi-cancelada/"
-   ]
-  },
-  {
-   "key": "gleisi-hoffmann",
-   "label": "Gleisi Hoffmann",
-   "links": [
-    "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
-    "https://www.estadao.com.br/politica/gleisi-hoffmann-revela-cirurgia-de-emergencia-para-retirada-de-tumor-volto-a-ativa-npr/"
-   ]
-  },
-  {
-   "key": "jorge-viana",
-   "label": "Jorge Viana",
-   "links": [
-    "https://www1.folha.uol.com.br/ambiente/2026/12/jorge-viana-diz-que-nao-vai-retroceder-politica-ambiental-apos-criticas-a-lula-por-dispensar-marina.shtml",
-    "https://oglobo.globo.com/politica/noticia/2026/12/31/anunciado-ministro-do-meio-ambiente-jorge-viana-diz-que-nao-havera-retrocesso-na-politica-ambiental-de-marina-silva.ghtml"
-   ]
-  },
-  {
-   "key": "daniel-vorcaro",
-   "label": "Daniel Vorcaro",
-   "links": [
-    "https://oglobo.globo.com/politica/noticia/2026/12/31/daniel-vorcaro-tem-alta-hospitalar-depois-de-ser-internado-com-dores-abdominais.ghtml",
-    "https://www.estadao.com.br/politica/daniel-vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-npr/"
+    "https://oglobo.globo.com/economia/noticia/2027/01/01/lula-veta-regra-aprovada-por-parlamentares-que-poupava-congresso-e-judiciario-de-cortes-para-cumprir-meta-fiscal.ghtml",
+    "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/lula-sanciona-ldo-e-veta-poupar-judiciario-e-congresso-de-ajuste-extra.ghtm",
+    "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
+    "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-sanciona-ldo-de-2027-e-veta-regras-que-ampliavam-despesas-no-judiciario-e-legislativo/"
    ]
   },
   {
    "key": "eleição-eua-trump",
    "label": "Eleição EUA / Trump",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/trump-pressiona-por-investigacoes-federais-sobre-cuba-com-base-em-lei-da-epoca-da-guerra-fria/",
-    "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtm"
+    "https://www.cnnbrasil.com.br/internacional/eua-atacaram-ira-com-misseis-e-drones-em-proporcoes-raramente-vistas-na-era-moderna-da-guerra-diz-trump/",
+    "https://www.estadao.com.br/internacional/eua-posicionam-armas-e-trump-avalia-novos-ataques-contra-cuba-diz-wall-street-journal-npr/"
    ]
   },
   {
-   "key": "irã-hormuz",
-   "label": "Irã / Hormuz",
+   "key": "cuba",
+   "label": "Cuba",
    "links": [
-    "https://www.cnnbrasil.com.br/internacional/ira-ameaca-guerra-dolorosa-no-oriente-medio-caso-eua-realizem-um-novo-ataque/"
+    "https://noticias.uol.com.br/internacional/ultimas-noticias/2027/01/01/eua-se-preparam-para-possivel-nova-ofensiva-contra-cuba-diz-jornal.ghtm",
+    "https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml"
+   ]
+  },
+  {
+   "key": "virada",
+   "label": "Virada",
+   "links": [
+    "https://g1.globo.com/loterias/noticia/2027/01/01/quanto-cota-apostas-vencedoras-mega-virada.ghtml",
+    "https://www.estadao.com.br/brasil/quem-e-o-rei-do-bolao-que-ganhou-mega-da-virada-e-outros-15-premios-em-2026/"
+   ]
+  },
+  {
+   "key": "virada-2",
+   "label": "Virada",
+   "links": [
+    "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
+    "https://economia.uol.com.br/noticias/redacao/2027/01/01/mega-da-virada-resultado.ghtm"
    ]
   }
  ]

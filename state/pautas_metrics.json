@@ -841,18 +841,32 @@
    "generated_at": "2026-12-31T20:12:59.670309+00:00"
   },
   "2027-01-01": {
-   "n_heads": 46,
-   "n_unmatched": 43,
-   "unmatched_rate": 93.5,
-   "n_pautas": 8,
-   "n_emergent": 6,
-   "n_reused": 2,
-   "n_new_keys": 4,
+   "n_heads": 40,
+   "n_unmatched": 40,
+   "unmatched_rate": 100.0,
+   "n_pautas": 5,
+   "n_emergent": 5,
+   "n_reused": 0,
+   "n_new_keys": 5,
    "n_front_only": 0,
-   "n_pauta_stories": 40,
-   "n_aliases": 0,
+   "n_pauta_stories": 31,
+   "n_aliases": 1,
    "date": "2027-01-01",
-   "generated_at": "2027-01-01T01:38:23.198739+00:00"
+   "generated_at": "2027-01-01T18:07:28.386548+00:00"
+  },
+  "2027-01-02": {
+   "n_heads": 44,
+   "n_unmatched": 30,
+   "unmatched_rate": 68.2,
+   "n_pautas": 6,
+   "n_emergent": 4,
+   "n_reused": 1,
+   "n_new_keys": 3,
+   "n_front_only": 0,
+   "n_pauta_stories": 48,
+   "n_aliases": 2,
+   "date": "2027-01-02",
+   "generated_at": "2027-01-02T00:04:21.135636+00:00"
   }
  }
 }

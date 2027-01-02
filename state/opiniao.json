@@ -1,6 +1,6 @@
 {
  "v": 5,
- "window": "2027-01-01T00",
+ "window": "2027-01-02T00",
  "items": [
   {
    "source": "Folha de S.Paulo",
@@ -19,9 +19,9 @@
   {
    "source": "O Globo",
    "author": "Editorial",
-   "title": "Decisão de Moraes sobre Bolsonaro causa espanto",
-   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/decisao-de-moraes-sobre-bolsonaro-causa-espanto.ghtml",
-   "published": "2026-12-31T03:10:01.016000+00:00",
+   "title": "População mais velha exigirá mais do Brasil",
+   "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2027/01/populacao-mais-velha-exigira-mais-do-brasil.ghtml",
+   "published": "2027-01-01T03:10:00.553000+00:00",
    "bias": 0.1,
    "bucket": "C",
    "side": "C",
@@ -31,25 +31,11 @@
    "preferred": false
   },
   {
-   "source": "Valor Econômico",
-   "author": "Valor Econômico",
-   "title": "Palavras e ideias para uma vida e um país melhor em 2027",
-   "link": "https://valor.globo.com/opiniao/noticia/2026/12/31/palavras-e-ideias-para-uma-vida-e-um-pais-melhor-em-2027.ghtml",
-   "published": "2026-12-31T18:14:24.197000+00:00",
-   "bias": 0.3,
-   "bucket": "CR",
-   "side": "R",
-   "factuality": "high",
-   "editorial": false,
-   "weekly": false,
-   "preferred": false
-  },
-  {
    "source": "G1",
-   "author": "Mauro Ferreira",
-   "title": "E lá se vai 2026 como mais um ano pautado pela salutar diversidade da música produzida no Brasil...",
-   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/31/e-la-se-vai-2026-como-mais-um-ano-pautado-pela-salutar-diversidade-da-musica-produzida-no-brasil.ghtml",
-   "published": "2026-12-31T11:54:46+00:00",
+   "author": "Edimilson Avila",
+   "title": "Bombeiros acham em Jaconé barco que virou em Arraial do Cabo, e mergulhadores buscam os 3 desaparecidos",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/blog/edimilson-avila/post/2027/01/01/bombeiros-acham-barco-que-virou-no-rj-e-mergulhadores-tentam-achar-desaparecidos.ghtml",
+   "published": "2027-01-01T16:04:54+00:00",
    "bias": 0.0,
    "bucket": "C",
    "side": "C",
@@ -59,11 +45,25 @@
    "preferred": false
   },
   {
+   "source": "Valor Econômico",
+   "author": "Valor Econômico",
+   "title": "Você pode ver todos os documentários e, ainda assim, não aprender nada",
+   "link": "https://valor.globo.com/opiniao/coluna/voce-pode-ver-todos-os-documentarios-e-ainda-assim-nao-aprender-nada.ghtml",
+   "published": "2027-01-01T15:15:00.596000+00:00",
+   "bias": 0.3,
+   "bucket": "CR",
+   "side": "R",
+   "factuality": "high",
+   "editorial": false,
+   "weekly": false,
+   "preferred": false
+  },
+  {
    "source": "Estadão",
    "author": "Notas & Informações",
-   "title": "Lula e seus oprimidos de estimação",
-   "link": "https://www.estadao.com.br/opiniao/lula-e-seus-oprimidos-de-estimacao/",
-   "published": "2026-12-31T06:02:00+00:00",
+   "title": "Ministérios a granel",
+   "link": "https://www.estadao.com.br/opiniao/ministerios-a-granel/",
+   "published": "2027-01-01T06:02:00+00:00",
    "bias": 0.5,
    "bucket": "CR",
    "side": "R",
@@ -74,10 +74,10 @@
   },
   {
    "source": "Brasil 247",
-   "author": "Urariano Mota",
-   "title": "As 10 melhores músicas de todos os tempos",
-   "link": "https://www.brasil247.com/blog/as-10-melhores-musicas-de-todos-os-tempos/",
-   "published": "2026-12-31T20:00:16+00:00",
+   "author": "Reynaldo José Aragon Gonçalves",
+   "title": "O que Washington prepara para o quarto governo Lula em 2027",
+   "link": "https://www.brasil247.com/blog/o-que-washington-prepara-para-o-quarto-governo-lula-em-2027/",
+   "published": "2027-01-01T20:52:22+00:00",
    "bias": -1.9,
    "bucket": "L",
    "side": "L",
@@ -87,5 +87,5 @@
    "preferred": false
   }
  ],
- "generated_at": "2027-01-01T01:36:30.566343+00:00"
+ "generated_at": "2027-01-02T00:02:35.967209+00:00"
 }
